@@ -1,0 +1,338 @@
+[
+  {
+    "number": 1,
+    "concept": "Queue message visibility after interrupted processing",
+    "risk": 1,
+    "why": "S3 directly covers SQS visibility timeouts; interrupted processing presents the same distinction between receipt and deletion."
+  },
+  {
+    "number": 2,
+    "concept": "Archive durability, availability, and failure scope",
+    "risk": 3,
+    "why": "Uncovered: exact resilience guarantees and geographic scope. S1 archive experience does not establish recall of durability versus availability claims."
+  },
+  {
+    "number": 3,
+    "concept": "Programmatic cost history and forecasting",
+    "risk": 2,
+    "why": "Uncovered: cost-management interfaces, but the distinction between programmatic retrieval and delivered reports is straightforward."
+  },
+  {
+    "number": 4,
+    "concept": "Internet-facing entry points versus private application instances",
+    "risk": 1,
+    "why": "S2 directly supports private networking and load-balanced architectures; the trap is confusing outbound connectivity with inbound application access."
+  },
+  {
+    "number": 5,
+    "concept": "Automated archival under a relaxed retrieval deadline",
+    "risk": 2,
+    "why": "S1 supports routine lifecycle transitions. W10 concerns tighter retrieval economics, whereas this question provides substantial retrieval notice."
+  },
+  {
+    "number": 6,
+    "concept": "Cross-account and cross-Region Direct Connect gateway associations",
+    "risk": 1,
+    "why": "S2 directly covers Direct Connect gateways and cross-account connectivity; unrelated endpoint mechanisms are the main distraction."
+  },
+  {
+    "number": 7,
+    "concept": "Database storage performance across instance and volume capabilities",
+    "risk": 4,
+    "why": "W2 includes workload-specific EBS sizing failures; S1 encrypted-backup success does not cover throughput bottlenecks or the required pair of performance features."
+  },
+  {
+    "number": 8,
+    "concept": "Variable database capacity versus read acceleration",
+    "risk": 2,
+    "why": "S1 supports DynamoDB fundamentals and DAX. W7 concerns scheduled capacity and queue workers, not this capacity-management feature."
+  },
+  {
+    "number": 9,
+    "concept": "Proportional traffic distribution across hosting environments",
+    "risk": 2,
+    "why": "Uncovered: proportional DNS routing, but the requested traffic split is explicit. W9's failover-routing miss concerns a different routing objective."
+  },
+  {
+    "number": 10,
+    "concept": "Predictable daily demand versus reactive scaling",
+    "risk": 5,
+    "why": "W7 contains two scheduled-capacity failures at this exact boundary; S2 load-balanced scaling success does not protect timing-policy selection."
+  },
+  {
+    "number": 11,
+    "concept": "Cross-account data-lake authorization and administrative overhead",
+    "risk": 4,
+    "why": "Uncovered: Lake Formation permission models. W3 makes tag-versus-authorization distinctions relevant, but organizational tag controls are not the same feature; S1 Access Points success is also only adjacent."
+  },
+  {
+    "number": 12,
+    "concept": "Managed model development versus specialized analytics services",
+    "risk": 2,
+    "why": "Uncovered: managed ML lifecycle selection. S4 analytics experience helps distinguish general model development from specialized text or forecasting tools."
+  },
+  {
+    "number": 13,
+    "concept": "Shared block-storage attachment and volume compatibility",
+    "risk": 4,
+    "why": "W2 shows EBS semantic gaps, while S1 shared-file experience covers a different interface. Multi-attachment eligibility and concurrent-write assumptions are uncovered traps."
+  },
+  {
+    "number": 14,
+    "concept": "Subnet separation across application tiers and Availability Zones",
+    "risk": 1,
+    "why": "S2 directly supports private networking and Multi-AZ architectures; the distinction is between tier isolation and zonal redundancy."
+  },
+  {
+    "number": 15,
+    "concept": "Large-object upload strategy",
+    "risk": 2,
+    "why": "Uncovered: upload-method thresholds and recommendations. S1 storage experience helps, and the requirement is a straightforward single-object transfer."
+  },
+  {
+    "number": 16,
+    "concept": "Load-balancer log delivery and managed Hadoop processing",
+    "risk": 3,
+    "why": "W9 records an ELB logging-layer miss, but logging is already enabled here. S4 EMR experience provides counterevidence; delivery destination remains a partial feature gap."
+  },
+  {
+    "number": 17,
+    "concept": "Network-flow logging scope for managed load balancers",
+    "risk": 3,
+    "why": "S4 directly supports Flow Logs, unlike W9's request-logging miss. Uncovered: subnet versus individual-interface capture scope and its operational reliability."
+  },
+  {
+    "number": 18,
+    "concept": "Cache replication and high availability",
+    "risk": 3,
+    "why": "W11 records a caching-boundary miss, while S4 includes Redis and Memcached successes. Replication capability is not established by those authentication and basic-cache successes."
+  },
+  {
+    "number": 19,
+    "concept": "Global acceleration for mixed transport protocols",
+    "risk": 1,
+    "why": "S1 supports ordinary Global Accelerator selection and S2 supports Layer 4 networking. W9's BYOIP boundary is absent."
+  },
+  {
+    "number": 20,
+    "concept": "Compute economics for short, lightweight processing",
+    "risk": 1,
+    "why": "S3 supports event-driven Lambda workloads. W11's long-running processing concern does not apply to the explicitly brief execution time."
+  },
+  {
+    "number": 21,
+    "concept": "Load-balancer health-check protocol compatibility",
+    "risk": 3,
+    "why": "Uncovered: exact health-check protocol support. S2 load-balancer experience does not establish this feature-level distinction between transport and application checks."
+  },
+  {
+    "number": 22,
+    "concept": "HTTP request records versus infrastructure and API telemetry",
+    "risk": 4,
+    "why": "W9 directly records an ELB request-logging miss. S4 CloudTrail and Flow Logs successes can coexist with confusion over which layer records customer requests."
+  },
+  {
+    "number": 23,
+    "concept": "WebSocket API support for private backend integration",
+    "risk": 3,
+    "why": "Uncovered: API-type-specific integration support. S2 private API connectivity is only adjacent, and the offered combinations have support limitations that should not be treated as an operator misconception."
+  },
+  {
+    "number": 24,
+    "concept": "Instance-store provisioning versus later attachment",
+    "risk": 4,
+    "why": "Uncovered: instance-store attachment lifecycle. W2 storage-semantic failures are relevant, but S1 disposable-scratch success establishes suitability rather than provisioning behavior."
+  },
+  {
+    "number": 25,
+    "concept": "Managed application deployment versus infrastructure and release tooling",
+    "risk": 2,
+    "why": "Uncovered: deployment-platform recognition for packaged applications. S4 CloudFormation familiarity helps separate provisioning tools from full application management."
+  },
+  {
+    "number": 26,
+    "concept": "Initial rules of a newly created security group",
+    "risk": 4,
+    "why": "W10 records this exact default-rule failure. S2 private-networking success does not establish recall of initial inbound and outbound behavior."
+  },
+  {
+    "number": 27,
+    "concept": "Low-overhead investigation of audit logs",
+    "risk": 1,
+    "why": "S4 directly supports Athena over S3 and CloudTrail operations; custom processing and additional search infrastructure are familiar overhead distractions."
+  },
+  {
+    "number": 28,
+    "concept": "Origin access restriction versus transport security",
+    "risk": 4,
+    "why": "W1 records CloudFront authorization-boundary misses. S1 S3-policy and delivery successes provide counterevidence, but do not fully cover preventing direct origin access."
+  },
+  {
+    "number": 29,
+    "concept": "Private service access through endpoint types and routing",
+    "risk": 1,
+    "why": "S2 directly supports gateway endpoints and private connectivity; the distinction is endpoint compatibility rather than access authorization."
+  },
+  {
+    "number": 30,
+    "concept": "Scaling synchronous application tiers without redesign",
+    "risk": 1,
+    "why": "S2 directly supports load-balanced scaling architectures. W7's scheduling and backlog-metric failures are absent; architectural preservation is explicit."
+  },
+  {
+    "number": 31,
+    "concept": "EBS performance tuning under a fixed-capacity constraint",
+    "risk": 4,
+    "why": "W2's workload-specific EBS sizing miss closely matches the volume-performance distinction. S1 backup success does not cover capacity-linked performance limits."
+  },
+  {
+    "number": 32,
+    "concept": "Serverless ETL versus cluster and migration services",
+    "risk": 2,
+    "why": "S4 provides adjacent EMR and Glue experience, although not this exact workload. W8's Redshift-native feature misses do not establish weakness in ordinary ETL selection."
+  },
+  {
+    "number": 33,
+    "concept": "Message-broker compatibility during migration",
+    "risk": 1,
+    "why": "S3 directly supports Amazon MQ and messaging-service distinctions; replacing broker semantics with generic queueing is a familiar trap."
+  },
+  {
+    "number": 34,
+    "concept": "Regional load-balancer scope versus zonal distribution",
+    "risk": 2,
+    "why": "S2 supports load-balancer architectures and Multi-AZ placement. The generic ELB wording limits precision, so it should not be used to infer a new misconception."
+  },
+  {
+    "number": 35,
+    "concept": "Immediately accessible document storage and cross-zone availability",
+    "risk": 3,
+    "why": "W2 creates some risk around EBS availability semantics, but S1 supports S3 storage and archival distinctions. The trap is equating snapshots or local redundancy with live availability."
+  },
+  {
+    "number": 36,
+    "concept": "Relational caching with replication and archival features",
+    "risk": 4,
+    "why": "W11 directly records relational caching versus database-specific acceleration confusion. S4 Redis and Memcached successes do not fully protect backend compatibility plus persistence requirements."
+  },
+  {
+    "number": 37,
+    "concept": "Multi-AZ maintenance, replication, and standby roles",
+    "risk": 4,
+    "why": "W5 includes reporting-role boundaries, while S1 has substantial replica success. Exact maintenance behavior is uncovered, and the broad failover wording warrants caution rather than an inferred misconception."
+  },
+  {
+    "number": 38,
+    "concept": "Subscriber authorization versus encrypted content delivery",
+    "risk": 4,
+    "why": "W1 directly includes signed-access feature gaps and encryption-versus-authorization traps. S1 ordinary CloudFront delivery success does not cover this access-control depth."
+  },
+  {
+    "number": 39,
+    "concept": "Direct Connect resilience across devices and locations",
+    "risk": 4,
+    "why": "Uncovered: maximum-resiliency topology and backup-capacity tradeoffs. S2 Direct Connect connectivity success does not establish independent device and location failure coverage."
+  },
+  {
+    "number": 40,
+    "concept": "Hybrid file access versus block storage and data transfer",
+    "risk": 3,
+    "why": "Uncovered: gateway interface and synchronization semantics. W6 file-service failures are adjacent, while S1 DataSync migration success provides meaningful counterevidence."
+  },
+  {
+    "number": 41,
+    "concept": "Cold analytics storage with immediate SQL access",
+    "risk": 3,
+    "why": "W8 raises warehouse-versus-S3 analytics risk and W10 adds retrieval-deadline sensitivity. S4 Athena/S3 success and S1 lifecycle knowledge directly offset those concerns."
+  },
+  {
+    "number": 42,
+    "concept": "Elastic relational transactions versus nonrelational capacity models",
+    "risk": 2,
+    "why": "S1 supports Aurora transactions and DynamoDB fundamentals. Automatic relational capacity management is less directly covered, but the required query model is explicit."
+  },
+  {
+    "number": 43,
+    "concept": "Block-volume striping versus mirroring tradeoffs",
+    "risk": 4,
+    "why": "Uncovered: RAID performance and fault-tolerance semantics. W2's storage-performance misses increase relevance, while S1 EBS-backup success does not address array behavior."
+  },
+  {
+    "number": 44,
+    "concept": "Instance-store portability and lifecycle guarantees",
+    "risk": 4,
+    "why": "W2 records persistence-boundary trouble, while S1 supports disposable instance-store use. Image capture, attachment portability, and lifecycle exceptions remain uncovered at this depth."
+  },
+  {
+    "number": 45,
+    "concept": "Address selection and cross-zone replication charges",
+    "risk": 2,
+    "why": "S2 supports private networking, but address-dependent transfer pricing is uncovered. Public exposure requirements should not be confused with replication-path requirements."
+  },
+  {
+    "number": 46,
+    "concept": "Windows file access with existing directory permissions",
+    "risk": 4,
+    "why": "W6 contains two Windows/SMB/Active Directory failures and two comparable successes. S1 migration experience helps, but protocol and identity preservation remain a recurrent mixed-evidence boundary."
+  },
+  {
+    "number": 47,
+    "concept": "Container port mapping combined with application routing",
+    "risk": 4,
+    "why": "W9 directly records an ECS/load-balancer routing-composition miss. S2 container and content-routing successes do not fully protect the combined host-port and routing requirement."
+  },
+  {
+    "number": 48,
+    "concept": "Priority scheduling across queue-backed workloads",
+    "risk": 3,
+    "why": "Uncovered: implementing service priority through consumer behavior. S3 queue expertise helps, but polling duration, visibility, and processing priority are distinct mechanisms."
+  },
+  {
+    "number": 49,
+    "concept": "Managed high availability across application and database tiers",
+    "risk": 1,
+    "why": "S2 directly supports Multi-AZ and load-balanced scaling. S1 replica experience helps distinguish availability objectives from read offloading without custom synchronization."
+  },
+  {
+    "number": 50,
+    "concept": "Encryption-key ownership and operating cost",
+    "risk": 2,
+    "why": "S1 and S3 support encryption and key-management concepts. The exact cost comparison is less directly evidenced, but ownership requirements are clearly stated."
+  },
+  {
+    "number": 51,
+    "concept": "Managed Spark execution versus adjacent analytics platforms",
+    "risk": 3,
+    "why": "S4 provides relevant EMR and Glue experience, but not this exact two-service selection. W4's managed-execution misses are adjacent rather than direct evidence against Spark workload matching."
+  },
+  {
+    "number": 52,
+    "concept": "File-system authorization versus network reachability",
+    "risk": 4,
+    "why": "Uncovered: EFS client-authorization composition. W6 mount-target gaps are adjacent; S1 shared-file and role-policy successes do not establish instance-specific access or interchangeable control layers."
+  },
+  {
+    "number": 53,
+    "concept": "Write buffering and database-layer decoupling",
+    "risk": 1,
+    "why": "S3 directly supports SQS buffering and database decoupling. S1 DynamoDB experience also helps separate write-pressure management from read acceleration."
+  },
+  {
+    "number": 54,
+    "concept": "Per-object encryption keys versus key grouping and context",
+    "risk": 4,
+    "why": "Uncovered: envelope-encryption granularity and encryption-context semantics. S1 storage encryption and S3 secrets-management successes do not establish the distinction between object data keys and managed key identities."
+  },
+  {
+    "number": 55,
+    "concept": "Threat detection versus traffic protection and policy management",
+    "risk": 2,
+    "why": "Uncovered: managed detection of suspicious instance behavior. The protection wording should not be taken as proof of automatic prevention; S4 security-operations experience is only adjacent."
+  },
+  {
+    "number": 56,
+    "concept": "Cost-conscious reporting isolation from transactional workloads",
+    "risk": 1,
+    "why": "S1 includes directly comparable reporting-offload successes. W5's freshness and writability failures are not triggered because neither requirement is present."
+  }
+]

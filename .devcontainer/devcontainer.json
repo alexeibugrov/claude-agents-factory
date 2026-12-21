@@ -52,6 +52,8 @@
     "source=claude-agents-factory-docker-${devcontainerId},target=/var/lib/docker,type=volume",
     // gh auth state — FIXED-name volume so one `gh auth login` persists across rebuilds AND task containers.
     "source=claude-agents-factory-gh-config,target=/home/node/.config/gh,type=volume",
+    // LiteLLM ChatGPT-subscription token (aws-exam-assessor OCR) — same fixed-name pattern, one device-code login.
+    "source=claude-agents-factory-litellm-chatgpt,target=/home/node/.config/litellm,type=volume",
     // Claude config/history on the host, shared across task containers. Deliberately factory-specific
     // so it never collides with another project's devcontainer Claude state.
     "source=${localEnv:HOME}/.claude-agents-factory-devcontainer,target=/home/node/.claude,type=bind,consistency=delegated",

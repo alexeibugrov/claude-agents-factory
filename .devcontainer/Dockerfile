@@ -128,9 +128,9 @@ ENV KB=/workspaces/claude-agents-factory/kb
 # OpenSSH's strict-mode parent-dir check (otherwise sshd/ssh refuses the key).
 # /home/node/.ssh-manager pre-existed so the .env bind-mount has a valid parent;
 # the binary writes runtime state (history, backups) into the same dir.
-# /home/node/.config/gh exists so the named-volume mount lands on a node-owned dir;
+# /home/node/.config/{gh,litellm} exist so the named-volume mount lands on a node-owned dir;
 # `gh auth login` writes hosts.yml into the volume and persists across rebuilds.
-RUN mkdir -p /workspace /home/node/.claude /home/node/.ssh /home/node/.ssh-manager /home/node/.config/gh && \
+RUN mkdir -p /workspace /home/node/.claude /home/node/.ssh /home/node/.ssh-manager /home/node/.config/gh /home/node/.config/litellm && \
   chown -R node:node /workspace /home/node/.claude /home/node/.ssh /home/node/.ssh-manager /home/node/.config && \
   chmod 700 /home/node/.ssh
 
