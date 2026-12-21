@@ -1,0 +1,332 @@
+[
+  {
+    "number": 2,
+    "concept": "Scheduled notification processing with minimal infrastructure management",
+    "risk": 1,
+    "why": "S5 demonstrates serverless and messaging composition at comparable depth; the traps are confusing notification delivery with queueing and maintaining unnecessary compute infrastructure."
+  },
+  {
+    "number": 3,
+    "concept": "Advance capacity planning for predictable seasonal traffic",
+    "risk": 2,
+    "why": "W7 records scheduling misses, but S7 directly protects basic predictable-peak recognition. Capacity-bound wording creates some distraction without reproducing the unresolved parameter-level boundary."
+  },
+  {
+    "number": 4,
+    "concept": "Low-latency shared mutable content across multiple Availability Zones",
+    "risk": 1,
+    "why": "S3 strongly protects shared-file storage selection, while W6 concerns different authorization and recovery details. Periodic copies and launch-time snapshots risk stale content."
+  },
+  {
+    "number": 5,
+    "concept": "Database authentication without persistent application credentials",
+    "risk": 2,
+    "why": "S8 supports workload identities and credential security. W27 concerns retrieving passwords rather than replacing them; the trap here is confusing instance identities with long-lived user credentials."
+  },
+  {
+    "number": 6,
+    "concept": "Commitment-discount coverage combined with private function connectivity",
+    "risk": 3,
+    "why": "Uncovered: cross-service discount coverage lacks direct evidence, although S4 protects private connectivity. A plan covering only part of the workload can appear sufficient."
+  },
+  {
+    "number": 7,
+    "concept": "Managed database password rotation versus key rotation and parameter storage",
+    "risk": 1,
+    "why": "S8 directly demonstrates managed secret rotation; W27 does not undermine this established pattern. Distractors confuse encryption-key rotation with database-password updates."
+  },
+  {
+    "number": 8,
+    "concept": "Scalable user authentication and low-latency authorization for globally delivered content",
+    "risk": 2,
+    "why": "S1 and S8 protect delivery and identity composition, though the exact edge-authorization pattern is Uncovered. Distractors conflate transfer acceleration or regional hosting with global application delivery."
+  },
+  {
+    "number": 9,
+    "concept": "Governed provisioning and idle-cost reduction for intermittent development databases",
+    "risk": 3,
+    "why": "Uncovered: capacity limits, provisioning governance, and idle billing interact. Unspecified serverless generation and default capacity settings make the claimed cost and size guarantees uncertain."
+  },
+  {
+    "number": 10,
+    "concept": "Peak transaction scalability across buffering, connection management, and caching",
+    "risk": 3,
+    "why": "S5 and S2 protect decoupling and database scaling, while W19 is moderated by direct caching success. The missing timeout cause makes the complementary second measure uncertain."
+  },
+  {
+    "number": 11,
+    "concept": "Network load-balancer access filtering and security-feature compatibility",
+    "risk": 3,
+    "why": "Uncovered: security-group attachment lifecycle for this load-balancer type. S7 protects protocol selection, but neighboring application-filtering and DDoS services create traps; existing attachment state is unspecified."
+  },
+  {
+    "number": 12,
+    "concept": "Event-driven image processing within execution and memory limits",
+    "risk": 1,
+    "why": "S5 directly supports event-driven buffering and managed execution. The specified processing requirements avoid W24's long-runtime boundary; persistent infrastructure adds an unnecessary cost trap."
+  },
+  {
+    "number": 13,
+    "concept": "Scheduled long-running computation with interruption constraints",
+    "risk": 3,
+    "why": "W24 partially matches runtime-sensitive execution, but S7 demonstrates managed container hosting. The traps are ignoring execution-duration limits or selecting interruptible capacity for uninterrupted work."
+  },
+  {
+    "number": 14,
+    "concept": "Application-specific object-prefix access with scalable policy administration",
+    "risk": 1,
+    "why": "S6 directly protects application-scoped object access patterns. Per-object ACL maintenance and duplicating data unnecessarily are the principal distractors."
+  },
+  {
+    "number": 15,
+    "concept": "Daily database backup retention with minimal administration",
+    "risk": 2,
+    "why": "W25 concerns automated retention versus manual-snapshot cleanup, but this question omits the harder cleanup boundary. S2 protects basic database backup selection; custom scheduling is the trap."
+  },
+  {
+    "number": 16,
+    "concept": "Federated console access and private-instance administration for external staff",
+    "risk": 2,
+    "why": "S8 supports federated identity and S4 protects private access. Uncovered: the exact interactive administration workflow; persistent credentials and unnecessary inbound access are the distractors."
+  },
+  {
+    "number": 17,
+    "concept": "Encryption at rest across compute storage and managed databases",
+    "risk": 2,
+    "why": "S3 and S9 support storage encryption, but existing-resource conversion is not specified. The trap is confusing certificates or transport encryption with protection of stored data."
+  },
+  {
+    "number": 18,
+    "concept": "Time-limited external access to one private object",
+    "risk": 1,
+    "why": "S6 directly demonstrates temporary object access. Broad public exposure and unnecessary user provisioning are clear distractors; credential lifetime must support the requested access duration."
+  },
+  {
+    "number": 19,
+    "concept": "Governed account provisioning combined with centralized network sharing",
+    "risk": 2,
+    "why": "S4 protects cross-account network sharing, and W3 includes relevant governance successes. The trap is equating basic account organization with automated guarded provisioning or adding unnecessary networking complexity."
+  },
+  {
+    "number": 20,
+    "concept": "Cross-Region database recovery within specified RPO and RTO targets",
+    "risk": 3,
+    "why": "S2 supports cross-Region readers and S10 supports recovery planning. Automatic regional failover wording and loosely defined replication alternatives create material uncertainty beyond the demonstrated patterns."
+  },
+  {
+    "number": 21,
+    "concept": "Multi-tier availability, horizontal compute scaling, and database read offloading",
+    "risk": 1,
+    "why": "S2, S4, and S7 directly protect the combined architecture. Unnecessary regional expansion and unsupported resource scope are the traps; two selections alone do not justify elevated risk."
+  },
+  {
+    "number": 22,
+    "concept": "Savings-plan product coverage across heterogeneous compute services",
+    "risk": 3,
+    "why": "Uncovered: exact discount-plan coverage across these services. W22 concerns a different purchasing boundary; overlapping plan names and incompatible coverage claims make selection completeness important."
+  },
+  {
+    "number": 23,
+    "concept": "Database engine migration with application-query compatibility",
+    "risk": 3,
+    "why": "Uncovered: compatibility layers versus schema and data migration responsibilities. S2 protects general database fit, not this migration boundary; proxying or moving data does not establish query compatibility."
+  },
+  {
+    "number": 24,
+    "concept": "Secure account ownership contacts and department-specific notification routing",
+    "risk": 3,
+    "why": "Uncovered: account-contact administration. W3's billing evidence does not establish this feature; overlapping distribution-list choices leave root-mailbox access and departmental routing assumptions consequential."
+  },
+  {
+    "number": 25,
+    "concept": "Serverless object-data querying with encryption and cross-Region replication",
+    "risk": 3,
+    "why": "S6 and S9 protect object security and serverless analytics. Existing-object replication and retroactive encryption are not fully specified, creating uncertainty despite familiar service-selection patterns."
+  },
+  {
+    "number": 26,
+    "concept": "Availability strategies for unchanged legacy single-server applications",
+    "risk": 3,
+    "why": "S7 and S10 protect availability and recovery basics. Unspecified application state and concurrent-instance support make replacement versus active redundancy underdetermined; backups alone can also obscure recovery delays."
+  },
+  {
+    "number": 27,
+    "concept": "Lifecycle storage economics under immediate-access and long-retention requirements",
+    "risk": 3,
+    "why": "W21 partially matches retrieval-deadline selection, while S6 protects lifecycle management. W29 adds a neighboring resilience concern; low storage prices can distract from access and failure-domain requirements."
+  },
+  {
+    "number": 28,
+    "concept": "Database hosting with existing licenses and privileged customization requirements",
+    "risk": 3,
+    "why": "Uncovered: managed database customization and license compatibility. S2 protects general engine fit, but restrictive managed offerings and unnecessary engine conversion create a specialized selection trap."
+  },
+  {
+    "number": 29,
+    "concept": "Hybrid connectivity resilience across facilities, devices, and connection locations",
+    "risk": 1,
+    "why": "S4 directly demonstrates maximum-resiliency connectivity topology. W30 concerns gateway association roles instead; shared-device or shared-location dependencies are familiar traps."
+  },
+  {
+    "number": 30,
+    "concept": "Adding redundancy to an existing managed relational database",
+    "risk": 2,
+    "why": "S2 and S4 support database fit and availability architecture. W31 concerns detailed standby operations rather than basic redundancy selection; unnecessary migration and manual rebuilding are the traps."
+  },
+  {
+    "number": 31,
+    "concept": "Low-volume image transformation triggered by object creation",
+    "risk": 1,
+    "why": "S5 directly protects event-driven serverless processing. Continuously running infrastructure and confusing storage analytics with an event source are the principal traps."
+  },
+  {
+    "number": 32,
+    "concept": "Organization-wide identification of excessive identity permissions",
+    "risk": 3,
+    "why": "Uncovered: permission-analysis feature scope. S8 supplies neighboring IAM strength, but resource exposure, unused permissions, network reachability, and vulnerability assessment are distinct analyses."
+  },
+  {
+    "number": 33,
+    "concept": "Encrypted hybrid connectivity with restricted inter-network access",
+    "risk": 3,
+    "why": "S4 strongly protects hybrid connectivity and filtering. However, the requirement for both network- and session-layer encryption is not fully addressed by the offered architectures."
+  },
+  {
+    "number": 34,
+    "concept": "Time-bounded recovery from accidental snapshot deletion",
+    "risk": 3,
+    "why": "Uncovered: deleted-snapshot recovery controls. W2's backup misses are adjacent rather than direct, and S3 protects routine backup management; copying backups and denying all deletion are plausible distractions."
+  },
+  {
+    "number": 35,
+    "concept": "Durable asynchronous form processing and duplicate-execution guarantees",
+    "risk": 3,
+    "why": "S5 strongly protects queue semantics and ordering. However, the literal exactly-once processing guarantee exceeds transport deduplication alone, making consumer retries and idempotency a material ambiguity."
+  },
+  {
+    "number": 36,
+    "concept": "Private application access to a third-party SaaS service",
+    "risk": 2,
+    "why": "S4 directly protects private service connectivity. Two options describe overlapping connectivity properties, slightly weakening uniqueness; generic routing and VPN alternatives remain familiar distractors."
+  },
+  {
+    "number": 37,
+    "concept": "Compute metric collection frequency versus log-based analysis",
+    "risk": 2,
+    "why": "Uncovered: the exact monitoring interval distinction. S10 protects general observability; elaborate log-processing pipelines can distract from the required measurement granularity."
+  },
+  {
+    "number": 38,
+    "concept": "Encryption location and key ownership before object storage",
+    "risk": 1,
+    "why": "S9 demonstrates the harder client-side encryption distinction. The trap is treating customer-controlled keys as proof that encryption occurs before data reaches the storage service."
+  },
+  {
+    "number": 39,
+    "concept": "Global acceleration and transport-compatible routing to cloud and on-premises targets",
+    "risk": 2,
+    "why": "S1, S4, and S7 protect acceleration, private target routing, and transport-layer balancing. Mixing HTTP-oriented components with the stated protocols is the main trap."
+  },
+  {
+    "number": 40,
+    "concept": "Streaming ingestion, low-latency search, and interactive visualization",
+    "risk": 3,
+    "why": "Uncovered: the exact real-time search stack. S5 and S9 protect streaming and analytics generally, but batch query platforms and incomplete ingestion or visualization assumptions create traps."
+  },
+  {
+    "number": 41,
+    "concept": "Reducing read contention on a transactional database writer",
+    "risk": 1,
+    "why": "S2 provides extensive directly comparable success, outweighing W5's isolated misses. Incompatible acceleration layers and unnecessarily separate analytical systems are familiar distractors."
+  },
+  {
+    "number": 42,
+    "concept": "Elastic resource allocation for ongoing database replication",
+    "risk": 2,
+    "why": "Uncovered: managed replication capacity modes. The distinction is straightforward; high availability and unrelated compute autoscaling mechanisms can be mistaken for replication-resource elasticity."
+  },
+  {
+    "number": 43,
+    "concept": "Secure temporary access to a private infrastructure template",
+    "risk": 1,
+    "why": "S6 protects temporary object access and S10 protects infrastructure templates. Network endpoints do not independently establish authorization, while temporary public exposure violates the stated security goal."
+  },
+  {
+    "number": 44,
+    "concept": "Hybrid container execution placement and HTTP load-balancing compatibility",
+    "risk": 3,
+    "why": "Uncovered: on-premises container execution support. S7 and W9's direct counterevidence protect the cloud routing portion; transferring cloud-only execution capabilities on premises is the substantive trap."
+  },
+  {
+    "number": 45,
+    "concept": "Scalable many-VPC connectivity with shared services and inter-application routing",
+    "risk": 1,
+    "why": "S4 directly demonstrates large-scale routing architecture. Assuming transitive connectivity or choosing per-connection operational overhead are familiar traps; W30's precise association-role issue is absent."
+  },
+  {
+    "number": 46,
+    "concept": "Automatic encryption of newly created block-storage volumes",
+    "risk": 2,
+    "why": "Uncovered: the exact account-default encryption control. S3 protects encrypted storage management; reactive compliance and migration-specific mechanisms distract from automatic creation-time behavior."
+  },
+  {
+    "number": 47,
+    "concept": "Reducing infrastructure costs for globally delivered static content",
+    "risk": 1,
+    "why": "S1 supplies repeated directly comparable delivery successes, outweighing W1's isolated ordinary-delivery misses. Unnecessary servers and incompatible caching integrations are the traps."
+  },
+  {
+    "number": 48,
+    "concept": "Managed shared storage selection for SMB clients",
+    "risk": 1,
+    "why": "S3's closely comparable file-service successes outweigh W6's earlier Windows selection misses. Block and tape interfaces are distractors; this does not reproduce the hybrid file-to-object boundary."
+  },
+  {
+    "number": 49,
+    "concept": "Secure, highly available migration of a critical relational database",
+    "risk": 2,
+    "why": "S2 and S9 protect managed database fit and encryption. W31's detailed operational mechanics are not tested; changing data models or retaining unnecessary administration are the main traps."
+  },
+  {
+    "number": 50,
+    "concept": "Multi-zone application availability and compatible web-filter attachment",
+    "risk": 3,
+    "why": "S7 protects resilient application architecture, while W23 offers only neighboring attachment evidence. Multiple choices can improve uptime with supported filtering, and no explicit scaling requirement resolves their overlap."
+  },
+  {
+    "number": 51,
+    "concept": "Account-level spending alerts versus automated permission-based cost controls",
+    "risk": 3,
+    "why": "Uncovered: budget-action enforcement. W3 partially matches preventive-control confusion, while S10 protects cost reporting; alerts and reports can be mistaken for restrictions, and existing resource charges remain distinct."
+  },
+  {
+    "number": 52,
+    "concept": "Cross-Region visibility into bucket versioning configuration",
+    "risk": 3,
+    "why": "Uncovered: organization-wide storage configuration metrics. S6 protects versioning itself, not this discovery mechanism; audit events, access analysis, and routing features are plausible neighboring distractors."
+  },
+  {
+    "number": 53,
+    "concept": "Least-privilege security-group references across application tiers",
+    "risk": 1,
+    "why": "S4 directly demonstrates security-group references and private-tier architecture. Reversed traffic direction and excessive egress are the traps; three selections do not independently justify a format penalty."
+  },
+  {
+    "number": 54,
+    "concept": "Global object-storage routing, regional failover, and data replication",
+    "risk": 3,
+    "why": "Uncovered: global storage access-point routing and failover details. S1 and S6 protect neighboring delivery and storage patterns, but endpoint scope and routing-versus-replication responsibilities remain distinct."
+  },
+  {
+    "number": 55,
+    "concept": "Low-volume dynamic form handling alongside static hosting",
+    "risk": 1,
+    "why": "S5 directly protects lightweight API, function, and messaging composition. W20's mixed invocation history does not establish a weakness here; persistent hosting and queue-as-email confusion are the traps."
+  },
+  {
+    "number": 56,
+    "concept": "Organization-wide preventive restrictions on resource provisioning",
+    "risk": 4,
+    "why": "W3 directly matches repeated permission-ceiling misses. S8's identity and reactive-compliance strengths do not resolve centralized prevention; account-local policies and resource-sharing controls are credible distractions."
+  }
+]

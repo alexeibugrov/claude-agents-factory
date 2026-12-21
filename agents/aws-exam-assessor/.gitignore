@@ -1,0 +1,4 @@
+# Exam photos stay local; only the OCR'd markdown under exams/ is committed.
+mock-tests/
+# Per-photo OCR results, kept so a re-run skips photos already done.
+.ocr_cache/

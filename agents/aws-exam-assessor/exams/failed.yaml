@@ -1,0 +1,4 @@
+# Question numbers the operator answered wrong in each solved exam: the analyst's ground truth.
+"1": [8, 9, 11, 12, 17, 29, 36, 37, 42, 51, 53, 56]
+"7": [2, 3, 5, 6, 8, 10, 11, 16, 21, 22, 29, 30, 31, 38, 41, 46, 48, 50]
+"12": [3, 4, 6, 17, 21, 24, 28, 31, 37, 38, 42, 43]

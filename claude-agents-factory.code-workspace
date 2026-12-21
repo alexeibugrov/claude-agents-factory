@@ -2,5 +2,8 @@
   "name": "claude-agents-factory workspace",
   "folders": [
     { "path": "." }
-  ]
+  ],
+  "settings": {
+    "git.ignoreLimitWarning": true
+  }
 }
