@@ -81,6 +81,7 @@ done < <(echo "$gh_ranges" | jq -r '(.web + .api + .git)[]' | aggregate -q)
 #   production.cloudfront.docker.com   — Docker Hub pulls for the inner dockerd (agent base images);
 #                                        layer blobs redirect to either CDN.
 #   deb.debian.org                     — apt-get inside agent image builds.
+#   www.vhsit.berlin.de                — the VHS course search the vhs-sprachtest-watcher side project scrapes.
 #
 # Every entry here is REQUIRED: an unresolvable name aborts container startup by design, so a typo
 # or a dead host fails loudly instead of silently losing egress. That also means a host must not be
@@ -106,7 +107,8 @@ for domain in \
     "auth.docker.io" \
     "production.cloudflare.docker.com" \
     "production.cloudfront.docker.com" \
-    "deb.debian.org"; do
+    "deb.debian.org" \
+    "www.vhsit.berlin.de"; do
     echo "Resolving $domain..."
     ips=$(dig +noall +answer A "$domain" | awk '$4 == "A" {print $5}')
     if [ -z "$ips" ]; then
