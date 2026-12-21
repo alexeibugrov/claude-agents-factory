@@ -1,0 +1,338 @@
+[
+  {
+    "number": 1,
+    "concept": "CDN routing, selective data protection, and origin failover capabilities",
+    "risk": 2,
+    "why": "S1 protects ordinary CDN delivery. Uncovered: selective encryption and origin-failover details have limited direct history; the trap is assigning unrelated functions to routing and security controls."
+  },
+  {
+    "number": 2,
+    "concept": "Concurrent downstream consumption of a fault-tolerant event stream",
+    "risk": 1,
+    "why": "S5 repeatedly demonstrates streaming ingestion and independent consumption. The trap is confusing concurrent stream consumption with queue delivery or destination-oriented ingestion."
+  },
+  {
+    "number": 3,
+    "concept": "Hybrid directory service compatibility with domain trusts and directory-aware workloads",
+    "risk": 2,
+    "why": "S8 supports directory integration. Uncovered: exact directory-product trust capabilities have limited history; the trap is equating authentication forwarding with a fully compatible directory."
+  },
+  {
+    "number": 4,
+    "concept": "Valid source identifiers in security-group inbound rules",
+    "risk": 2,
+    "why": "S4 supports ordinary network access controls, and W10 has direct successful counterevidence. The trap is treating a routing resource identifier as an admissible rule source."
+  },
+  {
+    "number": 5,
+    "concept": "Queue polling behavior and request-cost optimization",
+    "risk": 2,
+    "why": "S5 demonstrates strong messaging semantics. Uncovered: polling-cost optimization is not directly calibrated; the trap is confusing retrieval settings with message timing controls."
+  },
+  {
+    "number": 6,
+    "concept": "Combining viewer IP restrictions with protection against direct origin access",
+    "risk": 2,
+    "why": "S1 and S6 directly protect origin-access restriction, while S8 supports security-control discrimination. The trap is confusing viewer filtering, origin permissions, and supported attachment points."
+  },
+  {
+    "number": 7,
+    "concept": "Hybrid storage cache residency versus authoritative data placement",
+    "risk": 2,
+    "why": "Uncovered: cached-versus-stored volume semantics differ from W6's failed persistent file-interface boundary. The trap is confusing which data remains local with which data is backed remotely."
+  },
+  {
+    "number": 8,
+    "concept": "Workload characteristics that benefit from application caching",
+    "risk": 2,
+    "why": "W19 and S9 provide successful caching evidence. The trap is generalizing cache benefits to arbitrary writes, joins, or data-transformation workloads rather than evaluating the workload."
+  },
+  {
+    "number": 9,
+    "concept": "Managed IPv4 outbound connectivity versus managed database maintenance responsibilities",
+    "risk": 3,
+    "why": "S4 protects ordinary private-subnet connectivity, but the premise incorrectly treats managed database patching as dependent on customer-provided internet egress. That service-responsibility mismatch materially weakens the question."
+  },
+  {
+    "number": 10,
+    "concept": "Per-volume IOPS capability under demanding database workloads",
+    "risk": 4,
+    "why": "W2 records repeated misses on workload-specific block-storage performance. The trap is choosing by general throughput or storage category without checking the required per-volume IOPS capability."
+  },
+  {
+    "number": 11,
+    "concept": "Cost-efficient scheduled execution within runtime and reliability constraints",
+    "risk": 1,
+    "why": "S5 protects serverless composition, and S7 supplies recent runtime-sensitive scheduling success. The trap is adding persistent infrastructure or an unnecessarily specialized processing platform."
+  },
+  {
+    "number": 12,
+    "concept": "Load-balancer handling of in-flight requests during target removal",
+    "risk": 2,
+    "why": "S7 supports conventional load balancing. Uncovered: this exact connection-lifecycle feature lacks direct history; the trap is confusing request completion with affinity, distribution, or timeout settings."
+  },
+  {
+    "number": 13,
+    "concept": "Address selection for instance-registered network load-balancer targets",
+    "risk": 2,
+    "why": "S4 and S7 protect private reachability and load-balancer target concepts. Uncovered: exact instance-registration address semantics have limited history; public subnet placement is the apparent distractor."
+  },
+  {
+    "number": 14,
+    "concept": "Directionality of hybrid DNS resolution endpoints",
+    "risk": 2,
+    "why": "S4 demonstrates strong hybrid connectivity. Uncovered: resolver endpoint directionality is not directly calibrated; the trap is reversing query direction when completing the pair."
+  },
+  {
+    "number": 15,
+    "concept": "Gateway roles at the two ends of a site-to-site VPN",
+    "risk": 2,
+    "why": "S4 supports hybrid VPN connectivity. The trap is reversing endpoint responsibilities; W30's narrower cross-account association weakness does not establish a miss on this foundational distinction."
+  },
+  {
+    "number": 16,
+    "concept": "Database recovery to a state preceding accidental data corruption",
+    "risk": 2,
+    "why": "Uncovered: exact recovery semantics for this database lack direct evidence. S2 protects database recognition, but the trap is assuming replication, change capture, and historical restoration are interchangeable."
+  },
+  {
+    "number": 17,
+    "concept": "Scalable ingestion and processing for real-time analytical events",
+    "risk": 2,
+    "why": "S5 demonstrates streaming and asynchronous processing success. The trap is matching only retry behavior or API throughput while overlooking the analytical ingestion requirements."
+  },
+  {
+    "number": 18,
+    "concept": "Stable network entry points for applications spanning multiple Regions",
+    "risk": 1,
+    "why": "S1 directly protects ordinary global acceleration selection. W15 concerns retaining existing addresses, which is not required here; the trap is confusing regional load-balancer addressing with global entry-point management."
+  },
+  {
+    "number": 19,
+    "concept": "Automatic single-instance recovery and supported storage prerequisites",
+    "risk": 2,
+    "why": "S10 directly demonstrates instance-recovery recognition. The trap is overstating recovery scope or eligibility; W38's replacement-architecture miss should not override success on the recovery feature tested here."
+  },
+  {
+    "number": 20,
+    "concept": "DNS record compatibility for a custom subdomain pointing to an external hostname",
+    "risk": 2,
+    "why": "Uncovered: this exact DNS record distinction lacks direct history. The trap is assuming AWS-specific alias eligibility applies to every external hostname."
+  },
+  {
+    "number": 21,
+    "concept": "Networking capabilities for tightly coupled high-performance computing",
+    "risk": 2,
+    "why": "S7 supports HPC placement concepts. Uncovered: specialized adapter selection lacks direct evidence; W4 concerns managed job execution rather than the networking component tested here."
+  },
+  {
+    "number": 22,
+    "concept": "Queue-driven scaling policy selection during sudden demand increases",
+    "risk": 3,
+    "why": "W7 records a queue-scaling miss, but the options do not define the custom metric or control objective. Several policy types can respond to backlog, making the preferred policy materially underdetermined."
+  },
+  {
+    "number": 23,
+    "concept": "Queue-type migration, naming constraints, and batched throughput assumptions",
+    "risk": 3,
+    "why": "S5 protects FIFO semantics, but throughput depends on queue mode and migration does not inherently require deleting the source. These qualifications make the three-selection checklist materially ambiguous."
+  },
+  {
+    "number": 24,
+    "concept": "Managed relational capacity adaptation for unpredictable demand",
+    "risk": 2,
+    "why": "S2 supports relational database fit and elastic hosting choices. The trap is confusing compatible capacity scaling with caching or switching to a different database model."
+  },
+  {
+    "number": 25,
+    "concept": "Persistent elastic NoSQL storage with low-latency caching",
+    "risk": 1,
+    "why": "W14 resolves toward strength, reinforced by S2's durable-state and database-acceleration successes. The trap is treating an in-memory layer as interchangeable with the required persistent database."
+  },
+  {
+    "number": 26,
+    "concept": "Instance identity and state preservation during automatic recovery",
+    "risk": 2,
+    "why": "S10 demonstrates automatic recovery recognition. Uncovered: exact address and memory-retention details have limited direct history; the trap is importing stop/start or termination behavior into recovery."
+  },
+  {
+    "number": 27,
+    "concept": "Operational capabilities of managed versus instance-based network translation",
+    "risk": 2,
+    "why": "S4 protects NAT architecture. Uncovered: the complete feature matrix is not directly calibrated; the trap is transferring host-level capabilities to a managed networking resource."
+  },
+  {
+    "number": 28,
+    "concept": "Ordered event replay for independent billing and audit consumers",
+    "risk": 1,
+    "why": "S5 repeatedly demonstrates streaming and independent consumption. The trap is equating delivery ordering alone with retained data that separate consumers can revisit."
+  },
+  {
+    "number": 29,
+    "concept": "Private access from VPC workloads to a managed messaging service",
+    "risk": 1,
+    "why": "S4 marks private workload connectivity as recently stable, and S5 protects messaging integration. The trap is adding public egress or unnecessary hybrid connectivity."
+  },
+  {
+    "number": 30,
+    "concept": "Inter-site routing across mixed private and VPN hybrid connections",
+    "risk": 2,
+    "why": "S4 supports hybrid networking. Uncovered: this exact branch-to-branch topology has limited direct history; the trap is confusing VPC service access with transit between remote sites."
+  },
+  {
+    "number": 31,
+    "concept": "Coordinated infrastructure provisioning across accounts and Regions",
+    "risk": 2,
+    "why": "S10 demonstrates infrastructure-as-code recognition, while S8 supports centralized governance. Uncovered: the exact deployment-scope feature lacks direct history; the trap is confusing reusable definitions with coordinated rollout."
+  },
+  {
+    "number": 32,
+    "concept": "Infrastructure-free delivery of heavily requested static assets",
+    "risk": 1,
+    "why": "S1 repeatedly demonstrates static delivery and origin offloading. The trap is introducing databases or compute into a familiar static-content architecture."
+  },
+  {
+    "number": 33,
+    "concept": "Classification of instance resizing versus adding instances",
+    "risk": 2,
+    "why": "Uncovered: scaling terminology is not directly calibrated. The trap is mixing capacity changes within one instance with fleet expansion or availability."
+  },
+  {
+    "number": 34,
+    "concept": "Complementary responsibilities in heterogeneous database migration",
+    "risk": 2,
+    "why": "Uncovered: this exact schema-and-data migration pair lacks direct outcome evidence. W35 concerns application compatibility, which is not requested here; the trap is assuming basic data movement handles every database object."
+  },
+  {
+    "number": 35,
+    "concept": "Machine-image sharing, regional copying, and encryption continuity",
+    "risk": 2,
+    "why": "Uncovered: these image-distribution capabilities lack direct history. W2's instance-store preservation misses are not the same distinction; the trap is conflating account scope, regional scope, and encryption behavior."
+  },
+  {
+    "number": 36,
+    "concept": "Resource configuration compliance and historical state tracking",
+    "risk": 1,
+    "why": "S8 demonstrates configuration-based compliance and remediation. The trap is confusing resource-state history with API auditing, performance monitoring, or operational execution."
+  },
+  {
+    "number": 37,
+    "concept": "Cross-account identification of physical Availability Zones",
+    "risk": 2,
+    "why": "Uncovered: cross-account zone identity has no direct calibration. The trap is assuming account-visible zone labels or default network resources uniquely identify physical locations."
+  },
+  {
+    "number": 38,
+    "concept": "Metric ownership for automated container-service scaling",
+    "risk": 2,
+    "why": "S7 marks ECS and HTTP load-balancer composition as recently stable. The trap is assigning a utilization metric to the wrong resource; W7's queue and scheduled-capacity failures do not directly apply."
+  },
+  {
+    "number": 39,
+    "concept": "Isolating reporting workloads from a production relational database",
+    "risk": 1,
+    "why": "W5 and S2 provide repeated, directly comparable reporting successes. The trap is confusing availability infrastructure or larger capacity with workload isolation."
+  },
+  {
+    "number": 40,
+    "concept": "Low-maintenance continuous replication from relational sources into a warehouse",
+    "risk": 2,
+    "why": "Uncovered: continuous heterogeneous replication into a warehouse lacks direct evidence. S9 protects ordinary analytics, but the trap is selecting a processing platform without considering change capture and implementation effort."
+  },
+  {
+    "number": 41,
+    "concept": "Replication guarantees for relational database availability and transaction protection",
+    "risk": 4,
+    "why": "W31 records a recent miss on traditional Multi-AZ replication mechanics. S2 protects reader architecture, but does not resolve confusion between availability replication and asynchronous read scaling."
+  },
+  {
+    "number": 42,
+    "concept": "Compute tenancy and hardware control for server-bound licenses",
+    "risk": 2,
+    "why": "S7 and S10 provide neighboring tenancy and license-management successes. Uncovered: exact server-bound licensing placement has limited history; the trap is equating isolated instances with physical-host control."
+  },
+  {
+    "number": 43,
+    "concept": "Separating sensitive-data discovery from malicious-activity detection",
+    "risk": 4,
+    "why": "W32 records a recent threat-detection service-fit miss. The trap is swapping discovery and threat-monitoring responsibilities or treating detection as automatic prevention; S9's broader security successes do not settle this boundary."
+  },
+  {
+    "number": 44,
+    "concept": "SMB compatibility across managed and hybrid storage offerings",
+    "risk": 4,
+    "why": "W6 retains a hybrid file-interface weakness despite S3's strong Windows-storage evidence. The trap is completing only the familiar managed-storage portion while missing the second compatible interface."
+  },
+  {
+    "number": 45,
+    "concept": "Shared Windows application storage with existing directory integration",
+    "risk": 1,
+    "why": "W6 and S3 contain three closely comparable Windows and directory-preserving successes. The trap is choosing storage with the wrong protocol or integration model, not an unresolved service-wide weakness."
+  },
+  {
+    "number": 46,
+    "concept": "Reducing static-site delivery costs while preserving low latency",
+    "risk": 1,
+    "why": "S1 repeatedly demonstrates static-content acceleration and offloading. The trap is replacing a suitable storage architecture or using bulk operations to address a delivery problem."
+  },
+  {
+    "number": 47,
+    "concept": "Encryption-key auditability, rotation, and operational responsibility",
+    "risk": 2,
+    "why": "S6 and S8 support encryption and managed credential operations. Uncovered: the exact audit-and-rotation combination has limited history; the trap is assuming every encryption mode provides equivalent key controls."
+  },
+  {
+    "number": 48,
+    "concept": "Elastic event processing paired with durable key-value persistence",
+    "risk": 1,
+    "why": "S2 and S5 demonstrate database fit and ordinary serverless composition. The trap is confusing transient acceleration or analytical storage with the application's processing and persistence needs."
+  },
+  {
+    "number": 49,
+    "concept": "Custom consumer processing of real-time streaming data",
+    "risk": 1,
+    "why": "S5 provides repeated streaming and producer-consumer decoupling successes. W39's indexed-search composition gap is absent; the trap is treating all asynchronous delivery services as equivalent streaming platforms."
+  },
+  {
+    "number": 50,
+    "concept": "Initial message availability versus post-receipt visibility",
+    "risk": 2,
+    "why": "S5 protects message-lifecycle recognition. Uncovered: initial-delay controls lack exact direct evidence; the trap is reusing a familiar post-receipt setting for a different lifecycle stage."
+  },
+  {
+    "number": 51,
+    "concept": "Resource access policies spanning individual identities and external accounts",
+    "risk": 1,
+    "why": "S6 directly demonstrates cross-account object-storage access policies. The trap is choosing an access-control mechanism with the wrong principal scope or resource applicability."
+  },
+  {
+    "number": 52,
+    "concept": "Managed online transfer across object and file-storage destinations",
+    "risk": 1,
+    "why": "S3 includes directly relevant migration-tool success. The trap is substituting offline shipment, protocol hosting, or an ongoing mounted interface for automated online transfer."
+  },
+  {
+    "number": 53,
+    "concept": "Offline import followed by economical long-term archival",
+    "risk": 1,
+    "why": "S3 directly protects offline import followed by lifecycle transition, and S6 protects ordinary archival. W21's tight retrieval deadlines are absent; the trap is assuming every archive destination supports direct import."
+  },
+  {
+    "number": 54,
+    "concept": "Highly available outbound IPv4 access from private subnets",
+    "risk": 1,
+    "why": "S4 marks ordinary private connectivity and network placement as recently stable. The trap is mixing address-family requirements, subnet placement, and availability scope."
+  },
+  {
+    "number": 55,
+    "concept": "Global low-latency delivery for a proprietary datagram protocol",
+    "risk": 1,
+    "why": "S1 protects ordinary global acceleration, and S7 demonstrates transport-protocol discrimination. W15's existing-address retention boundary is absent; the trap is applying an incompatible delivery model."
+  },
+  {
+    "number": 56,
+    "concept": "Centralized transit across multiple accounts, VPCs, and on-premises networks",
+    "risk": 1,
+    "why": "S4 repeatedly demonstrates cross-account and hybrid transit architecture. The trap is substituting point-to-point connectivity or service exposure for the required hub-and-spoke network."
+  }
+]

@@ -1,0 +1,20 @@
+# aws-exam-assessor config — COMMITTED and SECRET-FREE.
+# Auth for OCR is the ChatGPT subscription's device-code login, stored by LiteLLM in
+# ~/.config/litellm/chatgpt/auth.json — never in this repo.
+
+ocr:
+  model: chatgpt/gpt-6-luna   # cheapest model a ChatGPT account accepts; bump to chatgpt/gpt-6-sol if OCR is sloppy
+  system_prompt_file: prompts/ocr/v2.md
+  workers: 8                      # photos OCR'd in parallel
+
+assessor:
+  model: chatgpt/gpt-6-astra   # same as the analyst
+  effort: high
+  system_prompt_file: prompts/assessor/v6.md
+  flag_risk: 4                 # questions at or above this risk are listed for study
+
+analyst:
+  model: chatgpt/gpt-6-astra   # strongest model the account accepts; runs once per batch of solved exams
+  effort: high                 # reasoning effort: low | medium | high | xhigh
+  system_prompt_file: prompts/analyst/v1.md    # one exam → draft assessor prompt
+  merge_prompt_file: prompts/merge/v1.md       # all drafts → one assessor prompt
