@@ -10,31 +10,59 @@ def _ctx(role="screener"):
     return RunContext(run_id="r1", job_id="j1", role=role)
 
 
+def _screen(ctx=None, **over):
+    args = {"score": 4, "specialization": "S6", "reason": "EKS work.", "strengths": ["EKS migration"], "risks": []}
+    args.update(over)
+    return _submit_screening(ctx or _ctx(), **args)
+
+
 def test_screening_recorded_on_context():
     ctx = _ctx()
-    out = _submit_screening(ctx, score=4, reason=" EKS work, like the exchange migration. ")
+    out = _screen(ctx, specialization="s6", reason=" EKS work, like the exchange migration. ", strengths=[" EKS ", ""])
     assert out == {"success": True, "job_id": "j1"}
-    assert ctx.result == {"score": 4, "reason": "EKS work, like the exchange migration."}
+    assert ctx.result == {
+        "score": 4,
+        "specialization": "S6",
+        "reason": "EKS work, like the exchange migration.",
+        "strengths": ["EKS"],
+        "risks": [],
+    }
 
 
 def test_screening_score_is_0_to_5():
     ctx = _ctx()
     for bad in (6, -1, 80, True, 3.5):
-        assert _submit_screening(ctx, score=bad, reason="x")["success"] is False
+        assert _screen(ctx, score=bad)["success"] is False
     assert ctx.result == {}
-    assert _submit_screening(ctx, score=0, reason="sales role")["success"] is True
+    assert _screen(ctx, score=0, reason="sales role", strengths=[])["success"] is True
 
 
-def test_screening_reason_is_one_short_sentence():
-    assert _submit_screening(_ctx(), score=3, reason="  ")["success"] is False
-    assert _submit_screening(_ctx(), score=3, reason="x" * 301)["success"] is False
+def test_screening_reason_is_concise():
+    assert _screen(reason="  ")["success"] is False
+    assert _screen(reason="x" * 301)["success"] is False
+
+
+def test_screening_specialization_and_points_are_checked():
+    assert _screen(specialization="S8")["success"] is False
+    assert _screen(strengths=[])["success"] is False  # a positive score names a strength
+    assert _screen(strengths=["a", "b", "c", "d"])["success"] is False
+    assert _screen(risks=["x" * 121])["success"] is False
+    assert _screen(risks="unclear scope")["success"] is False
+    assert _screen(risks=None)["success"] is True
 
 
 def test_proposal_length_bounds():
     ctx = _ctx("writer")
     assert _submit_proposal(ctx, proposal="too short")["success"] is False
     assert _submit_proposal(ctx, proposal="x" * 400)["success"] is True
-    assert ctx.result == {"proposal": "x" * 400}
+    assert ctx.result == {"proposal": "x" * 400, "ignored_instructions": []}
+
+
+def test_proposal_records_the_post_instructions_it_ignored():
+    ctx = _ctx("writer")
+    assert _submit_proposal(ctx, proposal="x" * 400, ignored_instructions=[' Include "Fish head" ', ""])["success"]
+    assert ctx.result["ignored_instructions"] == ['Include "Fish head"']
+    assert _submit_proposal(ctx, proposal="x" * 400, ignored_instructions=["a"] * 6)["success"] is False
 
 
 def test_proposal_must_stay_below_350_words():

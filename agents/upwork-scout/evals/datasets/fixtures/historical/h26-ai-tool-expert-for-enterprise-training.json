@@ -1,0 +1,87 @@
+{
+  "url": "https://www.upwork.com/jobs/~022115356412306950939",
+  "jobId": "2115356412306950939",
+  "title": "AI Tool Expert for Enterprise Training",
+  "skills": [
+    "Artificial Intelligence",
+    "Python",
+    "Machine Learning",
+    "Data Analysis",
+    "AI Consulting"
+  ],
+  "source": "upwork.com",
+  "jobType": "HOURLY",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022115356412306950939",
+  "salaryMax": 20,
+  "salaryMin": 8,
+  "scrapedAt": "2026-10-28T08:31:54.246Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-28T08:14:05.201Z",
+  "lastSeenAt": "2026-10-28T08:31:54.246Z",
+  "repostOfId": null,
+  "salaryType": "HOURLY",
+  "contentHash": "ee2c43fed6f4d839e215a2d00feca4258a4eabce45811d1d1663c53afa9d548d",
+  "description": "We need a Vietnamese freelancer who can use Claude Code and deeply understand how to use AI tools to teach enterprise clients. The role involves guiding teams on practical AI workflows, helping them integrate tools into their processes, and supporting hands-on learning. You should be comfortable explaining complex concepts clearly and leading training sessions. Strong English and Vietnamese are required, and Japanese is a plus. Experience working with enterprise teams and delivering clear, effective instruction is important. Living in Ho Chi Minh city is a plus.",
+  "firstSeenAt": "2026-10-28T08:31:54.246Z",
+  "publishTime": "2026-10-28T08:16:03.481Z",
+  "budgetAmount": null,
+  "clientRating": 0,
+  "clientCountry": "Japan",
+  "enterpriseJob": false,
+  "personsToHire": 2,
+  "budgetCurrency": null,
+  "customJobScore": 1,
+  "engagementType": "FULL_TIME",
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "1031626716094119936",
+      "name": "Artificial Intelligence",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "996364628025274386",
+      "name": "Python",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626755474440192",
+      "name": "Machine Learning",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626729515892736",
+      "name": "Data Analysis",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1658529736014049280",
+      "name": "AI Consulting",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "IntermediateLevel",
+  "hourlyBudgetMax": 20,
+  "hourlyBudgetMin": 8,
+  "totalApplicants": 1,
+  "clientTotalSpent": 0,
+  "repostDetectedAt": null,
+  "clientCountryCode": "JPN",
+  "clientReviewCount": 0,
+  "sourcingTimestamp": null,
+  "engagementDuration": "More than 6 months",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "We need a Vietnamese freelancer who can use Claude Code and deeply understand how to use AI tools to teach enterprise clients. The role involves guiding teams on practical AI workflows, helping them integrate tools into their processes, and supporting hands-on learning. You should be comfortable explaining complex concepts clearly and leading training sessions. Strong English and Vietnamese are required, and Japanese is a plus. Experience working with enterprise teams and delivering clear, effective instruction is important. Living in Ho Chi Minh city is a plus.",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": true,
+  "engagementDurationWeeks": 52,
+  "clientHasFinancialPrivacy": false
+}

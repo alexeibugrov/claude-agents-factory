@@ -9,14 +9,14 @@ latest state, adds a version, and never re-queues the job.
 
 from __future__ import annotations
 
-from datetime import datetime, timedelta, timezone
+from datetime import datetime, timezone
 from typing import Any, LiteralString, cast
 
 from psycopg.types.json import Jsonb
 
-from agent.config import PipelineConfig
+from agent.config import AgentConfig
 from agent.db import Conn
-from agent.prefilter import prefilter_reason
+from agent.prefilter import hard_filter_reasons, soft_signals
 from agent.scrape import ScrapeResult
 
 # actor field -> jobs column. raw keeps the full record verbatim regardless.
@@ -143,33 +143,18 @@ async def finish_scrape_run(conn: Conn, run_id: int, result: ScrapeResult, count
     )
 
 
-def _initial_status(
-    row: dict[str, Any], repost_known: bool, cfg: PipelineConfig, now: datetime
-) -> tuple[str, str | None]:
-    if repost_known and cfg.skip_known_reposts:
-        return "skipped_repost", f"repost of known job {row.get('repost_of_id')}"
-    published = row.get("published_at")
-    if cfg.max_age_hours_to_screen is not None and published is not None:
-        if now - published > timedelta(hours=cfg.max_age_hours_to_screen):
-            return "skipped_stale", f"published {published.isoformat()} > {cfg.max_age_hours_to_screen}h ago"
-    return "pending", None
-
-
 async def ingest(
     conn: Conn,
     record: dict[str, Any],
     *,
     run_id: int,
     search_name: str,
-    cfg: PipelineConfig,
-    now: datetime | None = None,
 ) -> str:
-    """Store one actor record. Returns "new" (first sighting, queued), "known", or "invalid"."""
+    """Store one actor record, before any filtering. Returns "new" (queued as pending), "known", or "invalid"."""
     job_id = record.get("jobId")
     if not job_id or not record.get("url"):
         return "invalid"
     job_id = str(job_id)
-    now = now or datetime.now(timezone.utc)
     row = map_record(record)
     cols = ["job_id", *_JOB_COLUMNS, "first_run_id"]
     values = [job_id, *(row[c] for c in _JOB_COLUMNS), run_id]
@@ -195,29 +180,55 @@ async def ingest(
             (job_id, search_name, run_id),
         )
         if is_new:
-            repost_known = False
-            if row.get("is_repost") and row.get("repost_of_id"):
-                cur = await conn.execute("SELECT 1 FROM jobs WHERE job_id = %s", (str(row["repost_of_id"]),))
-                repost_known = await cur.fetchone() is not None
-            status, reason = _initial_status(row, repost_known, cfg, now)
-            await conn.execute(
-                "INSERT INTO pipeline (job_id, status, reason) VALUES (%s, %s, %s)", (job_id, status, reason)
-            )
+            await conn.execute("INSERT INTO pipeline (job_id, status) VALUES (%s, 'pending')", (job_id,))
     return "new" if is_new else "known"
 
 
-async def apply_prefilters(conn: Conn, rules: dict[str, Any]) -> int:
-    """Mark pending jobs that fail a configured rule as prefiltered. Returns how many."""
-    if not any(v is not None for v in rules.values()):
-        return 0
-    cur = await conn.execute("SELECT j.* FROM jobs j JOIN pipeline p USING (job_id) WHERE p.status = 'pending'")
-    count = 0
+# The status a rejected job gets, by its first failing rule; any other rule means "prefiltered".
+_REJECTED_STATUS = {"skip_known_reposts": "skipped_repost", "max_age_hours_to_screen": "skipped_stale"}
+
+
+def _rules_in_force(cfg: AgentConfig) -> dict[str, Any]:
+    p = cfg.pipeline
+    return {
+        "prefilter": cfg.prefilter,
+        "skip_known_reposts": p.skip_known_reposts,
+        "max_age_hours_to_screen": p.max_age_hours_to_screen,
+        "signals": cfg.signals,
+    }
+
+
+async def apply_prefilters(conn: Conn, cfg: AgentConfig, now: datetime | None = None) -> int:
+    """Record one filter_decisions row per undecided pending job; a failed hard rule takes it off the queue.
+    Returns how many were rejected."""
+    now = now or datetime.now(timezone.utc)
+    cur = await conn.execute(
+        "SELECT j.*, EXISTS (SELECT 1 FROM jobs r WHERE r.job_id = j.repost_of_id) AS repost_known"
+        " FROM jobs j JOIN pipeline p USING (job_id) LEFT JOIN filter_decisions f USING (job_id)"
+        " WHERE p.status = 'pending' AND f.job_id IS NULL ORDER BY p.created_at"
+    )
+    rules = Jsonb(_rules_in_force(cfg))
+    rejected = 0
     for job in await cur.fetchall():
-        reason = prefilter_reason(job, rules)
-        if reason:
-            await set_status(conn, job["job_id"], "prefiltered", reason)
-            count += 1
-    return count
+        reasons = hard_filter_reasons(
+            job,
+            cfg.prefilter,
+            repost_known=bool(job["is_repost"] and job["repost_known"]),
+            skip_known_reposts=cfg.pipeline.skip_known_reposts,
+            max_age_hours=cfg.pipeline.max_age_hours_to_screen,
+            now=now,
+        )
+        signals = soft_signals(job, cfg.signals, now)
+        async with conn.transaction():
+            await conn.execute(
+                "INSERT INTO filter_decisions (job_id, passed, reasons, signals, rules) VALUES (%s, %s, %s, %s, %s)",
+                (job["job_id"], not reasons, reasons, Jsonb(signals), rules),
+            )
+            if reasons:
+                status = _REJECTED_STATUS.get(reasons[0].split(":", 1)[0], "prefiltered")
+                await set_status(conn, job["job_id"], status, "; ".join(reasons))
+        rejected += bool(reasons)
+    return rejected
 
 
 async def set_status(conn: Conn, job_id: str, status: str, reason: str | None = None) -> None:
@@ -279,9 +290,10 @@ async def record_screening(
 ) -> int:
     async with conn.transaction():
         cur = await conn.execute(
-            "INSERT INTO screenings (job_id, prompt_sha, model, score, reasons,"
-            " cost_usd, num_turns, duration_s) VALUES (%s, %s, %s, %s, %s, %s, %s, %s)"
-            " ON CONFLICT (job_id, prompt_sha) DO UPDATE SET score = EXCLUDED.score, reasons = EXCLUDED.reasons"
+            "INSERT INTO screenings (job_id, prompt_sha, model, score, reasons, specialization, strengths, risks,"
+            " cost_usd, num_turns, duration_s) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)"
+            " ON CONFLICT (job_id, prompt_sha) DO UPDATE SET score = EXCLUDED.score, reasons = EXCLUDED.reasons,"
+            " specialization = EXCLUDED.specialization, strengths = EXCLUDED.strengths, risks = EXCLUDED.risks"
             " RETURNING id",
             (
                 job_id,
@@ -289,6 +301,9 @@ async def record_screening(
                 run.get("model") or "",
                 verdict["score"],
                 verdict["reason"],
+                verdict.get("specialization"),
+                list(verdict.get("strengths") or []),
+                list(verdict.get("risks") or []),
                 run.get("cost_usd"),
                 run.get("num_turns"),
                 run.get("duration_s"),
@@ -319,15 +334,16 @@ async def record_proposal(
     """Store a new version; an earlier one, delivered or revised, is kept."""
     async with conn.transaction():
         await conn.execute(
-            "INSERT INTO proposals (job_id, screening_id, prompt_sha, model, body,"
+            "INSERT INTO proposals (job_id, screening_id, prompt_sha, model, body, notes_for_operator,"
             " cost_usd, num_turns, duration_s, request_text, revises_id)"
-            " VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s)",
+            " VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)",
             (
                 job_id,
                 screening_id,
                 prompt_sha,
                 run.get("model") or "",
                 draft["proposal"],
+                "\n".join(draft.get("ignored_instructions") or []) or None,
                 run.get("cost_usd"),
                 run.get("num_turns"),
                 run.get("duration_s"),
@@ -339,15 +355,31 @@ async def record_proposal(
 
 
 async def offer_queue(conn: Conn, from_status: str, limit: int) -> list[dict[str, Any]]:
-    """Jobs ready to be offered, oldest first, with their latest screening's score and reasons if any."""
+    """Jobs ready to be offered, oldest first, with their latest screening's verdict if any."""
     cur = await conn.execute(
-        "SELECT j.*, s.score, s.reasons FROM pipeline p JOIN jobs j USING (job_id)"
-        " LEFT JOIN LATERAL (SELECT score, reasons FROM screenings WHERE job_id = p.job_id"
-        "   ORDER BY created_at DESC LIMIT 1) s ON true"
+        "SELECT j.*, s.score, s.reasons, s.specialization, s.strengths, s.risks"
+        " FROM pipeline p JOIN jobs j USING (job_id)"
+        " LEFT JOIN LATERAL (SELECT score, reasons, specialization, strengths, risks FROM screenings"
+        "   WHERE job_id = p.job_id ORDER BY created_at DESC LIMIT 1) s ON true"
         " WHERE p.status = %s ORDER BY p.created_at LIMIT %s",
         (from_status, limit),
     )
     return list(await cur.fetchall())
+
+
+async def hold_below_threshold(conn: Conn, min_score: int) -> int:
+    """Filtering mode: screened jobs whose latest score is below ``min_score`` are kept, not posted.
+    An unrated job (the screener ran out of attempts) is still posted: a failure never hides a job."""
+    cur = await conn.execute(
+        "WITH latest AS (SELECT DISTINCT ON (job_id) job_id, score FROM screenings"
+        "  WHERE job_id IN (SELECT job_id FROM pipeline WHERE status = 'screened')"
+        "  ORDER BY job_id, created_at DESC)"
+        " UPDATE pipeline p SET status = 'below_threshold', reason = 'score ' || l.score || ' < ' || %s::text,"
+        " updated_at = now() FROM latest l"
+        " WHERE l.job_id = p.job_id AND p.status = 'screened' AND l.score < %s RETURNING p.job_id",
+        (min_score, min_score),
+    )
+    return len(await cur.fetchall())
 
 
 async def record_offer(conn: Conn, job_id: str, chat_id: str, message_id: int) -> None:
@@ -429,7 +461,7 @@ async def proposal_chain(conn: Conn, proposal_id: int) -> list[dict[str, Any]]:
 async def undelivered(conn: Conn, limit: int) -> list[dict[str, Any]]:
     """The outbox: drafted proposals not yet sent, oldest first, with their job and offer."""
     cur = await conn.execute(
-        "SELECT p.id AS proposal_id, p.body, p.job_id, o.message_id AS offer_message_id,"
+        "SELECT p.id AS proposal_id, p.body, p.notes_for_operator, p.job_id, o.message_id AS offer_message_id,"
         " o.request_message_id FROM proposals p JOIN pipeline pl ON pl.job_id = p.job_id"
         " JOIN offers o ON o.job_id = p.job_id"
         " WHERE p.delivered_at IS NULL AND pl.status = 'drafted' ORDER BY p.created_at LIMIT %s",
@@ -449,6 +481,24 @@ async def mark_delivered(conn: Conn, proposal_id: int, job_id: str, chat_id: str
             (chat_id, message_ids, proposal_id),
         )
         await set_status(conn, job_id, "delivered")
+
+
+async def record_submission(
+    conn: Conn, job_id: str, submitted_by: int | None, chat_id: str, message_id: int
+) -> tuple[bool, datetime]:
+    """Register the job as submitted. Idempotent: returns (False, the original time) if it already was."""
+    cur = await conn.execute(
+        "INSERT INTO submissions (job_id, submitted_by, chat_id, message_id) VALUES (%s, %s, %s, %s)"
+        " ON CONFLICT (job_id) DO NOTHING RETURNING submitted_at",
+        (job_id, submitted_by, chat_id, message_id),
+    )
+    row = await cur.fetchone()
+    if row is not None:
+        return True, row["submitted_at"]
+    cur = await conn.execute("SELECT submitted_at FROM submissions WHERE job_id = %s", (job_id,))
+    existing = await cur.fetchone()
+    assert existing is not None
+    return False, existing["submitted_at"]
 
 
 async def get_cursor(conn: Conn, chat_id: str) -> int | None:

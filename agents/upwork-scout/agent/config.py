@@ -51,7 +51,24 @@ PREFILTER_KEYS = (
     "min_fixed_budget",
     "exclude_client_country_codes",
     "include_client_country_codes",
+    "exclude_engagement_types",
 )
+
+# Soft qualification signals (agent/prefilter.py soft_signals): each is computed as true, false or
+# null (unknown) and stored; none rejects a job. A null threshold switches the signal off.
+SIGNAL_KEYS = (
+    "client_payment_verified",
+    "min_client_total_spent",
+    "min_client_rating",
+    "min_client_review_count",
+    "applicants_below",
+    "experience_levels",
+    "engagement_types",
+    "engagement_durations",
+    "max_job_age_minutes",
+)
+
+SCREENING_MODES = ("evaluation", "filtering")
 
 # Upwork returns 0 jobs, silently, for a query over ~90 words; 80 leaves a margin.
 MAX_QUERY_WORDS = 80
@@ -129,6 +146,8 @@ class ApifyConfig:
     timeout_secs: int = 600
     memory_mbytes: int = 1024
     max_charge_per_run_usd: float = 0.05
+    # Searches run concurrently, at most this many actor runs at once (each takes memory_mbytes).
+    max_parallel_searches: int = 4
 
 
 @dataclass(frozen=True)
@@ -141,6 +160,10 @@ class PipelineConfig:
     max_attempts: int = 3
     max_age_hours_to_screen: float | None = 6
     skip_known_reposts: bool = True
+    # evaluation: every screened job is posted, whatever its score. filtering: only a score of at
+    # least min_publish_score is posted; the rest are kept as below_threshold.
+    screening_mode: str = "evaluation"
+    min_publish_score: int = 3
 
 
 @dataclass(frozen=True)
@@ -154,6 +177,8 @@ class TelegramConfig:
     triggers: tuple[str, ...] = ("+", "go")
     # Safety-net poll; a reply event wakes the poll at once (agent/telegram.py on_reply).
     poll_interval_s: float = 60.0
+    # A reply to an offer or a proposal that is exactly one of these registers the job as submitted.
+    submit_commands: tuple[str, ...] = ("sent",)
 
 
 @dataclass(frozen=True)
@@ -173,6 +198,7 @@ class AgentConfig:
     allow_writes: bool = False
     pipeline: PipelineConfig = field(default_factory=PipelineConfig)
     prefilter: dict[str, Any] = field(default_factory=dict)
+    signals: dict[str, Any] = field(default_factory=dict)
     telegram: TelegramConfig = field(default_factory=TelegramConfig)
     db: DbConfig = field(default_factory=DbConfig)
 
@@ -203,6 +229,11 @@ class AgentConfig:
         if unknown:
             raise AgentConfigError(f"unknown settings.prefilter keys {sorted(unknown)} in {source}")
 
+        signals = settings.get("signals") or {}
+        unknown = set(signals) - set(SIGNAL_KEYS)
+        if unknown:
+            raise AgentConfigError(f"unknown settings.signals keys {sorted(unknown)} in {source}")
+
         telegram = _telegram(settings.get("telegram") or {})
         if allow_writes and telegram.chat_id is None:
             raise AgentConfigError(f"settings.telegram.chat_id is required when allow_writes is true ({source})")
@@ -215,8 +246,9 @@ class AgentConfig:
             apify=_apify(settings.get("apify") or {}, source),
             interval_minutes=interval,
             allow_writes=allow_writes,
-            pipeline=_pipeline(settings.get("pipeline") or {}),
+            pipeline=_pipeline(settings.get("pipeline") or {}, source),
             prefilter=prefilter,
+            signals=signals,
             telegram=telegram,
             db=DbConfig(**(settings.get("db") or {})),
         )
@@ -330,11 +362,20 @@ def _apify(raw: dict[str, Any], source: str) -> ApifyConfig:
         timeout_secs=int(raw.get("timeout_secs", 600)),
         memory_mbytes=int(raw.get("memory_mbytes", 1024)),
         max_charge_per_run_usd=float(raw.get("max_charge_per_run_usd", 0.05)),
+        max_parallel_searches=max(1, int(raw.get("max_parallel_searches", 4))),
     )
 
 
-def _pipeline(raw: dict[str, Any]) -> PipelineConfig:
-    return PipelineConfig(**raw)
+def _pipeline(raw: dict[str, Any], source: str) -> PipelineConfig:
+    cfg = PipelineConfig(**raw)
+    if cfg.screening_mode not in SCREENING_MODES:
+        raise AgentConfigError(
+            f"settings.pipeline.screening_mode must be one of {', '.join(SCREENING_MODES)}"
+            f" (got {cfg.screening_mode!r}) in {source}"
+        )
+    if not 0 <= cfg.min_publish_score <= 5:
+        raise AgentConfigError(f"settings.pipeline.min_publish_score must be 0-5 in {source}")
+    return cfg
 
 
 def _telegram(raw: dict[str, Any]) -> TelegramConfig:
@@ -346,4 +387,10 @@ def _telegram(raw: dict[str, Any]) -> TelegramConfig:
         values["triggers"] = tuple(str(t).strip().lower() for t in values["triggers"] or [] if str(t).strip())
         if not values["triggers"] or any(len(t.split()) > 1 for t in values["triggers"]):
             raise AgentConfigError("settings.telegram.triggers must list single words or signs, at least one")
+    if "submit_commands" in values:
+        values["submit_commands"] = tuple(
+            str(c).strip().lower() for c in values["submit_commands"] or [] if str(c).strip()
+        )
+        if set(values["submit_commands"]) & set(values.get("triggers", TelegramConfig.triggers)):
+            raise AgentConfigError("settings.telegram.submit_commands must not overlap triggers")
     return TelegramConfig(**values)

@@ -1,0 +1,73 @@
+{
+  "url": "https://www.upwork.com/jobs/~022114199826094244138",
+  "jobId": "2114199826094244138",
+  "title": "AI AUTOMATION RAG Exert",
+  "skills": [
+    "Automation",
+    "API",
+    "Artificial Intelligence"
+  ],
+  "source": "upwork.com",
+  "jobType": "FIXED",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022114199826094244138",
+  "salaryMax": 1000,
+  "salaryMin": 1000,
+  "scrapedAt": "2026-10-25T03:52:13.716Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-25T03:38:13.489Z",
+  "lastSeenAt": "2026-10-25T03:52:13.716Z",
+  "repostOfId": null,
+  "salaryType": "FIXED",
+  "contentHash": "5ff9bf00368428a61dd0a173eeba77239f3452b62ec663e93d353843c6d28393",
+  "description": "AI Automation Specialist Needed for Client Projects\n\nJob Description\n\nI am looking for a skilled AI Automation Specialist to collaborate with me on client projects. I need someone who can build and implement AI-powered automation solutions for businesses.\n\nThe ideal candidate should have practical experience creating automation workflows, integrating AI tools, and connecting different business applications to improve productivity and reduce manual tasks.\n\nResponsibilities\n\n- Build AI-powered automation workflows using n8n, Make, or Zapier.\n- Develop AI agents and chatbots for business processes.\n- Integrate APIs, CRMs, and third-party applications.\n- Automate lead generation, email follow-ups, and customer support.\n- Troubleshoot workflows and ensure automations run reliably.\n- Assist with delivering projects according to client requirements and deadlines.\n\nRequired Skills\n\n- Practical experience with AI automation tools.\n- Knowledge of n8n, Make, or Zapier.\n- Experience with OpenAI API and AI agents.\n- Understanding of APIs, webhooks, and application integrations.\n- Good communication skills and the ability to follow project requirements.\n\nWorking Arrangement\n\nThis will initially be a project-based collaboration, with the possibility of ongoing work as more client projects become available. Please share examples of previous automation projects, your preferred tools, and your rates when applying.\n\nIf you are skilled, reliable, and interested in working together on real-world AI automation projects, I would love to hear from you.",
+  "firstSeenAt": "2026-10-25T03:52:13.716Z",
+  "publishTime": "2026-10-25T03:43:14.207Z",
+  "budgetAmount": 1000,
+  "clientRating": 0,
+  "clientCountry": "Nigeria",
+  "enterpriseJob": false,
+  "personsToHire": 1,
+  "budgetCurrency": "USD",
+  "customJobScore": 0,
+  "engagementType": null,
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "1031626717876699136",
+      "name": "Automation",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1110580482322976768",
+      "name": "API",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626716094119936",
+      "name": "Artificial Intelligence",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "ExpertLevel",
+  "hourlyBudgetMax": null,
+  "hourlyBudgetMin": null,
+  "totalApplicants": 6,
+  "clientTotalSpent": 0,
+  "repostDetectedAt": null,
+  "clientCountryCode": "NGA",
+  "clientReviewCount": 0,
+  "sourcingTimestamp": null,
+  "engagementDuration": "1 to 3 months",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "AI Automation Specialist Needed for Client Projects\n\nJob Description\n\nI am looking for a skilled AI Automation Specialist to collaborate with me on client projects. I need someone who can build and implement AI-powered automation solutions for businesses.\n\nThe ideal candidate should have practical experience creating automation workflows, integrating AI tools, and connecting different business applications to improve productivity and reduce manual tasks.\n\nResponsibilities\n\n- Build AI-powered automation workflows using n8n, Make, or Zapier.\n- Develop AI agents and chatbots for business processes.\n- Integrate APIs, CRMs, and third-party applications.\n- Automate lead generation, email follow-ups, and customer support.\n- Troubleshoot workflows and ensure automations run reliably.\n- Assist with delivering projects according to client requirements and deadlines.\n\nRequired Skills\n\n- Practical experience with AI automation tools.\n- Knowledge of n8n, Make, or Zapier.\n- Experience with OpenAI API and AI agents.\n- Understanding of APIs, webhooks, and application integrations.\n- Good communication skills and the ability to follow project requirements.\n\nWorking Arrangement\n\nThis will initially be a project-based collaboration, with the possibility of ongoing work as more client projects become available. Please share examples of previous automation projects, your preferred tools, and your rates when applying.\n\nIf you are skilled, reliable, and interested in working together on real-world AI automation projects, I would love to hear from you.",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": null,
+  "engagementDurationWeeks": 9,
+  "clientHasFinancialPrivacy": false
+}

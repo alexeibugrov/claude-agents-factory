@@ -8,6 +8,9 @@ propose   the editor model reads a package and saves ONE candidate prompt (candi
 compare   two evals side by side, by case id
 add-jobs  append Apify actor records to a dataset as new cases
 import-text  append postings copied from Upwork as text (datasets/source/*.txt)
+sample-history  a stratified 20-40 job screener dataset from a Postgres export (scripts/export_history.sql)
+label     the operator's reviewed screener marks from one eval → labels/<dataset id>.yaml
+metrics   screener evals against the labels: agreement, FP/FN, precision/recall, class accuracy
 """
 
 from __future__ import annotations
@@ -107,6 +110,55 @@ def _cmd_import_text(a: argparse.Namespace) -> None:
     print(f"added {len(added)} case(s) to {rel(a.dataset)}: {', '.join(added) or '-'}")
 
 
+def _cmd_sample_history(a: argparse.Namespace) -> None:
+    from evals.history import sample
+
+    added, spread = sample(a.history, a.dataset, size=a.size, seed=a.seed, prefix=a.prefix)
+    print(f"wrote {rel(a.dataset)}: {len(added)} cases")
+    for dim, counts in spread.items():
+        print(f"  {dim:<8} " + ", ".join(f"{k} {v}" for k, v in counts.most_common()))
+    print(f"next: uv run python -m evals run --role screener --dataset {rel(a.dataset)}")
+
+
+def _screener_eval(eval_id: str):
+    from evals.review import experiment, load
+
+    export, cases, _ = load(eval_id)
+    exp = experiment(export)
+    if exp.get("role") != "screener":
+        raise EvalError(f"eval {export['evalId']} ran the {exp.get('role')}, not the screener")
+    return export["evalId"], exp, cases
+
+
+def _cmd_label(a: argparse.Namespace) -> None:
+    from evals.history import labels_path, save_labels
+
+    eval_id, exp, cases = _screener_eval(a.eval_id)
+    path = a.labels or labels_path(exp["dataset"]["id"])
+    written, skipped = save_labels(cases, exp["dataset"]["id"], eval_id, overwrite=a.overwrite, path=path)
+    print(f"wrote {len(written)} label(s) to {rel(path)}; skipped {len(skipped)} (unreviewed, unmarked 👎, or kept)")
+    if skipped:
+        print("  skipped: " + ", ".join(skipped))
+
+
+def _cmd_metrics(a: argparse.Namespace) -> None:
+    from agent.config import AgentConfig
+    from evals.common import AGENT_CONFIG
+    from evals.history import load_labels, metrics_lines
+
+    runs = [_screener_eval(e) for e in a.eval_ids]
+    datasets = {exp["dataset"]["id"] for _, exp, _ in runs}
+    if len(datasets) > 1:
+        raise EvalError(f"the evals ran different datasets ({', '.join(sorted(datasets))}); compare like with like")
+    dataset_id = datasets.pop()
+    labels = load_labels(dataset_id, a.labels)
+    if not labels:
+        raise EvalError(f"no labels for dataset {dataset_id}; review an eval, then run `label <eval id>`")
+    threshold = a.threshold if a.threshold is not None else AgentConfig.load(AGENT_CONFIG).pipeline.min_publish_score
+    print(f"labels: {len(labels)} for dataset {dataset_id}")
+    print("\n".join(metrics_lines(runs, labels, threshold)))
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(
         prog="python -m evals", description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter
@@ -166,6 +218,26 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--jobs", help="job numbers, e.g. 1,2,3 (default: all)")
     p.add_argument("--fixtures", type=Path, help="default: <dataset dir>/fixtures/<source name>/")
     p.set_defaults(func=_cmd_import_text)
+
+    p = sub.add_parser("sample-history", help="stratified screener dataset from a Postgres export")
+    p.add_argument("history", type=Path, help="JSON lines from scripts/export_history.sql")
+    p.add_argument("--dataset", type=Path, required=True, help="the NEW dataset file to write")
+    p.add_argument("--size", type=int, default=30, help="20-40 for labels, up to 100 for a pool (default 30)")
+    p.add_argument("--prefix", default="h", help="case id prefix (default h)")
+    p.add_argument("--seed", type=int, default=2027, help="same export + seed = same sample")
+    p.set_defaults(func=_cmd_sample_history)
+
+    p = sub.add_parser("label", help="save the operator's reviewed screener marks as labels")
+    p.add_argument("eval_id", nargs="?", default="latest")
+    p.add_argument("--labels", type=Path, help="default: evals/labels/<dataset id>.yaml")
+    p.add_argument("--overwrite", action="store_true", help="replace labels already in the file")
+    p.set_defaults(func=_cmd_label)
+
+    p = sub.add_parser("metrics", help="screener evals against the human labels")
+    p.add_argument("eval_ids", nargs="+", help="one eval, or several prompt versions on the same dataset")
+    p.add_argument("--labels", type=Path, help="default: evals/labels/<dataset id>.yaml")
+    p.add_argument("--threshold", type=int, help="default: pipeline.min_publish_score")
+    p.set_defaults(func=_cmd_metrics)
 
     args = parser.parse_args(argv)
     try:

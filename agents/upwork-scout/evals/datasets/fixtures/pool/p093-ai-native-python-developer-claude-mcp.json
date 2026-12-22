@@ -1,0 +1,87 @@
+{
+  "url": "https://www.upwork.com/jobs/~022114707880084126713",
+  "jobId": "2114707880084126713",
+  "title": "AI-native Python developer: Claude, MCP, ecommerce data (ongoing)",
+  "skills": [
+    "Python",
+    "Flask",
+    "Data Integration",
+    "DevOps",
+    "Information Security"
+  ],
+  "source": "upwork.com",
+  "jobType": "HOURLY",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022114707880084126713",
+  "salaryMax": 60,
+  "salaryMin": 30,
+  "scrapedAt": "2026-10-26T16:52:04.339Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-26T13:17:03.130Z",
+  "lastSeenAt": "2026-10-26T16:52:04.339Z",
+  "repostOfId": null,
+  "salaryType": "HOURLY",
+  "contentHash": "a2f71b5543086e5d0761c9787ddb146abb2eb3b0855042f79e3c470857832610",
+  "description": "AI-native Python developer, strong on infrastructure (Claude, MCP, ecom)\n\nWe're ecomAIOS, a small Australian team based in Bali that builds AI systems for ecommerce founders. We find where a brand is losing money, fix it, then keep running and improving the system for them every month. We have five clients so far and more coming, and we need one developer to grow with us.\n\nThis isn't a \"here's the spec, build it\" role. I want someone I can hand a problem to who comes back with the best way to solve it, builds it, and tells me what I missed.\n\nWhat you'd work on\n- Hosting and onboarding: run our client apps safely, and get a new client's Shopify, Meta, Google and Xero connected and live in a day.\n- A standard dashboard app we copy for each client. It pulls daily from Shopify, Meta Ads, Google Ads, GA4, Klaviyo and Xero.\n- A Claude connector (MCP), so a founder can ask their own Claude about their business and send tasks to their team.\n- Turning our 7-day money-leak diagnosis into an automation. It's about 38 checks today, and most of them run by hand.\n- Keeping live client apps healthy and building the small things clients ask for.\n\nOur stack: Python, Flask, SQLite, Anthropic API, GitHub. Hosting is yours to own and recommend.\n\nMust have\n- You've hosted and run production apps yourself: deployment, secrets, backups, monitoring\n- You can keep clients fully separate: one client's keys and data can never reach another's\n- You can read and fix Python without Claude Code. You will be tested live on this.\n- You use Claude Code (or similar) every day and build fast with it\n- 2+ years of development for ecommerce brands (Shopify, Meta Ads or Google Ads data)\n\nYou'll also be a good fit if you\n- Have a marketing background\n- Have shipped Python web apps that real people use\n- Want steady, ongoing work with one team, not ten random gigs\n\nHow it works\n- Contractor, paid per client project, with a steady flow of work as we grow\n- Exclusive to us once we're both sure it's a fit\n- We start with one small paid trial job, capped hours\n- Strong preference for someone in Bali who can work alongside us a couple of days a week. Otherwise remote, with overlap on Bali / Australian hours\n\nTo apply\nStart your reply with the word \"LEAK\" so I know you read this. Then in five sentences or fewer, tell me how you'd host our client apps so a new client is live in a day and one client's data can never reach another's. Add a link to something you've built.\n\nHarry, ecomAIOS",
+  "firstSeenAt": "2026-10-26T16:52:04.339Z",
+  "publishTime": "2026-10-26T16:18:37.886Z",
+  "budgetAmount": null,
+  "clientRating": 4.93,
+  "clientCountry": "Australia",
+  "enterpriseJob": false,
+  "personsToHire": 1,
+  "budgetCurrency": null,
+  "customJobScore": 3.73,
+  "engagementType": "FULL_TIME",
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "996364628025274386",
+      "name": "Python",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626738982436864",
+      "name": "Flask",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1253342873194737664",
+      "name": "Data Integration",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626731499798528",
+      "name": "DevOps",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626747945664512",
+      "name": "Information Security",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "ExpertLevel",
+  "hourlyBudgetMax": 60,
+  "hourlyBudgetMin": 30,
+  "totalApplicants": 66,
+  "clientTotalSpent": 5126.16,
+  "repostDetectedAt": null,
+  "clientCountryCode": "AUS",
+  "clientReviewCount": 7,
+  "sourcingTimestamp": null,
+  "engagementDuration": "More than 6 months",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "AI-native Python developer, strong on infrastructure (Claude, MCP, ecom)\n\nWe're ecomAIOS, a small Australian team based in Bali that builds AI systems for ecommerce founders. We find where a brand is losing money, fix it, then keep running and improving the system for them every month. We have five clients so far and more coming, and we need one developer to grow with us.\n\nThis isn't a \"here's the spec, build it\" role. I want someone I can hand a problem to who comes back with the best way to solve it, builds it, and tells me what I missed.\n\nWhat you'd work on\n- Hosting and onboarding: run our client apps safely, and get a new client's Shopify, Meta, Google and Xero connected and live in a day.\n- A standard dashboard app we copy for each client. It pulls daily from Shopify, Meta Ads, Google Ads, GA4, Klaviyo and Xero.\n- A Claude connector (MCP), so a founder can ask their own Claude about their business and send tasks to their team.\n- Turning our 7-day money-leak diagnosis into an automation. It's about 38 checks today, and most of them run by hand.\n- Keeping live client apps healthy and building the small things clients ask for.\n\nOur stack: Python, Flask, SQLite, Anthropic API, GitHub. Hosting is yours to own and recommend.\n\nMust have\n- You've hosted and run production apps yourself: deployment, secrets, backups, monitoring\n- You can keep clients fully separate: one client's keys and data can never reach another's\n- You can read and fix Python without Claude Code. You will be tested live on this.\n- You use Claude Code (or similar) every day and build fast with it\n- 2+ years of development for ecommerce brands (Shopify, Meta Ads or Google Ads data)\n\nYou'll also be a good fit if you\n- Have a marketing background\n- Have shipped Python web apps that real people use\n- Want steady, ongoing work with one team, not ten random gigs\n\nHow it works\n- Contractor, paid per client project, with a steady flow of work as we grow\n- Exclusive to us once we're both sure it's a fit\n- We start with one small paid trial job, capped hours\n- Strong preference for someone in Bali who can work alongside us a couple of days a week. Otherwise remote, with overlap on Bali / Australian hours\n\nTo apply\nStart your reply with the word \"LEAK\" so I know you read this. Then in five sentences or fewer, tell me how you'd host our client apps so a new client is live in a day and one client's data can never reach another's. Add a link to something you've built.\n\nHarry, ecomAIOS",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": true,
+  "engagementDurationWeeks": 52,
+  "clientHasFinancialPrivacy": false
+}

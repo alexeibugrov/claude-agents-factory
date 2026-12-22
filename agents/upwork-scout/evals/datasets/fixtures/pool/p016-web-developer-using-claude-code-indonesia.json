@@ -1,0 +1,87 @@
+{
+  "url": "https://www.upwork.com/jobs/~022115353784389336773",
+  "jobId": "2115353784389336773",
+  "title": "Web developer using Claude Code (Indonesia or Philippines), part-time trial then full-time",
+  "skills": [
+    "API Integration",
+    "Web Development",
+    "Full-Stack Development",
+    "Claude Code",
+    "iOS Development"
+  ],
+  "source": "upwork.com",
+  "jobType": "HOURLY",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022115353784389336773",
+  "salaryMax": 5,
+  "salaryMin": 3,
+  "scrapedAt": "2026-10-28T08:32:11.883Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-28T08:03:38.660Z",
+  "lastSeenAt": "2026-10-28T08:32:11.883Z",
+  "repostOfId": null,
+  "salaryType": "HOURLY",
+  "contentHash": "0d0aba0cdbc6a1eb2c296fe6529e5d5287697e1c6b958b11e7c15e23aa681308",
+  "description": "# Web Developer Using Claude Code\n**Location:** Indonesia or Philippines (Remote)  \n**Employment:** Part-time trial, then full-time  \n**Working Hours:** Monday to Friday\n\n## About Us\n\nWe are an Australian property restoration and cleaning company.\n\nWe run our entire business on our own web platform, including:\n\n- Job management and dispatch\n- Quotes and invoicing\n- Customer portal\n- Email, SMS and phone calling\n- iPhone application\n- Social media integrations\n\nWe are looking for a developer to join our small team.\n\nYou will work directly with our lead developer, who will plan tasks, provide guidance and review your code.\n\nThe role includes **web development, mobile app development, software testing and some social media marketing tasks.**\n\n## Location Requirements\n\nYou must live in a time zone close to Australia.\n\n**Preferred countries:**\n- Indonesia\n- Philippines\n\n## Working Hours and Trial Period\n\n**Part-Time Trial:**\n- 4 hours per day, Monday to Friday\n- Brisbane: 8:00 am to 12:00 pm\n- Manila: 6:00 am to 10:00 am\n- Jakarta: 5:00 am to 9:00 am\n- Trial duration: 3 to 6 months, depending on performance\n\n**After the Trial:**\n- Full-time employment\n- 40 hours per week\n- Monday to Friday\n\n\n## How We Work\n\nAll working hours are spent in a Zoom session with our lead developer.\n\nYou must share your screen throughout the session while working.\n\nThis allows us to collaborate, provide guidance and review development work in real time.\n\n## Workplace Requirements\n\nYou must have:\n\n- Fast, reliable internet\n- A quiet, private workspace\n- No background noise or interruptions during working hours\n\n**Important:** If your workspace is consistently noisy or your internet connection is unreliable, we may end the engagement.\n\n## Your Responsibilities\n\n**1. Web Development**\n- Fix bugs in our existing web application\n- Build new features and improve existing functionality\n- Work with front-end and back-end systems\n\n**2. iPhone App Development**\n- Build and maintain our iPhone application\n- Develop new features and fix bugs\n\n**3. Social Media API Development**\n- Build and manage applications for automated social media posting\n- Develop integrations for Facebook, TikTok, LinkedIn and YouTube\n- Connect social media APIs to our existing platform\n\n**4. AI-Assisted Development**\n- Use Claude Code to write and improve code\n- Carefully review, test and verify AI-generated code\n- Follow development instructions provided by our lead developer\n\n**5. Software Testing**\n- Perform manual software testing\n- Create and run automated tests\n- Identify, reproduce and document bugs\n\n**6. Social Media Marketing**\n- Assist with social media marketing tasks\n- Support automated content publishing and related workflows\n\n## Required Skills\n\n**Web Development**\n- Good understanding of front-end and back-end development\n- Knowledge of databases, APIs, testing and deployment\n- Experience with at least one web framework, such as:\n  - Django\n  - Laravel\n  - Ruby on Rails\n  - Node.js or similar\n\n**Mobile Development**\n- Experience building iPhone applications\n\n**AI Development Tools**\n- Comfortable using Claude Code for software development\n- Able to review and verify AI-generated code\n\n**API Integration**\n- Experience working with REST APIs\n- Experience with social media APIs, particularly Facebook, TikTok, LinkedIn or YouTube\n\n**Software Testing**\n- Manual testing experience\n- Automated testing experience\n- Ability to identify and reproduce software bugs\n\n**Other Requirements**\n- Comfortable using Git\n- Clear written and spoken English\n- Willingness to ask questions when instructions are unclear\n- Ability to work closely with our lead developer\n\n## Nice to Have\n\n- A Mac computer for development\n- Experience building Microsoft Windows desktop applications\n- Social media marketing experience\n- Linux server administration\n- AWS or other cloud hosting experience\n\n## How to Apply\n\n**Important: Start your proposal with the word \"Brisbane\".**\n\nThis confirms you have read the job advertisement.\n\nPlease answer the following questions:\n\n1. **Location:** What city and time zone do you live in?\n\n2. **Web Development:** Describe a web application you worked on, including the framework used and what you built.\n\n3. **iPhone Development:** Describe an iPhone application you worked on and your contribution.\n\n4. **Claude Code:** How have you used Claude Code or similar AI coding tools in your development work?\n\n5. **Social Media APIs:** Which social media APIs have you worked with, and what did you build?\n\n6. **Software Testing:** What experience do you have with manual and automated testing?\n\n7. **Development Computer:** Do you use a Mac or Windows PC?\n\n\n## Selection Process\n\nShortlisted applicants will be invited to complete a **short paid test task** to demonstrate their development skills.\n\nSuccessful applicants will begin with the part-time trial, with the opportunity to move into a full-time position.",
+  "firstSeenAt": "2026-10-28T08:32:11.883Z",
+  "publishTime": "2026-10-28T08:07:37.848Z",
+  "budgetAmount": null,
+  "clientRating": 0,
+  "clientCountry": "Australia",
+  "enterpriseJob": false,
+  "personsToHire": 1,
+  "budgetCurrency": null,
+  "customJobScore": 1.5,
+  "engagementType": "FULL_TIME",
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "1110580482566246400",
+      "name": "API Integration",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626795211276288",
+      "name": "Web Development",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1484275089215770624",
+      "name": "Full-Stack Development",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "2096951345291300864",
+      "name": "Claude Code",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626749656940544",
+      "name": "iOS Development",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "IntermediateLevel",
+  "hourlyBudgetMax": 5,
+  "hourlyBudgetMin": 3,
+  "totalApplicants": 4,
+  "clientTotalSpent": 146.05,
+  "repostDetectedAt": null,
+  "clientCountryCode": "AUS",
+  "clientReviewCount": 0,
+  "sourcingTimestamp": null,
+  "engagementDuration": "More than 6 months",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "# Web Developer Using Claude Code\n**Location:** Indonesia or Philippines (Remote)  \n**Employment:** Part-time trial, then full-time  \n**Working Hours:** Monday to Friday\n\n## About Us\n\nWe are an Australian property restoration and cleaning company.\n\nWe run our entire business on our own web platform, including:\n\n- Job management and dispatch\n- Quotes and invoicing\n- Customer portal\n- Email, SMS and phone calling\n- iPhone application\n- Social media integrations\n\nWe are looking for a developer to join our small team.\n\nYou will work directly with our lead developer, who will plan tasks, provide guidance and review your code.\n\nThe role includes **web development, mobile app development, software testing and some social media marketing tasks.**\n\n## Location Requirements\n\nYou must live in a time zone close to Australia.\n\n**Preferred countries:**\n- Indonesia\n- Philippines\n\n## Working Hours and Trial Period\n\n**Part-Time Trial:**\n- 4 hours per day, Monday to Friday\n- Brisbane: 8:00 am to 12:00 pm\n- Manila: 6:00 am to 10:00 am\n- Jakarta: 5:00 am to 9:00 am\n- Trial duration: 3 to 6 months, depending on performance\n\n**After the Trial:**\n- Full-time employment\n- 40 hours per week\n- Monday to Friday\n\n\n## How We Work\n\nAll working hours are spent in a Zoom session with our lead developer.\n\nYou must share your screen throughout the session while working.\n\nThis allows us to collaborate, provide guidance and review development work in real time.\n\n## Workplace Requirements\n\nYou must have:\n\n- Fast, reliable internet\n- A quiet, private workspace\n- No background noise or interruptions during working hours\n\n**Important:** If your workspace is consistently noisy or your internet connection is unreliable, we may end the engagement.\n\n## Your Responsibilities\n\n**1. Web Development**\n- Fix bugs in our existing web application\n- Build new features and improve existing functionality\n- Work with front-end and back-end systems\n\n**2. iPhone App Development**\n- Build and maintain our iPhone application\n- Develop new features and fix bugs\n\n**3. Social Media API Development**\n- Build and manage applications for automated social media posting\n- Develop integrations for Facebook, TikTok, LinkedIn and YouTube\n- Connect social media APIs to our existing platform\n\n**4. AI-Assisted Development**\n- Use Claude Code to write and improve code\n- Carefully review, test and verify AI-generated code\n- Follow development instructions provided by our lead developer\n\n**5. Software Testing**\n- Perform manual software testing\n- Create and run automated tests\n- Identify, reproduce and document bugs\n\n**6. Social Media Marketing**\n- Assist with social media marketing tasks\n- Support automated content publishing and related workflows\n\n## Required Skills\n\n**Web Development**\n- Good understanding of front-end and back-end development\n- Knowledge of databases, APIs, testing and deployment\n- Experience with at least one web framework, such as:\n  - Django\n  - Laravel\n  - Ruby on Rails\n  - Node.js or similar\n\n**Mobile Development**\n- Experience building iPhone applications\n\n**AI Development Tools**\n- Comfortable using Claude Code for software development\n- Able to review and verify AI-generated code\n\n**API Integration**\n- Experience working with REST APIs\n- Experience with social media APIs, particularly Facebook, TikTok, LinkedIn or YouTube\n\n**Software Testing**\n- Manual testing experience\n- Automated testing experience\n- Ability to identify and reproduce software bugs\n\n**Other Requirements**\n- Comfortable using Git\n- Clear written and spoken English\n- Willingness to ask questions when instructions are unclear\n- Ability to work closely with our lead developer\n\n## Nice to Have\n\n- A Mac computer for development\n- Experience building Microsoft Windows desktop applications\n- Social media marketing experience\n- Linux server administration\n- AWS or other cloud hosting experience\n\n## How to Apply\n\n**Important: Start your proposal with the word \"Brisbane\".**\n\nThis confirms you have read the job advertisement.\n\nPlease answer the following questions:\n\n1. **Location:** What city and time zone do you live in?\n\n2. **Web Development:** Describe a web application you worked on, including the framework used and what you built.\n\n3. **iPhone Development:** Describe an iPhone application you worked on and your contribution.\n\n4. **Claude Code:** How have you used Claude Code or similar AI coding tools in your development work?\n\n5. **Social Media APIs:** Which social media APIs have you worked with, and what did you build?\n\n6. **Software Testing:** What experience do you have with manual and automated testing?\n\n7. **Development Computer:** Do you use a Mac or Windows PC?\n\n\n## Selection Process\n\nShortlisted applicants will be invited to complete a **short paid test task** to demonstrate their development skills.\n\nSuccessful applicants will begin with the part-time trial, with the opportunity to move into a full-time position.",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": true,
+  "engagementDurationWeeks": 52,
+  "clientHasFinancialPrivacy": false
+}

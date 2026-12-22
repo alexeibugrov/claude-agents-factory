@@ -1,0 +1,101 @@
+{
+  "url": "https://www.upwork.com/jobs/~022113955293784623189",
+  "jobId": "2113955293784623189",
+  "title": "**Claude Automation Developer — Complete Invoicing, Migrate AI Workflows & Build Dashboard**",
+  "skills": [
+    "Automation",
+    "Business Process Automation",
+    "Data Extraction",
+    "Dashboard",
+    "AI Builder",
+    "API Integration",
+    "Web Development"
+  ],
+  "source": "upwork.com",
+  "jobType": "HOURLY",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022113955293784623189",
+  "salaryMax": 60,
+  "salaryMin": 30,
+  "scrapedAt": "2026-10-24T11:52:04.317Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-24T11:26:32.468Z",
+  "lastSeenAt": "2026-10-24T11:52:04.317Z",
+  "repostOfId": null,
+  "salaryType": "HOURLY",
+  "contentHash": "70b41f59a1822ffde03181ec703dd0c3239bd3ec2183507fe71d4695c46f354f",
+  "description": "Scope\n\n* Invoice automation: Finish the existing Claude/Zoho workflow, including validation, duplicate prevention, approvals and error handling.\n* Business workflows: Review the morning/evening control tower, daily business brief and subcontractor opportunity watch. Recommend what to keep, migrate or improve.\n* Sales automation: Coordinate with the GHL specialist on enquiry capture, qualification, consultation bookings, quote follow-up and installation handover. Connect sales status and outstanding actions to the dashboard.\n* Worker sourcing: Build a daily shortlist of potential electricians, solar installers and trade assistants using agreed, accessible sources. Explore Facebook and other recruitment channels, confirming access limitations first. Include source links, stated experience, availability and details needing verification.\n* Central dashboard: Bring together jobs, invoices, sales, opportunities, potential workers, priorities and approval requests.\n* Reliability and handover: Add scheduled runs, run history, failure alerts, testing and clear documentation.\n\nDelivery: Complete invoicing first. Scope and price the remaining workflows as separate milestones. The GHL specialist owns CRM and sales configuration; the Claude developer owns the AI workflows and dashboard integrations.\n\nInvoices, outreach and outgoing communications require my approval. I’m open to simpler or more cost-effective approaches.",
+  "firstSeenAt": "2026-10-24T11:52:04.317Z",
+  "publishTime": "2026-10-24T11:26:40.799Z",
+  "budgetAmount": null,
+  "clientRating": 0,
+  "clientCountry": "Australia",
+  "enterpriseJob": false,
+  "personsToHire": 1,
+  "budgetCurrency": null,
+  "customJobScore": 1.5,
+  "engagementType": "PART_TIME",
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "1031626717876699136",
+      "name": "Automation",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1192876963991666688",
+      "name": "Business Process Automation",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626730153426944",
+      "name": "Data Extraction",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1225465936942960640",
+      "name": "Dashboard",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1691099313604145152",
+      "name": "AI Builder",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1110580482566246400",
+      "name": "API Integration",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626795211276288",
+      "name": "Web Development",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "ExpertLevel",
+  "hourlyBudgetMax": 60,
+  "hourlyBudgetMin": 30,
+  "totalApplicants": 29,
+  "clientTotalSpent": 207.03,
+  "repostDetectedAt": null,
+  "clientCountryCode": "AUS",
+  "clientReviewCount": 0,
+  "sourcingTimestamp": null,
+  "engagementDuration": "1 to 3 months",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "Scope\n\n* Invoice automation: Finish the existing Claude/Zoho workflow, including validation, duplicate prevention, approvals and error handling.\n* Business workflows: Review the morning/evening control tower, daily business brief and subcontractor opportunity watch. Recommend what to keep, migrate or improve.\n* Sales automation: Coordinate with the GHL specialist on enquiry capture, qualification, consultation bookings, quote follow-up and installation handover. Connect sales status and outstanding actions to the dashboard.\n* Worker sourcing: Build a daily shortlist of potential electricians, solar installers and trade assistants using agreed, accessible sources. Explore Facebook and other recruitment channels, confirming access limitations first. Include source links, stated experience, availability and details needing verification.\n* Central dashboard: Bring together jobs, invoices, sales, opportunities, potential workers, priorities and approval requests.\n* Reliability and handover: Add scheduled runs, run history, failure alerts, testing and clear documentation.\n\nDelivery: Complete invoicing first. Scope and price the remaining workflows as separate milestones. The GHL specialist owns CRM and sales configuration; the Claude developer owns the AI workflows and dashboard integrations.\n\nInvoices, outreach and outgoing communications require my approval. I’m open to simpler or more cost-effective approaches.",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": true,
+  "engagementDurationWeeks": 9,
+  "clientHasFinancialPrivacy": false
+}

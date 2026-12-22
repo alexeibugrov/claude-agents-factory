@@ -1,0 +1,94 @@
+{
+  "url": "https://www.upwork.com/jobs/~022115519861740219537",
+  "jobId": "2115519861740219537",
+  "title": "Backend & Automation Engineer needed for AI-Agent MVP (Playwright + LLM)",
+  "skills": [
+    "Web Scraping",
+    "Large Language Model",
+    "ai agent orchestration",
+    "Node.js",
+    "API Integration",
+    "Redis"
+  ],
+  "source": "upwork.com",
+  "jobType": "HOURLY",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022115519861740219537",
+  "salaryMax": 120,
+  "salaryMin": 30,
+  "scrapedAt": "2026-10-28T19:31:59.704Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-28T19:03:34.622Z",
+  "lastSeenAt": "2026-10-28T19:31:59.704Z",
+  "repostOfId": null,
+  "salaryType": "HOURLY",
+  "contentHash": "525fb59ead79414bafd9a9e7d0d236d153432e02708926186b09a59f37b886f3",
+  "description": "Job Title\n\nThe Next Paradigm of AI: Backend Architect Wanted for a Stealth Autonomous Agent Engine\n\nJob Description\n\n\nThe Paradigm Shift\n\nText-based chatbots and LLMs that just analyze data are officially history. A massive evolutionary leap in AI has been discovered, and we have figured out how to operationalize it.\nWe are building a stealth-mode, action-oriented AI system that bridges natural human intent with autonomous internet-wide execution through a deceptively simple interface. We are not building a wrapper. We are not building an information retrieval tool. We are creating an invisible, hyper-efficient digital agent that will grant users an unprecedented advantage in their daily lives—something the consumer market has never experienced before.\nThe architecture is validated. The strategic entry point is locked. We are now quietly assembling the elite engineering foundation to bring this engine to life.\n\n\nCore Tech Stack & Requirements\n\n• Web Automation: Expert-level proficiency with Playwright or Puppeteer (Python or Node.js).\n• Bot Mitigation Bypassing: Proven experience bypassing advanced anti-scraping and bot-detection systems (e.g., Cloudflare, Akamai) using stealth plugins, residential proxy management (Bright Data/Oxylabs), and browser fingerprinting.\n• AI Integration: Experience with LLM tool-calling/function-calling interfaces (OpenAI API / Anthropic API) and vision models for structured data extraction.\n• Backend & Queues: Experience building robust asynchronous task worker systems (e.g., Redis, Celery, BullMQ) to handle long-running browser automation tasks outside the main request loop.\n\nScope of Work (Phase 1 MVP)\n\n1. Set up an API endpoint that receives an incoming webhook payload (simulating an inbox message with text and an image URL).\n2. Pass the payload to a Vision/Text LLM to output a clean, structured JSON object of user intent.\n3. Trigger a headless browser script that logs into a specified web platform, searches for the item based on the JSON criteria, and adds the target item to the shopping cart.\n4. Navigate to the checkout screen and generate a secure checkout/payment callback link to send back to the user.",
+  "firstSeenAt": "2026-10-28T19:31:59.704Z",
+  "publishTime": "2026-10-28T19:05:39.378Z",
+  "budgetAmount": null,
+  "clientRating": 5,
+  "clientCountry": "United Kingdom",
+  "enterpriseJob": false,
+  "personsToHire": 1,
+  "budgetCurrency": null,
+  "customJobScore": 2.35,
+  "engagementType": "FULL_TIME",
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "1504884906003529729",
+      "name": "Web Scraping",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1631308909744410624",
+      "name": "Large Language Model",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "2098024799226023936",
+      "name": "ai agent orchestration",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626762999021568",
+      "name": "Node.js",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1110580482566246400",
+      "name": "API Integration",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626774218784768",
+      "name": "Redis",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "ExpertLevel",
+  "hourlyBudgetMax": 120,
+  "hourlyBudgetMin": 30,
+  "totalApplicants": 34,
+  "clientTotalSpent": 573.48,
+  "repostDetectedAt": null,
+  "clientCountryCode": "GBR",
+  "clientReviewCount": 2,
+  "sourcingTimestamp": null,
+  "engagementDuration": "More than 6 months",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "Job Title\n\nThe Next Paradigm of AI: Backend Architect Wanted for a Stealth Autonomous Agent Engine\n\nJob Description\n\n\nThe Paradigm Shift\n\nText-based chatbots and LLMs that just analyze data are officially history. A massive evolutionary leap in AI has been discovered, and we have figured out how to operationalize it.\nWe are building a stealth-mode, action-oriented AI system that bridges natural human intent with autonomous internet-wide execution through a deceptively simple interface. We are not building a wrapper. We are not building an information retrieval tool. We are creating an invisible, hyper-efficient digital agent that will grant users an unprecedented advantage in their daily lives—something the consumer market has never experienced before.\nThe architecture is validated. The strategic entry point is locked. We are now quietly assembling the elite engineering foundation to bring this engine to life.\n\n\nCore Tech Stack & Requirements\n\n• Web Automation: Expert-level proficiency with Playwright or Puppeteer (Python or Node.js).\n• Bot Mitigation Bypassing: Proven experience bypassing advanced anti-scraping and bot-detection systems (e.g., Cloudflare, Akamai) using stealth plugins, residential proxy management (Bright Data/Oxylabs), and browser fingerprinting.\n• AI Integration: Experience with LLM tool-calling/function-calling interfaces (OpenAI API / Anthropic API) and vision models for structured data extraction.\n• Backend & Queues: Experience building robust asynchronous task worker systems (e.g., Redis, Celery, BullMQ) to handle long-running browser automation tasks outside the main request loop.\n\nScope of Work (Phase 1 MVP)\n\n1. Set up an API endpoint that receives an incoming webhook payload (simulating an inbox message with text and an image URL).\n2. Pass the payload to a Vision/Text LLM to output a clean, structured JSON object of user intent.\n3. Trigger a headless browser script that logs into a specified web platform, searches for the item based on the JSON criteria, and adds the target item to the shopping cart.\n4. Navigate to the checkout screen and generate a secure checkout/payment callback link to send back to the user.",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": true,
+  "engagementDurationWeeks": 52,
+  "clientHasFinancialPrivacy": false
+}

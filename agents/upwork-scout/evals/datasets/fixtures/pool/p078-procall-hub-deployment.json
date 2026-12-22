@@ -1,0 +1,87 @@
+{
+  "url": "https://www.upwork.com/jobs/~022114471772287973496",
+  "jobId": "2114471772287973496",
+  "title": "ProCall Hub Deployment",
+  "skills": [
+    "Web Development",
+    "Docker",
+    "Git",
+    "Node.js",
+    "NodeJS Framework"
+  ],
+  "source": "upwork.com",
+  "jobType": "FIXED",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022114471772287973496",
+  "salaryMax": 1500,
+  "salaryMin": 1500,
+  "scrapedAt": "2026-10-25T21:52:27.611Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-25T21:38:50.465Z",
+  "lastSeenAt": "2026-10-25T21:52:27.611Z",
+  "repostOfId": null,
+  "salaryType": "FIXED",
+  "contentHash": "5cb099e35ab231a5e1a15088fab498f34cd002fb7b78679e8ed06efee674cc68",
+  "description": "Title: Deploy a Node.js 22 business app to a cloud VPS (Docker, Caddy, HTTPS, backups, monitoring)\nEstimated hours: 22-30\n\nDescription\nWe're a new home-services call center (experienced team) launching our internal business app in the next 30 days. The app is already built and runs locally. We need an experienced DevOps or Node.js engineer to put it on a production cloud server, make sure everything works, and hand us a simple runbook.\n\nAbout the app\n• Node.js 22, plain JavaScript, no npm packages; built-in http server with a small router\n• Data in one JSON file on disk (data/db.json); uploads in a data folder\n• Docker image (node:22-alpine) and docker-compose.yml with Caddy for HTTPS are included; also runs as a Linux service behind Caddy\n• Health check at /healthz; settings through environment variables\n• Code in a private GitHub repository (access given after hire and NDA)\n\nScope\n1. Help us choose and set up the hosting account (US East VPS with a permanent disk, snapshots and Docker; we'll pay the host directly).\n2. Harden the server: SSH keys only, firewall (80, 443 only), automatic security updates, non-root user.\n3. Deploy production with docker-compose and Caddy; point myserviceprocall.com and set up HTTPS.\n4. Set up a smaller staging copy on its own subdomain.\n5. Persistent /data volume; daily server snapshots plus a nightly off-server copy of the data folder; run one test restore.\n6. Uptime monitoring with text/email alerts, log rotation, and a simple status page.\n7. A deploy script or GitHub Actions workflow: push to deploy to staging, one command to promote to production, one-step rollback.\n8. Test the app end to end with us: sign-in, main screens, email sending (SMTP), file uploads, restart survival.\n9. A short runbook: how to deploy, roll back, restore, rotate secrets and check health.\nOut of scope for this job (possible follow-on work): moving the data to PostgreSQL, file storage in the cloud, a background worker, new features and integrations.\nDeliverables: a working production and staging site over HTTPS, backups with one tested restore, monitoring, the deploy workflow, the runbook, and all accounts and keys handed over to us.\nRequired skills: Linux server administration, Docker and docker-compose, Caddy or Nginx, DNS and SSL, Node.js, GitHub Actions, backups and monitoring.\nNice to have: PostgreSQL, S3-compatible storage, experience with CRMs, call centers or field-service software.\n\nTimeline: start this week; finish within 7–10 days.\nScreening questions\n1. Describe a Node.js app you deployed to a VPS with Docker. Which host, and how did you handle backups?\n2. How would you keep the JSON data file safe across deploys and restarts?\n3. Which host would you recommend for us, and why?\n4. How many hours do you estimate, and what's your fixed price for the scope above?\n5. Are you available for follow-on work (a database migration and feature releases) over the next 3 months?\nThe NDA and an agreement assigning all work product to Service ProCall are signed before code access.",
+  "firstSeenAt": "2026-10-25T21:52:27.611Z",
+  "publishTime": "2026-10-25T21:38:56.145Z",
+  "budgetAmount": 1500,
+  "clientRating": 0,
+  "clientCountry": "United States",
+  "enterpriseJob": false,
+  "personsToHire": 1,
+  "budgetCurrency": "USD",
+  "customJobScore": 1,
+  "engagementType": null,
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "1031626795211276288",
+      "name": "Web Development",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626732393185280",
+      "name": "Docker",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626741293498368",
+      "name": "Git",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626762999021568",
+      "name": "Node.js",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1484275193301618688",
+      "name": "NodeJS Framework",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "IntermediateLevel",
+  "hourlyBudgetMax": null,
+  "hourlyBudgetMin": null,
+  "totalApplicants": null,
+  "clientTotalSpent": 0,
+  "repostDetectedAt": null,
+  "clientCountryCode": "USA",
+  "clientReviewCount": 0,
+  "sourcingTimestamp": null,
+  "engagementDuration": "Less than 1 month",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "Title: Deploy a Node.js 22 business app to a cloud VPS (Docker, Caddy, HTTPS, backups, monitoring)\nEstimated hours: 22-30\n\nDescription\nWe're a new home-services call center (experienced team) launching our internal business app in the next 30 days. The app is already built and runs locally. We need an experienced DevOps or Node.js engineer to put it on a production cloud server, make sure everything works, and hand us a simple runbook.\n\nAbout the app\n• Node.js 22, plain JavaScript, no npm packages; built-in http server with a small router\n• Data in one JSON file on disk (data/db.json); uploads in a data folder\n• Docker image (node:22-alpine) and docker-compose.yml with Caddy for HTTPS are included; also runs as a Linux service behind Caddy\n• Health check at /healthz; settings through environment variables\n• Code in a private GitHub repository (access given after hire and NDA)\n\nScope\n1. Help us choose and set up the hosting account (US East VPS with a permanent disk, snapshots and Docker; we'll pay the host directly).\n2. Harden the server: SSH keys only, firewall (80, 443 only), automatic security updates, non-root user.\n3. Deploy production with docker-compose and Caddy; point myserviceprocall.com and set up HTTPS.\n4. Set up a smaller staging copy on its own subdomain.\n5. Persistent /data volume; daily server snapshots plus a nightly off-server copy of the data folder; run one test restore.\n6. Uptime monitoring with text/email alerts, log rotation, and a simple status page.\n7. A deploy script or GitHub Actions workflow: push to deploy to staging, one command to promote to production, one-step rollback.\n8. Test the app end to end with us: sign-in, main screens, email sending (SMTP), file uploads, restart survival.\n9. A short runbook: how to deploy, roll back, restore, rotate secrets and check health.\nOut of scope for this job (possible follow-on work): moving the data to PostgreSQL, file storage in the cloud, a background worker, new features and integrations.\nDeliverables: a working production and staging site over HTTPS, backups with one tested restore, monitoring, the deploy workflow, the runbook, and all accounts and keys handed over to us.\nRequired skills: Linux server administration, Docker and docker-compose, Caddy or Nginx, DNS and SSL, Node.js, GitHub Actions, backups and monitoring.\nNice to have: PostgreSQL, S3-compatible storage, experience with CRMs, call centers or field-service software.\n\nTimeline: start this week; finish within 7–10 days.\nScreening questions\n1. Describe a Node.js app you deployed to a VPS with Docker. Which host, and how did you handle backups?\n2. How would you keep the JSON data file safe across deploys and restarts?\n3. Which host would you recommend for us, and why?\n4. How many hours do you estimate, and what's your fixed price for the scope above?\n5. Are you available for follow-on work (a database migration and feature releases) over the next 3 months?\nThe NDA and an agreement assigning all work product to Service ProCall are signed before code access.",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": true,
+  "engagementDurationWeeks": 3,
+  "clientHasFinancialPrivacy": false
+}

@@ -1,0 +1,115 @@
+{
+  "url": "https://www.upwork.com/jobs/~022114494312997978935",
+  "jobId": "2114494312997978935",
+  "title": "GTM Engineer / RevOps Mentor (Clay, Make, n8n, HubSpot) for One-on-One Training",
+  "skills": [
+    "HubSpot",
+    "Marketing Automation",
+    "CRM Automation",
+    "Clay",
+    "Make.com",
+    "n8n",
+    "Lead Generation",
+    "API Integration",
+    "Email Deliverability"
+  ],
+  "source": "upwork.com",
+  "jobType": "HOURLY",
+  "premium": true,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022114494312997978935",
+  "salaryMax": null,
+  "salaryMin": null,
+  "scrapedAt": "2026-10-25T23:21:47.292Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-25T23:08:24.701Z",
+  "lastSeenAt": "2026-10-25T23:21:47.292Z",
+  "repostOfId": null,
+  "salaryType": "HOURLY",
+  "contentHash": "70a800eb4111afa0948e2c3be38af057c933a83628e1e9ee3ff642e21a436c74",
+  "description": "I'm looking for a working GTM engineer or technical RevOps specialist to mentor a beginner one-on-one. English and Spanish strongly preferred; sessions are in English.\n\nThe schedule runs from November 2026 to April 2027:\n- November to January: two one-hour sessions a week.\n- February to April: one one-hour session a week.\nAll sessions are on Zoom, in the mornings, Central Mexico time.\n\nThere is a strict curriculum already in place, and the tutor is expected to follow it session by session.\n\nWhat you'll do:\n- Teach the curriculum: HubSpot, webhooks and JSON with Make and n8n, Clay enrichment and Claygent, cold email setup and deliverability, and AI prompting.\n- Assign weekly homework and check it in the next session.\n- Run regular live checks: review the build on screen, add a bug to fix, and ask for the reasoning to be explained.\n- Toward the end, run timed practice builds.\n\nMust have:\n- Hands-on, current experience with Clay, Make or n8n, and a CRM (HubSpot preferred).\n- Comfortable teaching a beginner step by step on screen share.\n- Reliable: on time, prepared, and gives at least 24 hours' notice to reschedule.\n\nI need someone who sets clear tasks, follows up, and gives honest feedback.\n\nNice to have: experience at a Clay partner agency or on a B2B sales team.\n\nHow it works: before each session you'll receive the topic from the curriculum. After each session, send a short written note: what was covered, the homework set, and anything to watch.\n\nThe first session is a paid trial. If it goes well, we continue with the full schedule.\n\nTo apply: send a 2-minute Loom of one working workflow you built (Clay, a webhook and a CRM), share your hourly rate, and confirm Tuesday and Friday mornings, Central Mexico time, work for you.",
+  "firstSeenAt": "2026-10-25T23:21:47.292Z",
+  "publishTime": "2026-10-25T23:08:39.860Z",
+  "budgetAmount": null,
+  "clientRating": 5,
+  "clientCountry": "Mexico",
+  "enterpriseJob": false,
+  "personsToHire": 1,
+  "budgetCurrency": null,
+  "customJobScore": 2.65,
+  "engagementType": "PART_TIME",
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "1031626745198395392",
+      "name": "HubSpot",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626756418158592",
+      "name": "Marketing Automation",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1549040408135077888",
+      "name": "CRM Automation",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1045317617563238400",
+      "name": "Clay",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1225465944849223680",
+      "name": "Make.com",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1733104400597401607",
+      "name": "n8n",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626753582809088",
+      "name": "Lead Generation",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1110580482566246400",
+      "name": "API Integration",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626734704246784",
+      "name": "Email Deliverability",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "ExpertLevel",
+  "hourlyBudgetMax": null,
+  "hourlyBudgetMin": null,
+  "totalApplicants": 0,
+  "clientTotalSpent": 120,
+  "repostDetectedAt": null,
+  "clientCountryCode": "MEX",
+  "clientReviewCount": 3,
+  "sourcingTimestamp": "2026-10-25T23:09:32.384Z",
+  "engagementDuration": "3 to 6 months",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "I'm looking for a working GTM engineer or technical RevOps specialist to mentor a beginner one-on-one. English and Spanish strongly preferred; sessions are in English.\n\nThe schedule runs from November 2026 to April 2027:\n- November to January: two one-hour sessions a week.\n- February to April: one one-hour session a week.\nAll sessions are on Zoom, in the mornings, Central Mexico time.\n\nThere is a strict curriculum already in place, and the tutor is expected to follow it session by session.\n\nWhat you'll do:\n- Teach the curriculum: HubSpot, webhooks and JSON with Make and n8n, Clay enrichment and Claygent, cold email setup and deliverability, and AI prompting.\n- Assign weekly homework and check it in the next session.\n- Run regular live checks: review the build on screen, add a bug to fix, and ask for the reasoning to be explained.\n- Toward the end, run timed practice builds.\n\nMust have:\n- Hands-on, current experience with Clay, Make or n8n, and a CRM (HubSpot preferred).\n- Comfortable teaching a beginner step by step on screen share.\n- Reliable: on time, prepared, and gives at least 24 hours' notice to reschedule.\n\nI need someone who sets clear tasks, follows up, and gives honest feedback.\n\nNice to have: experience at a Clay partner agency or on a B2B sales team.\n\nHow it works: before each session you'll receive the topic from the curriculum. After each session, send a short written note: what was covered, the homework set, and anything to watch.\n\nThe first session is a paid trial. If it goes well, we continue with the full schedule.\n\nTo apply: send a 2-minute Loom of one working workflow you built (Clay, a webhook and a CRM), share your hourly rate, and confirm Tuesday and Friday mornings, Central Mexico time, work for you.",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": true,
+  "engagementDurationWeeks": 18,
+  "clientHasFinancialPrivacy": false
+}

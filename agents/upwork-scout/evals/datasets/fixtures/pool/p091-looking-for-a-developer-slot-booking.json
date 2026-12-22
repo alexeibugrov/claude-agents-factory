@@ -1,0 +1,192 @@
+{
+  "url": "https://www.upwork.com/jobs/~022114712323675890795",
+  "jobId": "2114712323675890795",
+  "title": "Looking for a Developer – Slot Booking Automation",
+  "skills": [
+    "Cloudflare",
+    "DevOps",
+    "Web Application Security",
+    "Linux System Administration",
+    "Amazon Web Services",
+    "Security Infrastructure",
+    "System Administration",
+    "NGINX",
+    "Cybersecurity Tool",
+    "Docker",
+    "GitHub",
+    "AWS CloudFront",
+    "CI/CD",
+    "GitLab",
+    "MySQL",
+    "PostgreSQL",
+    "WordPress Security",
+    "WordPress",
+    "Magento 2",
+    "phpBB"
+  ],
+  "source": "upwork.com",
+  "jobType": "HOURLY",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022114712323675890795",
+  "salaryMax": null,
+  "salaryMin": null,
+  "scrapedAt": "2026-10-26T13:53:04.416Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-26T13:34:42.542Z",
+  "lastSeenAt": "2026-10-26T13:53:04.416Z",
+  "repostOfId": null,
+  "salaryType": "HOURLY",
+  "contentHash": "a68de2e24fb6b61d27bfaa169c6669b71b05f3dd81cbb64300589672ecd84edd",
+  "description": "I need a developer to help with a slot booking website protected by Cloudflare. The site returns 403 and 429 errors when requests are sent too frequently.I currently send requests every 45 seconds, but slots get taken by others before my request succeeds. I need a solution to send requests every 10–15 seconds while handling Cloudflare protections effectively.If you have experience with Cloudflare bypasses and high-frequency booking automation, please contact me.",
+  "firstSeenAt": "2026-10-26T13:53:04.416Z",
+  "publishTime": "2026-10-26T13:35:52.261Z",
+  "budgetAmount": null,
+  "clientRating": 0,
+  "clientCountry": "India",
+  "enterpriseJob": false,
+  "personsToHire": 0,
+  "budgetCurrency": null,
+  "customJobScore": 0,
+  "engagementType": "PART_TIME",
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "1031626725023793152",
+      "name": "Cloudflare",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626731499798528",
+      "name": "DevOps",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626794888314880",
+      "name": "Web Application Security",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626754589442048",
+      "name": "Linux System Administration",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "996364628012691471",
+      "name": "Amazon Web Services",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626778568278016",
+      "name": "Security Infrastructure",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626784536772608",
+      "name": "System Administration",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626762785112064",
+      "name": "NGINX",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1484275082316140544",
+      "name": "Cybersecurity Tool",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626732393185280",
+      "name": "Docker",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626741322858496",
+      "name": "GitHub",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626718216437760",
+      "name": "AWS CloudFront",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1110580518297522176",
+      "name": "CI/CD",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626741335441408",
+      "name": "GitLab",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "996364627995914247",
+      "name": "MySQL",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "996364628000108546",
+      "name": "PostgreSQL",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1534904342896001024",
+      "name": "WordPress Security",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1052162208999198724",
+      "name": "WordPress",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626755600269312",
+      "name": "Magento 2",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626768892018688",
+      "name": "phpBB",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "IntermediateLevel",
+  "hourlyBudgetMax": null,
+  "hourlyBudgetMin": null,
+  "totalApplicants": 5,
+  "clientTotalSpent": 0,
+  "repostDetectedAt": null,
+  "clientCountryCode": "IND",
+  "clientReviewCount": 0,
+  "sourcingTimestamp": null,
+  "engagementDuration": "Less than 1 month",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "I need a developer to help with a slot booking website protected by Cloudflare. The site returns 403 and 429 errors when requests are sent too frequently.I currently send requests every 45 seconds, but slots get taken by others before my request succeeds. I need a solution to send requests every 10–15 seconds while handling Cloudflare protections effectively.If you have experience with Cloudflare bypasses and high-frequency booking automation, please contact me.",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": null,
+  "engagementDurationWeeks": 3,
+  "clientHasFinancialPrivacy": false
+}

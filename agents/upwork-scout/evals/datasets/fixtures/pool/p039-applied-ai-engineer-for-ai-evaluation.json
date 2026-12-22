@@ -1,0 +1,73 @@
+{
+  "url": "https://www.upwork.com/jobs/~022115184946746174609",
+  "jobId": "2115184946746174609",
+  "title": "Applied AI Engineer for AI Evaluation",
+  "skills": [
+    "AgentCore",
+    "Amazon Bedrock",
+    "Python"
+  ],
+  "source": "upwork.com",
+  "jobType": "HOURLY",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022115184946746174609",
+  "salaryMax": 150,
+  "salaryMin": 100,
+  "scrapedAt": "2026-10-27T21:02:42.825Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-27T20:52:44.565Z",
+  "lastSeenAt": "2026-10-27T21:02:42.825Z",
+  "repostOfId": null,
+  "salaryType": "HOURLY",
+  "contentHash": "264f3f1813de00f4b83a59c2c43efac7418ae4c652f61ec0cf6020736a8b4474",
+  "description": "Applied AI Engineer (Contract)\n\nAbout the role\nUpstream Works Software is hiring a contract Applied AI Engineer to contribute to the setup of our agentic AI evaluation and demo environment on Amazon Bedrock AgentCore.\n\nUpstream Works is a Canadian software company with 25 years of experience in enterprise contact centre software, trusted by Cisco, Amazon Web Services and global partners.  \n\nOur platform brings AI into the contact centre, and this engagement will help us prove agent quality before it reaches customers.\n\nYou will own the hands on build: setting up AgentCore, creating a golden dataset and evaluation process, and delivering an end to end demo shaped around a real business use case. You will work closely with our Product Lead, who will define the business requirements the demo needs to meet.\n\nKey responsibilities\nThe work runs in three phases, each with a clear deliverable.\n\nSetup AWS AgentCore\nLead the setup of Amazon Bedrock AgentCore in our AWS environment, including Runtime, Observability and Evaluations.\nConfigure secure access, permissions and logging following AWS best practices.\nDocument the setup so our team can maintain and extend it.\n\nBuild the golden dataset and evaluation process\nWork with our Product Lead and subject matter experts to define realistic scenarios, expected responses and the steps the agent should take.\nBuild and version a golden dataset that reflects real contact centre interactions, using anonymized or synthetic data.\nDesign the evaluation approach, including success criteria, built in and custom evaluators, and a repeatable process for regression testing as the agent changes.\nReport on agent quality in a way business stakeholders can understand.\n\nBuild an end to end demo in AgentCore\nBuild a working agent and connect it to the tools and data the use case needs.\nShape the demo around the business requirements defined with our Product Lead, and iterate based on feedback.\nPrepare and present the demo to internal stakeholders.\n\nThroughout the engagement, you will share regular progress updates, flag risks early, and leave behind clear documentation and reusable components.\n\nRequired Qualifications\n3 or more years of hands on software or AI engineering experience, including building at least one LLM based application or agent that reached production or real users\nHands on experience with Amazon Bedrock and Amazon Bedrock AgentCore\nStrong Python skills, including APIs, SDKs and data handling\nExperience building AI agents with tool or function calling, retrieval, and at least one agent framework (for example, Strands, LangGraph, CrewAI or similar)\nExperience designing evaluations for non deterministic AI systems, such as golden datasets, success criteria, LLM as a judge, and regression testing\nWorking knowledge of core AWS services, including IAM, CloudWatch, Lambda and S3\nAbility to turn business requirements into a working technical solution with limited direction\nExcellent written and verbal English, and the ability to explain technical results to non-technical stakeholders\nAvailability for regular meetings during Eastern Time business hours\n\nWould Be An Asset\nExperience with conversational AI or voice agents (for example, Amazon Connect, Cisco or Genesys)\nAWS certifications, such as AWS Certified AI Practitioner, Machine Learning Engineer Associate or Solutions Architect Associate\nExperience with Model Context Protocol (MCP) or AgentCore Gateway\nExperience setting up evaluation in CI/CD pipelines\nExperience handling sensitive customer data, including anonymization and privacy requirements",
+  "firstSeenAt": "2026-10-27T21:02:42.825Z",
+  "publishTime": "2026-10-27T20:52:47.758Z",
+  "budgetAmount": null,
+  "clientRating": 0,
+  "clientCountry": "Canada",
+  "enterpriseJob": false,
+  "personsToHire": 1,
+  "budgetCurrency": null,
+  "customJobScore": 0,
+  "engagementType": "PART_TIME",
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "2098024629029556224",
+      "name": "AgentCore",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1691099315239923712",
+      "name": "Amazon Bedrock",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "996364628025274386",
+      "name": "Python",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "IntermediateLevel",
+  "hourlyBudgetMax": 150,
+  "hourlyBudgetMin": 100,
+  "totalApplicants": 7,
+  "clientTotalSpent": 0,
+  "repostDetectedAt": null,
+  "clientCountryCode": "CAN",
+  "clientReviewCount": 0,
+  "sourcingTimestamp": null,
+  "engagementDuration": "1 to 3 months",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "Applied AI Engineer (Contract)\n\nAbout the role\nUpstream Works Software is hiring a contract Applied AI Engineer to contribute to the setup of our agentic AI evaluation and demo environment on Amazon Bedrock AgentCore.\n\nUpstream Works is a Canadian software company with 25 years of experience in enterprise contact centre software, trusted by Cisco, Amazon Web Services and global partners.  \n\nOur platform brings AI into the contact centre, and this engagement will help us prove agent quality before it reaches customers.\n\nYou will own the hands on build: setting up AgentCore, creating a golden dataset and evaluation process, and delivering an end to end demo shaped around a real business use case. You will work closely with our Product Lead, who will define the business requirements the demo needs to meet.\n\nKey responsibilities\nThe work runs in three phases, each with a clear deliverable.\n\nSetup AWS AgentCore\nLead the setup of Amazon Bedrock AgentCore in our AWS environment, including Runtime, Observability and Evaluations.\nConfigure secure access, permissions and logging following AWS best practices.\nDocument the setup so our team can maintain and extend it.\n\nBuild the golden dataset and evaluation process\nWork with our Product Lead and subject matter experts to define realistic scenarios, expected responses and the steps the agent should take.\nBuild and version a golden dataset that reflects real contact centre interactions, using anonymized or synthetic data.\nDesign the evaluation approach, including success criteria, built in and custom evaluators, and a repeatable process for regression testing as the agent changes.\nReport on agent quality in a way business stakeholders can understand.\n\nBuild an end to end demo in AgentCore\nBuild a working agent and connect it to the tools and data the use case needs.\nShape the demo around the business requirements defined with our Product Lead, and iterate based on feedback.\nPrepare and present the demo to internal stakeholders.\n\nThroughout the engagement, you will share regular progress updates, flag risks early, and leave behind clear documentation and reusable components.\n\nRequired Qualifications\n3 or more years of hands on software or AI engineering experience, including building at least one LLM based application or agent that reached production or real users\nHands on experience with Amazon Bedrock and Amazon Bedrock AgentCore\nStrong Python skills, including APIs, SDKs and data handling\nExperience building AI agents with tool or function calling, retrieval, and at least one agent framework (for example, Strands, LangGraph, CrewAI or similar)\nExperience designing evaluations for non deterministic AI systems, such as golden datasets, success criteria, LLM as a judge, and regression testing\nWorking knowledge of core AWS services, including IAM, CloudWatch, Lambda and S3\nAbility to turn business requirements into a working technical solution with limited direction\nExcellent written and verbal English, and the ability to explain technical results to non-technical stakeholders\nAvailability for regular meetings during Eastern Time business hours\n\nWould Be An Asset\nExperience with conversational AI or voice agents (for example, Amazon Connect, Cisco or Genesys)\nAWS certifications, such as AWS Certified AI Practitioner, Machine Learning Engineer Associate or Solutions Architect Associate\nExperience with Model Context Protocol (MCP) or AgentCore Gateway\nExperience setting up evaluation in CI/CD pipelines\nExperience handling sensitive customer data, including anonymization and privacy requirements",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": null,
+  "engagementDurationWeeks": 9,
+  "clientHasFinancialPrivacy": false
+}

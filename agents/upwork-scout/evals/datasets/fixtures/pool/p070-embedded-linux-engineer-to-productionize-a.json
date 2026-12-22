@@ -1,0 +1,108 @@
+{
+  "url": "https://www.upwork.com/jobs/~022114709250107462397",
+  "jobId": "2114709250107462397",
+  "title": "Embedded Linux engineer to productionize a Raspberry Pi 5 + Hailo-8 edge AI appliance",
+  "skills": [
+    "Embedded Linux",
+    "Raspberry Pi",
+    "Embedded System",
+    "Firmware",
+    "Python",
+    "Embedded Operating System",
+    "Continuous Integration",
+    "A/B Testing"
+  ],
+  "source": "upwork.com",
+  "jobType": "HOURLY",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022114709250107462397",
+  "salaryMax": 100,
+  "salaryMin": 3,
+  "scrapedAt": "2026-10-26T13:53:04.416Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-26T13:22:29.653Z",
+  "lastSeenAt": "2026-10-26T13:53:04.416Z",
+  "repostOfId": null,
+  "salaryType": "HOURLY",
+  "contentHash": "13f86f18fd495e80673beaa3298111997b1a83f63400da66df83c27a3f872aa7",
+  "description": "About the project:\nWe have a working edge AI analytics application on Raspberry Pi 5 with a Hailo-8 accelerator. It runs computer vision on-device and outputs only anonymous counts and metrics, never video. The application is built and tested:\n\nC++17/20 inference binaries (HailoRT, GStreamer, OpenCV)\nA C++ process supervisor that manages the inference processes\nA Python service: FastAPI, MQTT, SQLite, scheduling\nUnit and integration tests, plus mock builds that run without hardware\n\nWhat we don't have is the production platform around it. Right now devices are set up by hand. We need someone experienced in embedded Linux to turn this into something we can install, update and support in the field without touching each device.\n\nScope of work:\nReproducible device image. Build a Raspberry Pi OS (64-bit) image with one command. It should include a pinned kernel, the HailoRT driver and runtime, our packaged applications, and models. Tooling could be rpi-image-gen, pi-gen, or Yocto if you can justify it.\nApplication packaging. Package our C++ and Python components as .deb packages or another standard format, using standard filesystem paths and systemd units. We'll do much of this ourselves first; we need you to review it and standardize it.\nSafe over-the-air updates. A/B system updates with automatic rollback triggered by our health endpoint, signed artifacts, and separate app-only updates. We expect Mender, but we're open to RAUC or SWUpdate with a reasoned recommendation.\nHandling the HailoRT kernel driver. A strategy for updating the kernel and OS without breaking the HailoRT kernel module.\nDevice hardening. No default credentials, non-root services, a firewall, an SSH policy, a read-only or overlay root filesystem where practical, a hardware watchdog, and protection against power loss and SD card wear.\nProvisioning and identity. Unique per-device credentials or certificates, plus a first-boot setup flow for device name, site and network.\nCI pipeline. Automated ARM64 builds, versioned releases and artifact signing. GitHub Actions or GitLab CI is preferred.\nDocumentation. A runbook covering how to build, release, provision a new device, roll out an update, and recover a failed device.\n\nMilestones (fixed price per milestone):\nM1: A reproducible image that boots and runs our application, built from a script in our repo.\nM2: Working OTA updates, including a live demo where a deliberately broken update rolls back automatically.\nM3: Hardening, provisioning and per-device identity complete.\nM4: CI pipeline and runbook delivered and handed off.\n\nRequired experience:\nShipping embedded Linux products to the field, not only servers or cloud\nRaspberry Pi or other ARM single-board computer image builds (pi-gen, rpi-image-gen, Yocto or Buildroot)\nOTA systems with A/B partitions and rollback (Mender, RAUC, SWUpdate)\nsystemd, Debian packaging, kernel modules / DKMS\nLinux security hardening for unattended devices\n\nNice to have:\nHailo, NVIDIA Jetson, or other edge AI accelerators\nCamera and GStreamer pipelines on embedded Linux\nFleet management platforms (Mender, balena)\n\nNot in scope:\nApplication logic, inference models, the API, or dashboards. Those stay with our team.\n\nTo apply, please answer:\nHow would you make updates fail-safe on a device mounted on a ceiling with no physical access?\nHow do you handle kernel updates when a vendor kernel driver (like HailoRT) depends on a specific kernel version?\nHow would you give each device unique credentials during provisioning?\nDescribe an embedded device fleet you shipped: hardware, update system, and number of devices.\n\nAn NDA and IP assignment agreement will be required before you get access to the repository.",
+  "firstSeenAt": "2026-10-26T13:53:04.416Z",
+  "publishTime": "2026-10-26T13:23:03.521Z",
+  "budgetAmount": null,
+  "clientRating": 0,
+  "clientCountry": "United States",
+  "enterpriseJob": false,
+  "personsToHire": 1,
+  "budgetCurrency": null,
+  "customJobScore": 0,
+  "engagementType": "PART_TIME",
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "1031626734867824640",
+      "name": "Embedded Linux",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626773509947392",
+      "name": "Raspberry Pi",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626734880407552",
+      "name": "Embedded System",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1110580547284357120",
+      "name": "Firmware",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "996364628025274386",
+      "name": "Python",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1484275321601183744",
+      "name": "Embedded Operating System",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626727133528064",
+      "name": "Continuous Integration",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626708179468288",
+      "name": "A/B Testing",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "ExpertLevel",
+  "hourlyBudgetMax": 100,
+  "hourlyBudgetMin": 3,
+  "totalApplicants": 14,
+  "clientTotalSpent": 0,
+  "repostDetectedAt": null,
+  "clientCountryCode": "USA",
+  "clientReviewCount": 0,
+  "sourcingTimestamp": null,
+  "engagementDuration": "3 to 6 months",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "About the project:\nWe have a working edge AI analytics application on Raspberry Pi 5 with a Hailo-8 accelerator. It runs computer vision on-device and outputs only anonymous counts and metrics, never video. The application is built and tested:\n\nC++17/20 inference binaries (HailoRT, GStreamer, OpenCV)\nA C++ process supervisor that manages the inference processes\nA Python service: FastAPI, MQTT, SQLite, scheduling\nUnit and integration tests, plus mock builds that run without hardware\n\nWhat we don't have is the production platform around it. Right now devices are set up by hand. We need someone experienced in embedded Linux to turn this into something we can install, update and support in the field without touching each device.\n\nScope of work:\nReproducible device image. Build a Raspberry Pi OS (64-bit) image with one command. It should include a pinned kernel, the HailoRT driver and runtime, our packaged applications, and models. Tooling could be rpi-image-gen, pi-gen, or Yocto if you can justify it.\nApplication packaging. Package our C++ and Python components as .deb packages or another standard format, using standard filesystem paths and systemd units. We'll do much of this ourselves first; we need you to review it and standardize it.\nSafe over-the-air updates. A/B system updates with automatic rollback triggered by our health endpoint, signed artifacts, and separate app-only updates. We expect Mender, but we're open to RAUC or SWUpdate with a reasoned recommendation.\nHandling the HailoRT kernel driver. A strategy for updating the kernel and OS without breaking the HailoRT kernel module.\nDevice hardening. No default credentials, non-root services, a firewall, an SSH policy, a read-only or overlay root filesystem where practical, a hardware watchdog, and protection against power loss and SD card wear.\nProvisioning and identity. Unique per-device credentials or certificates, plus a first-boot setup flow for device name, site and network.\nCI pipeline. Automated ARM64 builds, versioned releases and artifact signing. GitHub Actions or GitLab CI is preferred.\nDocumentation. A runbook covering how to build, release, provision a new device, roll out an update, and recover a failed device.\n\nMilestones (fixed price per milestone):\nM1: A reproducible image that boots and runs our application, built from a script in our repo.\nM2: Working OTA updates, including a live demo where a deliberately broken update rolls back automatically.\nM3: Hardening, provisioning and per-device identity complete.\nM4: CI pipeline and runbook delivered and handed off.\n\nRequired experience:\nShipping embedded Linux products to the field, not only servers or cloud\nRaspberry Pi or other ARM single-board computer image builds (pi-gen, rpi-image-gen, Yocto or Buildroot)\nOTA systems with A/B partitions and rollback (Mender, RAUC, SWUpdate)\nsystemd, Debian packaging, kernel modules / DKMS\nLinux security hardening for unattended devices\n\nNice to have:\nHailo, NVIDIA Jetson, or other edge AI accelerators\nCamera and GStreamer pipelines on embedded Linux\nFleet management platforms (Mender, balena)\n\nNot in scope:\nApplication logic, inference models, the API, or dashboards. Those stay with our team.\n\nTo apply, please answer:\nHow would you make updates fail-safe on a device mounted on a ceiling with no physical access?\nHow do you handle kernel updates when a vendor kernel driver (like HailoRT) depends on a specific kernel version?\nHow would you give each device unique credentials during provisioning?\nDescribe an embedded device fleet you shipped: hardware, update system, and number of devices.\n\nAn NDA and IP assignment agreement will be required before you get access to the repository.",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": null,
+  "engagementDurationWeeks": 18,
+  "clientHasFinancialPrivacy": false
+}

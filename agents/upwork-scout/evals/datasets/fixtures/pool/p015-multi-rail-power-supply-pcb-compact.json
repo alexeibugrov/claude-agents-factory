@@ -1,0 +1,192 @@
+{
+  "url": "https://www.upwork.com/jobs/~022114353329279745017",
+  "jobId": "2114353329279745017",
+  "title": "Multi-Rail Power-Supply PCB: Compact Redesign, Robust, Low Noise and Production Readiness",
+  "skills": [
+    "Power Electronics",
+    "Power Distribution",
+    "Power Systems Engineering",
+    "Buck",
+    "Boost",
+    "Battery Sizing",
+    "Power Management",
+    "Embedded System",
+    "Wearable Technology",
+    "GPS",
+    "WiFi",
+    "Bluetooth",
+    "ESP32",
+    "nRF52832",
+    "nRF52",
+    "Sensor",
+    "Hardware Prototyping",
+    "Hardware Troubleshooting",
+    "Hardware Design",
+    "PCB Design"
+  ],
+  "source": "upwork.com",
+  "jobType": "HOURLY",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022114353329279745017",
+  "salaryMax": null,
+  "salaryMin": null,
+  "scrapedAt": "2026-10-25T13:52:32.672Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-25T13:48:11.551Z",
+  "lastSeenAt": "2026-10-25T13:52:32.672Z",
+  "repostOfId": null,
+  "salaryType": "HOURLY",
+  "contentHash": "baaae00758fc5259d0ad3ed7e4b117f9b981048ded6f5d92245653787ffd8131",
+  "description": "We are Arvyax Technologies Pvt. Ltd. We have developed ARVYAX CleanPower, a multi-rail DC power-supply board with a nominal 12V input and 12V, 5V and 3.3V power branches.\n\nWe are looking for an experienced power-electronics engineer to make the board more compact, robust and reliable, and prepare it for commercial sale and bulk manufacturing.\n\nThe assignment includes implementing improvements, producing and testing physical prototypes, resolving issues and delivering the finalized design and manufacturing files.\n\nDESIGN APPROACH\n\nUse our existing design as the starting point. You may rework the schematic, replace components and redesign the PCB layout to achieve the agreed requirements.\n\nIf a complete redesign would produce a better result, explain the reasons and impact on cost and timeline before proceeding. We are flexible about implementation and expect a completed, validated board.\n\nKEY REQUIREMENT: CLEAN POWER ALONGSIDE HIGH-CURRENT LOADS\n\nThe board must provide dedicated filtered outputs for noise-sensitive electronics such as sensors, cameras, DACs and audio circuits, alongside power branches for loads such as Peltier modules, motors and heaters.\n\nWithin the agreed load limits, starting, stopping or PWM-switching these high-current loads must not cause resets, malfunction, unacceptable voltage disturbances or audible interference in electronics connected to the clean outputs.\n\nThe design should address power distribution, grounding, return-current paths, filtering, decoupling and transient handling. We will agree on measurable ripple, noise and voltage-transient limits before implementation.\n\nThis requirement must be validated through simultaneous-load testing, including actuator startup and switching.\n\nSCOPE OF WORK\n\n• Review and update the schematic, component selection and PCB layout.\n• Reduce board footprint and component height while meeting electrical and thermal requirements.\n• Implement dedicated filtered outputs and minimize coupling between high-current and sensitive loads.\n• Improve efficiency, thermal performance and output regulation.\n• Review and improve input protection, startup behavior, inrush current and fault handling.\n• Optimize component availability, cost, manufacturability and assembly.\n• Coordinate prototype fabrication and assembly.\n• Physically test the revised board and implement corrections needed to meet the agreed acceptance criteria.\n\nDELIVERABLES\n\n• Final editable schematic and PCB files, preferably in KiCad, including custom symbols and footprints.\n• BOM with manufacturer part numbers and suitable alternatives where practical.\n• Complete fabrication and assembly files, including Gerbers, drill files, pick-and-place files and assembly drawings.\n• Assembled and tested revised prototypes shipped to us.\n• Test report covering regulation, ripple, noise, load transients, temperature, protection behavior and interference between power branches.\n• Documented per-rail current ratings, peak-load limits and total simultaneous power limits.\n• A practical production test procedure.\n\nWHAT WE WILL PROVIDE\n\nWe will share the existing design files, BOM, technical overview, board dimensions and available load and test information.\n\nBefore implementation, we will agree on input/output requirements, load profiles, target dimensions, acceptance criteria, prototype quantity and milestones. The engineer should confirm which outputs are regulated and which are filtered input-derived outputs.\n\nEXPERIENCE AND WORKING RELATIONSHIP\n\nWe are looking for practical experience with compact switching power supplies, multi-rail power distribution, low-noise PCB layout and taking hardware into production.\n\nWe value clear communication, justified engineering decisions and ownership through testing and final delivery. There is potential for continued work on future revisions and production support.\n\nPLEASE INCLUDE IN YOUR PROPOSAL\n\n• Relevant power-supply projects you have designed, tested and taken into production.\n• Your approach to optimizing our existing design.\n• How you would prevent actuator switching from disturbing sensitive outputs.\n• Available test equipment and your ability to coordinate fabrication, assembly and shipment.\n• Estimated timeline and cost, separating engineering, prototype fabrication/assembly, testing and shipping.\n• Prototype revision cycles included in your quote and how issues found during testing will be resolved.\n• Information you need from us to prepare an accurate quote.",
+  "firstSeenAt": "2026-10-25T13:52:32.672Z",
+  "publishTime": "2026-10-25T13:48:39.697Z",
+  "budgetAmount": null,
+  "clientRating": 0,
+  "clientCountry": "India",
+  "enterpriseJob": false,
+  "personsToHire": 0,
+  "budgetCurrency": null,
+  "customJobScore": 1,
+  "engagementType": "PART_TIME",
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "1031626770242584576",
+      "name": "Power Electronics",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1281256099303735296",
+      "name": "Power Distribution",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1559204174013788160",
+      "name": "Power Systems Engineering",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626721563492352",
+      "name": "Buck",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626720942735360",
+      "name": "Boost",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1110580498823368704",
+      "name": "Battery Sizing",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626770263556096",
+      "name": "Power Management",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626734880407552",
+      "name": "Embedded System",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626794812817408",
+      "name": "Wearable Technology",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626742673424384",
+      "name": "GPS",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626795702009856",
+      "name": "WiFi",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1204836446245076992",
+      "name": "Bluetooth",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626736130310144",
+      "name": "ESP32",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1110580642545389568",
+      "name": "nRF52832",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1110580642495057920",
+      "name": "nRF52",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1110580691694243840",
+      "name": "Sensor",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626745361973248",
+      "name": "Hardware Prototyping",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626743810080768",
+      "name": "Hardware Troubleshooting",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1281256054596648960",
+      "name": "Hardware Design",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626768036380672",
+      "name": "PCB Design",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "IntermediateLevel",
+  "hourlyBudgetMax": null,
+  "hourlyBudgetMin": null,
+  "totalApplicants": 0,
+  "clientTotalSpent": 0,
+  "repostDetectedAt": null,
+  "clientCountryCode": "IND",
+  "clientReviewCount": 0,
+  "sourcingTimestamp": null,
+  "engagementDuration": "Less than 1 month",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "We are Arvyax Technologies Pvt. Ltd. We have developed ARVYAX CleanPower, a multi-rail DC power-supply board with a nominal 12V input and 12V, 5V and 3.3V power branches.\n\nWe are looking for an experienced power-electronics engineer to make the board more compact, robust and reliable, and prepare it for commercial sale and bulk manufacturing.\n\nThe assignment includes implementing improvements, producing and testing physical prototypes, resolving issues and delivering the finalized design and manufacturing files.\n\nDESIGN APPROACH\n\nUse our existing design as the starting point. You may rework the schematic, replace components and redesign the PCB layout to achieve the agreed requirements.\n\nIf a complete redesign would produce a better result, explain the reasons and impact on cost and timeline before proceeding. We are flexible about implementation and expect a completed, validated board.\n\nKEY REQUIREMENT: CLEAN POWER ALONGSIDE HIGH-CURRENT LOADS\n\nThe board must provide dedicated filtered outputs for noise-sensitive electronics such as sensors, cameras, DACs and audio circuits, alongside power branches for loads such as Peltier modules, motors and heaters.\n\nWithin the agreed load limits, starting, stopping or PWM-switching these high-current loads must not cause resets, malfunction, unacceptable voltage disturbances or audible interference in electronics connected to the clean outputs.\n\nThe design should address power distribution, grounding, return-current paths, filtering, decoupling and transient handling. We will agree on measurable ripple, noise and voltage-transient limits before implementation.\n\nThis requirement must be validated through simultaneous-load testing, including actuator startup and switching.\n\nSCOPE OF WORK\n\n• Review and update the schematic, component selection and PCB layout.\n• Reduce board footprint and component height while meeting electrical and thermal requirements.\n• Implement dedicated filtered outputs and minimize coupling between high-current and sensitive loads.\n• Improve efficiency, thermal performance and output regulation.\n• Review and improve input protection, startup behavior, inrush current and fault handling.\n• Optimize component availability, cost, manufacturability and assembly.\n• Coordinate prototype fabrication and assembly.\n• Physically test the revised board and implement corrections needed to meet the agreed acceptance criteria.\n\nDELIVERABLES\n\n• Final editable schematic and PCB files, preferably in KiCad, including custom symbols and footprints.\n• BOM with manufacturer part numbers and suitable alternatives where practical.\n• Complete fabrication and assembly files, including Gerbers, drill files, pick-and-place files and assembly drawings.\n• Assembled and tested revised prototypes shipped to us.\n• Test report covering regulation, ripple, noise, load transients, temperature, protection behavior and interference between power branches.\n• Documented per-rail current ratings, peak-load limits and total simultaneous power limits.\n• A practical production test procedure.\n\nWHAT WE WILL PROVIDE\n\nWe will share the existing design files, BOM, technical overview, board dimensions and available load and test information.\n\nBefore implementation, we will agree on input/output requirements, load profiles, target dimensions, acceptance criteria, prototype quantity and milestones. The engineer should confirm which outputs are regulated and which are filtered input-derived outputs.\n\nEXPERIENCE AND WORKING RELATIONSHIP\n\nWe are looking for practical experience with compact switching power supplies, multi-rail power distribution, low-noise PCB layout and taking hardware into production.\n\nWe value clear communication, justified engineering decisions and ownership through testing and final delivery. There is potential for continued work on future revisions and production support.\n\nPLEASE INCLUDE IN YOUR PROPOSAL\n\n• Relevant power-supply projects you have designed, tested and taken into production.\n• Your approach to optimizing our existing design.\n• How you would prevent actuator switching from disturbing sensitive outputs.\n• Available test equipment and your ability to coordinate fabrication, assembly and shipment.\n• Estimated timeline and cost, separating engineering, prototype fabrication/assembly, testing and shipping.\n• Prototype revision cycles included in your quote and how issues found during testing will be resolved.\n• Information you need from us to prepare an accurate quote.",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": true,
+  "engagementDurationWeeks": 3,
+  "clientHasFinancialPrivacy": false
+}

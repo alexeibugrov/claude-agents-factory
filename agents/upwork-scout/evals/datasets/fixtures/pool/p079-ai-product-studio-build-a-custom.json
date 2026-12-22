@@ -1,0 +1,87 @@
+{
+  "url": "https://www.upwork.com/jobs/~022113750521735521387",
+  "jobId": "2113750521735521387",
+  "title": "AI Product Studio: Build a Custom Multi-Agent Runtime and Research Insights Product (Demo to MVP)",
+  "skills": [
+    "AI Agent Development",
+    "AI Development",
+    "AI Architecture",
+    "AI Bias Mitigation",
+    "Artificial Intelligence"
+  ],
+  "source": "upwork.com",
+  "jobType": "HOURLY",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022113750521735521387",
+  "salaryMax": 150,
+  "salaryMin": 50,
+  "scrapedAt": "2026-10-23T22:03:43.564Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-23T21:52:51.006Z",
+  "lastSeenAt": "2026-10-23T22:03:43.564Z",
+  "repostOfId": null,
+  "salaryType": "HOURLY",
+  "contentHash": "c13e2f61bf498b60ade29fb00d69ba2e6aaa7e50593bd6bc79b2daaf5ebe697d",
+  "description": "Description:\n\nAbout us\n\nWe’re an established customer research and insights firm working with enterprise clients. We’re building an AI-native product that puts our research expertise to work all the time, inside the tools our clients already use. We’re looking for a small AI product studio to help take it from a working prototype to a production product.\n\nWhat we’re building\n\nA secure customer knowledge base for each client, with a team of specialized AI agents on top. Companies spend heavily on customer research, but most of that data goes unused once a study ends. Our product puts it back to work.\n\nIt grows in three stages:\n\nKnowledge base: one secure place per client for all their research (survey data, qualitative transcripts, questionnaires, reports). Over time it expands to other customer data.\n\nAnswers: users ask questions across past research and get cited answers in Slack, Microsoft Teams and email.\n\nTesting new ideas: clients test concepts and messages against their own customer data before they pay for new research.\n\nWhere it stands\n\nWe have designed and tested a set of specialized research agents. Together they take a question from brief to answer, with quality checks and review built in. Today they run on a basic script inside a general AI tool. That works for testing, but we can’t build a product on it. Your job is not to invent the agents. It is to give them a production home and build the product around them.\n\nPhase 1: Runtime 1.0 and demo (November 2026 to mid-January 2027, fixed price)\n\nWe need a custom agent runtime that we own and control. It should:\n\nOrchestrate the agents, so a planning agent decides which specialists a question needs and routes the work to them\n\nConnect the agents to client data and a knowledge base, and carry citations and checks between agents\n\nWork directly on raw study data, both quantitative and qualitative, rather than only on summaries\n\nShow us what each agent did, how long it took and where each answer came from, so we can keep tuning the agents\n\nRun in our own accounts, with all code and infrastructure in our name from day one\n\nThe demo should load one real study’s data, run it through the agents, let a user ask a question in Teams/Slack/LLM of choice, and return a useful, cited answer.\n\nAfter the demo\n\nPhase 2 (Q1 2027): an MVP that our clients’ research teams can pilot, with secure handling of each client’s data and question answering in Teams, Slack, Claude or Chat GPT\n\nPhase 3 (from Q2 2027): a monthly retainer to support client pilots and keep building the product.\n\nWe’re open to your recommendation on architecture and stack, including whether to build on an existing knowledge base platform.\n\nMust have\n\nLLM and agent systems you’ve shipped to production for paying clients, not only prototypes\n\nExperience building custom multi-agent orchestration, including tool and data access and monitoring\n\nStrong full stack engineering, and hands-on work with model APIs such as Anthropic and OpenAI\n\nA team of at least three engineers\n\nA track record of hitting dates, with references who will confirm it\n\nWeekly progress updates, early warning on risks, and written scope before work starts\n\nNice to have\n\nExperience with market research, survey or analytics data. Slack and Teams app development. SOC 2 or ISO 27001 experience. Working hours that overlap with US time zones for most of the day.\n\nWhat to include in your proposal\n\nYour team: who would work on this, their roles, and where they’re based\n\nTwo or three AI or agent products you’ve shipped to production, with links or demos\n\nHow you would build the runtime: orchestration, data access, monitoring and tech stack\n\nA fixed price and timeline for Phase 1, plus estimated ranges for the MVP and the monthly retainer, with the team size and hours each covers\n\nHow you communicate, handle changes to scope, and flag delays\n\nTwo or three client references\n\nPlease start your proposal with the word “runtime” so we know you read this post.\n\nTimeline\n\nCalls with shortlisted teams in early November, partner selected by mid-November, work starts right after. We’ll share full details of the agents and our current setup with finalists under NDA.",
+  "firstSeenAt": "2026-10-23T22:03:43.564Z",
+  "publishTime": "2026-10-23T21:52:55.334Z",
+  "budgetAmount": null,
+  "clientRating": 1.4,
+  "clientCountry": "United States",
+  "enterpriseJob": false,
+  "personsToHire": 1,
+  "budgetCurrency": null,
+  "customJobScore": 1.83,
+  "engagementType": "FULL_TIME",
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "1691099314245873665",
+      "name": "AI Agent Development",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1691099314254262272",
+      "name": "AI Development",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "2098024662051311616",
+      "name": "AI Architecture",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1733104400576430082",
+      "name": "AI Bias Mitigation",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626716094119936",
+      "name": "Artificial Intelligence",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "ExpertLevel",
+  "hourlyBudgetMax": 150,
+  "hourlyBudgetMin": 50,
+  "totalApplicants": 2,
+  "clientTotalSpent": 962.59,
+  "repostDetectedAt": null,
+  "clientCountryCode": "USA",
+  "clientReviewCount": 1,
+  "sourcingTimestamp": null,
+  "engagementDuration": "More than 6 months",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "Description:\n\nAbout us\n\nWe’re an established customer research and insights firm working with enterprise clients. We’re building an AI-native product that puts our research expertise to work all the time, inside the tools our clients already use. We’re looking for a small AI product studio to help take it from a working prototype to a production product.\n\nWhat we’re building\n\nA secure customer knowledge base for each client, with a team of specialized AI agents on top. Companies spend heavily on customer research, but most of that data goes unused once a study ends. Our product puts it back to work.\n\nIt grows in three stages:\n\nKnowledge base: one secure place per client for all their research (survey data, qualitative transcripts, questionnaires, reports). Over time it expands to other customer data.\n\nAnswers: users ask questions across past research and get cited answers in Slack, Microsoft Teams and email.\n\nTesting new ideas: clients test concepts and messages against their own customer data before they pay for new research.\n\nWhere it stands\n\nWe have designed and tested a set of specialized research agents. Together they take a question from brief to answer, with quality checks and review built in. Today they run on a basic script inside a general AI tool. That works for testing, but we can’t build a product on it. Your job is not to invent the agents. It is to give them a production home and build the product around them.\n\nPhase 1: Runtime 1.0 and demo (November 2026 to mid-January 2027, fixed price)\n\nWe need a custom agent runtime that we own and control. It should:\n\nOrchestrate the agents, so a planning agent decides which specialists a question needs and routes the work to them\n\nConnect the agents to client data and a knowledge base, and carry citations and checks between agents\n\nWork directly on raw study data, both quantitative and qualitative, rather than only on summaries\n\nShow us what each agent did, how long it took and where each answer came from, so we can keep tuning the agents\n\nRun in our own accounts, with all code and infrastructure in our name from day one\n\nThe demo should load one real study’s data, run it through the agents, let a user ask a question in Teams/Slack/LLM of choice, and return a useful, cited answer.\n\nAfter the demo\n\nPhase 2 (Q1 2027): an MVP that our clients’ research teams can pilot, with secure handling of each client’s data and question answering in Teams, Slack, Claude or Chat GPT\n\nPhase 3 (from Q2 2027): a monthly retainer to support client pilots and keep building the product.\n\nWe’re open to your recommendation on architecture and stack, including whether to build on an existing knowledge base platform.\n\nMust have\n\nLLM and agent systems you’ve shipped to production for paying clients, not only prototypes\n\nExperience building custom multi-agent orchestration, including tool and data access and monitoring\n\nStrong full stack engineering, and hands-on work with model APIs such as Anthropic and OpenAI\n\nA team of at least three engineers\n\nA track record of hitting dates, with references who will confirm it\n\nWeekly progress updates, early warning on risks, and written scope before work starts\n\nNice to have\n\nExperience with market research, survey or analytics data. Slack and Teams app development. SOC 2 or ISO 27001 experience. Working hours that overlap with US time zones for most of the day.\n\nWhat to include in your proposal\n\nYour team: who would work on this, their roles, and where they’re based\n\nTwo or three AI or agent products you’ve shipped to production, with links or demos\n\nHow you would build the runtime: orchestration, data access, monitoring and tech stack\n\nA fixed price and timeline for Phase 1, plus estimated ranges for the MVP and the monthly retainer, with the team size and hours each covers\n\nHow you communicate, handle changes to scope, and flag delays\n\nTwo or three client references\n\nPlease start your proposal with the word “runtime” so we know you read this post.\n\nTimeline\n\nCalls with shortlisted teams in early November, partner selected by mid-November, work starts right after. We’ll share full details of the agents and our current setup with finalists under NDA.",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": true,
+  "engagementDurationWeeks": 52,
+  "clientHasFinancialPrivacy": false
+}

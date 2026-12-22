@@ -1,0 +1,80 @@
+{
+  "url": "https://www.upwork.com/jobs/~022114455815318905963",
+  "jobId": "2114455815318905963",
+  "title": "AI Automation Developer | Airbnb Operations, AI Agents & Workflow Integrations",
+  "skills": [
+    "AI Automation",
+    "AI Agent Development",
+    "AI Integration APIs & Tools",
+    "AI Voice Agent Development"
+  ],
+  "source": "upwork.com",
+  "jobType": "HOURLY",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022114455815318905963",
+  "salaryMax": null,
+  "salaryMin": null,
+  "scrapedAt": "2026-10-25T20:52:01.710Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-25T20:35:26.155Z",
+  "lastSeenAt": "2026-10-25T20:52:01.710Z",
+  "repostOfId": null,
+  "salaryType": "HOURLY",
+  "contentHash": "d20c816b9d32e9bb49e03b2678b5c05ca97dbf134e10d319536f6f12bb971321",
+  "description": "**Remote | Project-Based | Potential Long-Term Collaboration**\n\nWe are a South Florida vacation rental management company looking for an experienced AI automation developer to help us improve and expand our existing AI-powered operations.\n\nWe already use AI-assisted guest messaging and several operational software platforms. Our goal is to automate repetitive administrative tasks while keeping humans involved in important decisions and exceptions.\n\nWe need someone who can build reliable, cost-effective automation systems, not simply demonstrate AI tools.\n\nPotential Projects\n\n- Improve an existing AI guest-messaging assistant.\n- Optimize model selection, API usage, context management, and operating costs.\n- Develop AI agents that monitor operational tasks and identify unresolved issues.\n- Automate cleaner coordination, guest follow-ups, and internal reporting.\n- Build integrations between property management software, ClickUp, Telegram, and other systems.\n- Create structured AI workflows for claims, listing audits, and operational quality control.\n- Design human approval, escalation, and exception-handling systems.\n- Document automations so our internal team can maintain and improve them.\n\nRequired Skills\n\n- Demonstrable experience building AI agents or automated workflows.\n- Experience with LLM APIs, prompt engineering, and structured outputs.\n- Strong knowledge of automation platforms such as n8n, Make, or Zapier, or equivalent custom development experience.\n- API integration and webhook experience.\n- Ability to troubleshoot, test, and document systems.\n- Understanding of data security, error handling, and reliable production workflows.\n- Strong English communication and the ability to explain technical decisions clearly.\n\nExperience with Anthropic Claude, OpenAI, Hostaway, ClickUp, and Telegram integrations is especially valuable.\n\nHow We Work\n\nWe prefer clearly scoped, fixed-price projects with defined milestones and measurable deliverables.\n\nWe will evaluate developers based on the reliability, business value, maintainability, and cost-effectiveness of their solutions.\n\nSuccessful developers may receive ongoing projects and paid maintenance work.\n\nApplication Questions\n\nPlease include:\n\n1. Two examples of AI agents or automations you personally built. Explain what they do and the results.\n2. Which automation platforms, programming languages, and LLM APIs do you work with?\n3. Describe an automation you built that required human approval or exception handling.\n4. How do you test AI agents and prevent incorrect actions or responses?\n5. How do you minimize ongoing API and automation costs?\n6. Provide your typical fixed-price budget for a small, clearly defined automation improvement project.\n\nWe are particularly interested in developers who can recommend simpler, less expensive solutions when a full AI agent is unnecessary.\n\n**Our goal is to build dependable systems that reduce manual work, not technology for technology's sake.**",
+  "firstSeenAt": "2026-10-25T20:52:01.710Z",
+  "publishTime": "2026-10-25T20:36:06.351Z",
+  "budgetAmount": null,
+  "clientRating": 4.96,
+  "clientCountry": "United States",
+  "enterpriseJob": false,
+  "personsToHire": 1,
+  "budgetCurrency": null,
+  "customJobScore": 3.94,
+  "engagementType": "FULL_TIME",
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "2098024691122032640",
+      "name": "AI Automation",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1691099314245873665",
+      "name": "AI Agent Development",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1737190624054652928",
+      "name": "AI Integration APIs & Tools",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "2098024657227862016",
+      "name": "AI Voice Agent Development",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "ExpertLevel",
+  "hourlyBudgetMax": null,
+  "hourlyBudgetMin": null,
+  "totalApplicants": 46,
+  "clientTotalSpent": 56294.84,
+  "repostDetectedAt": null,
+  "clientCountryCode": "USA",
+  "clientReviewCount": 4,
+  "sourcingTimestamp": null,
+  "engagementDuration": "More than 6 months",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "**Remote | Project-Based | Potential Long-Term Collaboration**\n\nWe are a South Florida vacation rental management company looking for an experienced AI automation developer to help us improve and expand our existing AI-powered operations.\n\nWe already use AI-assisted guest messaging and several operational software platforms. Our goal is to automate repetitive administrative tasks while keeping humans involved in important decisions and exceptions.\n\nWe need someone who can build reliable, cost-effective automation systems, not simply demonstrate AI tools.\n\nPotential Projects\n\n- Improve an existing AI guest-messaging assistant.\n- Optimize model selection, API usage, context management, and operating costs.\n- Develop AI agents that monitor operational tasks and identify unresolved issues.\n- Automate cleaner coordination, guest follow-ups, and internal reporting.\n- Build integrations between property management software, ClickUp, Telegram, and other systems.\n- Create structured AI workflows for claims, listing audits, and operational quality control.\n- Design human approval, escalation, and exception-handling systems.\n- Document automations so our internal team can maintain and improve them.\n\nRequired Skills\n\n- Demonstrable experience building AI agents or automated workflows.\n- Experience with LLM APIs, prompt engineering, and structured outputs.\n- Strong knowledge of automation platforms such as n8n, Make, or Zapier, or equivalent custom development experience.\n- API integration and webhook experience.\n- Ability to troubleshoot, test, and document systems.\n- Understanding of data security, error handling, and reliable production workflows.\n- Strong English communication and the ability to explain technical decisions clearly.\n\nExperience with Anthropic Claude, OpenAI, Hostaway, ClickUp, and Telegram integrations is especially valuable.\n\nHow We Work\n\nWe prefer clearly scoped, fixed-price projects with defined milestones and measurable deliverables.\n\nWe will evaluate developers based on the reliability, business value, maintainability, and cost-effectiveness of their solutions.\n\nSuccessful developers may receive ongoing projects and paid maintenance work.\n\nApplication Questions\n\nPlease include:\n\n1. Two examples of AI agents or automations you personally built. Explain what they do and the results.\n2. Which automation platforms, programming languages, and LLM APIs do you work with?\n3. Describe an automation you built that required human approval or exception handling.\n4. How do you test AI agents and prevent incorrect actions or responses?\n5. How do you minimize ongoing API and automation costs?\n6. Provide your typical fixed-price budget for a small, clearly defined automation improvement project.\n\nWe are particularly interested in developers who can recommend simpler, less expensive solutions when a full AI agent is unnecessary.\n\n**Our goal is to build dependable systems that reduce manual work, not technology for technology's sake.**",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": true,
+  "engagementDurationWeeks": 52,
+  "clientHasFinancialPrivacy": false
+}

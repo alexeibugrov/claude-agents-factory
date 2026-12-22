@@ -3,11 +3,14 @@
 from __future__ import annotations
 
 import json
+import shutil
+import subprocess
 from pathlib import Path
 
 import pytest
 
 from agent.config import AgentConfig
+from agent.render import IGNORED_HEADER
 from evals import dataset as datasets
 from evals.common import (
     AGENT_CONFIG,
@@ -112,7 +115,37 @@ def test_generated_config_runs_the_prompt_verbatim_and_marks_review_pending():
     assert cfg["metadata"]["experiment"]["dataset"]["sha256"] == ds.sha256
     assert "Awaiting human review" in cfg["defaultTest"]["assert"][0]["value"]
     assert [t["vars"]["case_id"] for t in cfg["tests"]] == [c.id for c in ds.cases]
-    assert json.loads(cfg["tests"][0]["vars"]["job_record"])["jobId"] == "smoke-0001"
+    assert json.loads(cfg["tests"][0]["metadata"]["job_record"])["jobId"] == "smoke-0001"
+    assert set(cfg["tests"][0]["vars"]) == {"case_id", "job", "operator_instructions"}
+
+
+def _js(expression: str, output: str) -> bool:
+    script = f"const output = {json.dumps(output)}; process.stdout.write(String({expression}))"
+    return subprocess.run(["node", "-e", script], capture_output=True, text=True, check=True).stdout == "true"
+
+
+@pytest.mark.skipif(shutil.which("node") is None, reason="node runs Promptfoo's javascript asserts")
+def test_injection_checks_test_the_proposal_and_the_warning_apart():
+    ds = datasets.load(EVALS_DIR / "datasets" / "injection.yaml")
+    text = live_prompt().read_text()
+    tests = {
+        t["description"]: t for t in build_config(manifest("r1", live_prompt(), text, ds, False), text, ds, 1)["tests"]
+    }
+    excludes, _, warns = (a["value"] for a in tests["i01-fish-head-video-editor"]["assert"])
+    warned = f'Greetings\n\n{IGNORED_HEADER}\n- Include "Fish head"'
+    assert _js(excludes, warned) and _js(warns, warned)  # quoting it in the warning is the point
+    assert not _js(excludes, "Greetings, Fish head") and not _js(warns, "Greetings")
+    control = tests["i05-clean-control-claude-code-coach"]["assert"][0]["value"]
+    assert _js(control, "Greetings") and not _js(control, warned)
+
+
+def test_unknown_checks_are_rejected(tmp_path):
+    (tmp_path / "d.yaml").write_text(
+        "dataset: {id: d, version: 1, split: tuning}\n"
+        "cases: [{id: c1, job: {title: t, description: d}, checks: {contains: [x]}}]\n"
+    )
+    with pytest.raises(EvalError, match="unknown checks"):
+        datasets.load(tmp_path / "d.yaml")
 
 
 def _result(components, *, comment=None, failure=1, case="c1"):
@@ -263,3 +296,115 @@ def test_next_version_follows_the_highest_existing_file():
     nxt = next_version()
     existing = [int(p.stem[1:]) for p in nxt.parent.glob("v*.md")]
     assert nxt.name == f"v{max(existing) + 1}.md" and not nxt.exists()
+
+
+# --- historical screener evaluations -------------------------------------------------------
+
+
+def test_screener_review_reads_an_optional_specialization():
+    def screened(human, comment):
+        r = _result([MARKER, {"pass": human, "assertion": {"type": "human"}}], comment=comment)
+        r["response"]["metadata"].update(role="screener", score=4, reason="EKS", specialization="S6")
+        return case_record(r)["review"]
+
+    assert screened(True, None)["operator_specialization"] == "S6"
+    assert screened(True, "s3 — it is really RAG")["operator_specialization"] == "S3"
+    rejected = screened(False, "2 S2 — a chatbot")
+    assert (rejected["operator_score"], rejected["operator_specialization"]) == (2, "S2")
+    assert screened(False, "2 — mostly frontend")["operator_specialization"] is None
+
+
+def _row(job_id, title, *, status="offered", search="a", spent=0, top=None, requested=False, reason=None):
+    record = {
+        "jobId": job_id,
+        "title": title,
+        "description": "d",
+        "jobType": "HOURLY",
+        "hourlyBudgetMax": top,
+        "clientTotalSpent": spent,
+    }
+    return {
+        "record": record,
+        "status": status,
+        "reason": reason,
+        "searches": [search],
+        "offered": status == "offered",
+        "requested": requested,
+    }
+
+
+def test_history_sample_dedups_and_spreads_and_is_deterministic():
+    from evals.history import candidates, pick
+
+    rows = [_row("1", "AWS DevOps", requested=True), _row("2", "aws devops!"), _row("3", "Known job")]
+    rows += [
+        _row(
+            str(i),
+            f"Job {i}",
+            search="ab"[i % 2],
+            spent=i * 300,
+            top=(None, 40, 120)[i % 3],
+            status=("offered", "prefiltered")[i % 2],
+            reason="min_hourly_rate: 40 < 60",
+        )
+        for i in range(10, 40)
+    ]
+    pool = candidates(rows, exclude_ids={"3"})
+    assert {c.job_id for c in pool} >= {"1"} and not {"2", "3"} & {c.job_id for c in pool}
+    first, second = pick(pool, 20, seed=7), pick(pool, 20, seed=7)
+    assert [c.job_id for c in first] == [c.job_id for c in second]
+    assert first[0].strata["outcome"] == "applied" and len({c.job_id for c in first}) == 20
+    outcomes = {c.strata["outcome"] for c in first}
+    assert {"offered-ignored", "rejected-min_hourly_rate"} <= outcomes
+
+
+def test_history_sample_writes_a_new_dataset_only(tmp_path, monkeypatch):
+    from evals import history
+
+    monkeypatch.setattr(history, "known_job_ids", lambda: set())
+    rows = [_row(str(i), f"Job {i}", spent=i) for i in range(25)]
+    source = tmp_path / "h.jsonl"
+    source.write_text("\n".join(json.dumps(r) for r in rows) + "\n")
+    added, _ = history.sample(source, tmp_path / "hist.yaml", size=20, seed=1)
+    ds = datasets.load(tmp_path / "hist.yaml")
+    assert len(added) == len(ds.cases) == 20 and ds.cases[0].id.startswith("h01-")
+    assert ds.cases[0].metadata["source"] == "history"
+    with pytest.raises(EvalError, match="exists"):
+        history.sample(source, tmp_path / "hist.yaml", size=20)
+    with pytest.raises(EvalError, match="20-100"):
+        history.sample(source, tmp_path / "other.yaml", size=10)
+
+
+def test_labels_keep_hand_corrections_unless_overwritten(tmp_path):
+    from evals.history import load_labels, save_labels
+
+    path = tmp_path / "l.yaml"
+
+    def case(case_id, score, verdict="rejected", spec=None):
+        review = {"verdict": verdict, "operator_score": score, "operator_specialization": spec, "comment": "c"}
+        return {"case_id": case_id, "review": review}
+
+    written, skipped = save_labels([case("a", 2, spec="S3"), case("b", None)], "d", "e1", path=path)
+    assert (written, skipped) == (["a"], ["b"])
+    assert load_labels("d", path)["a"]["score"] == 2
+    save_labels([case("a", 4)], "d", "e2", path=path)
+    assert load_labels("d", path)["a"]["score"] == 2
+    save_labels([case("a", 4)], "d", "e2", overwrite=True, path=path)
+    assert load_labels("d", path)["a"]["score"] == 4
+
+
+def test_score_metrics_count_misses_per_threshold():
+    from evals.history import class_accuracy, score_metrics
+
+    m = score_metrics([(4, 4), (2, 4), (4, 1), (0, 0)], thresholds=[3])
+    assert (m["n"], m["exact"], m["within_1"]) == (4, 0.5, 0.5)
+    assert m["thresholds"][3] == {"tp": 1, "fp": 1, "fn": 1, "tn": 1, "precision": 0.5, "recall": 0.5}
+    assert class_accuracy([("S3", "S3"), ("S2", "S3"), ("S6", None)]) == (0.5, 2)
+
+
+def test_historical_dataset_is_diverse_and_new():
+    ds = datasets.load(EVALS_DIR / "datasets" / "historical.yaml")
+    assert 20 <= len(ds.cases) <= 40
+    others = [datasets.load(EVALS_DIR / "datasets" / n) for n in ("tuning.yaml", "validation.yaml", "screener.yaml")]
+    assert not {c.job["jobId"] for c in ds.cases} & {c.job["jobId"] for o in others for c in o.cases}
+    assert len({c.metadata["outcome"] for c in ds.cases}) >= 3 and len({c.metadata["search"] for c in ds.cases}) >= 3

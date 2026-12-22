@@ -1,0 +1,115 @@
+{
+  "url": "https://www.upwork.com/jobs/~022115454427972185233",
+  "jobId": "2115454427972185233",
+  "title": "Senior Solution Architect – Enterprise Platform Re-Architecture & Performance Optimization",
+  "skills": [
+    "Amazon Web Services",
+    "DevOps",
+    "Cloud Computing",
+    "Solution Architecture",
+    "Kubernetes",
+    "Docker",
+    "JavaScript",
+    "MongoDB",
+    "SQL"
+  ],
+  "source": "upwork.com",
+  "jobType": "HOURLY",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022115454427972185233",
+  "salaryMax": 100,
+  "salaryMin": 20,
+  "scrapedAt": "2026-10-28T15:03:13.070Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-28T14:43:33.901Z",
+  "lastSeenAt": "2026-10-28T15:03:13.070Z",
+  "repostOfId": null,
+  "salaryType": "HOURLY",
+  "contentHash": "635841899527d4280ce3c4959fbebbf48c0bf21971be0e6db4d9730518011e52",
+  "description": "I am a software engineer myself, but stuck at architecting the existing enterprise platform. I am looking for an experienced Senior Solution Architect to assess, troubleshoot, re-architect, and optimize our existing enterprise-grade platform to improve performance, scalability, reliability, and cloud cost efficiency.\n\nThe ideal candidate should have strong hands-on experience with github, enterprise software architecture, cloud infrastructure, backend optimization, and system integration.\n\nKey Responsibilities\n\n- Review existing architecture and identify performance bottlenecks.\n- Re-architect and optimize backend services, APIs, databases, and infrastructure.\n- Improve system scalability, reliability, security, and maintainability.\n- Optimize cloud infrastructure and reduce operational costs.\n- Implement architectural improvements with minimal disruption to production.\n- Push result to github\n\nRequired Skills\n\n- Proven experience in enterprise solution architecture and system modernization.\n- Strong expertise in Python, Node.js, REST APIs, and distributed systems.\n- Hands-on experience with AWS, Azure, or Google Cloud.\n- Experience with database optimization, caching, microservices, and serverless architecture.\n- Knowledge of CI/CD, DevOps, and infrastructure automation.\n- Strong troubleshooting and performance optimization skills.\n\nExpected Deliverables\n\n- Existing architecture assessment and optimization roadmap.\n- Improved architecture design and hands-on implementation.\n- Performance benchmarks demonstrating improvements.\n- Updated technical documentation.\n\nTo Apply: Please share relevant enterprise re-architecture projects, technical approaches, and measurable performance improvements you have achieved.\n\nI prefer a hands-on Solution Architect who can both design and implement practical, scalable, and cost-effective solutions.",
+  "firstSeenAt": "2026-10-28T15:03:13.070Z",
+  "publishTime": "2026-10-28T14:45:48.015Z",
+  "budgetAmount": null,
+  "clientRating": 5,
+  "clientCountry": "Philippines",
+  "enterpriseJob": false,
+  "personsToHire": 1,
+  "budgetCurrency": null,
+  "customJobScore": 2.65,
+  "engagementType": "PART_TIME",
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "996364628012691471",
+      "name": "Amazon Web Services",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626731499798528",
+      "name": "DevOps",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626724986044416",
+      "name": "Cloud Computing",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626781638508544",
+      "name": "Solution Architecture",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626753024966656",
+      "name": "Kubernetes",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626732393185280",
+      "name": "Docker",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "996364628025274383",
+      "name": "JavaScript",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "996364627995914245",
+      "name": "MongoDB",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626782364123136",
+      "name": "SQL",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "ExpertLevel",
+  "hourlyBudgetMax": 100,
+  "hourlyBudgetMin": 20,
+  "totalApplicants": 20,
+  "clientTotalSpent": 285,
+  "repostDetectedAt": null,
+  "clientCountryCode": "PHL",
+  "clientReviewCount": 3,
+  "sourcingTimestamp": null,
+  "engagementDuration": "1 to 3 months",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "I am a software engineer myself, but stuck at architecting the existing enterprise platform. I am looking for an experienced Senior Solution Architect to assess, troubleshoot, re-architect, and optimize our existing enterprise-grade platform to improve performance, scalability, reliability, and cloud cost efficiency.\n\nThe ideal candidate should have strong hands-on experience with github, enterprise software architecture, cloud infrastructure, backend optimization, and system integration.\n\nKey Responsibilities\n\n- Review existing architecture and identify performance bottlenecks.\n- Re-architect and optimize backend services, APIs, databases, and infrastructure.\n- Improve system scalability, reliability, security, and maintainability.\n- Optimize cloud infrastructure and reduce operational costs.\n- Implement architectural improvements with minimal disruption to production.\n- Push result to github\n\nRequired Skills\n\n- Proven experience in enterprise solution architecture and system modernization.\n- Strong expertise in Python, Node.js, REST APIs, and distributed systems.\n- Hands-on experience with AWS, Azure, or Google Cloud.\n- Experience with database optimization, caching, microservices, and serverless architecture.\n- Knowledge of CI/CD, DevOps, and infrastructure automation.\n- Strong troubleshooting and performance optimization skills.\n\nExpected Deliverables\n\n- Existing architecture assessment and optimization roadmap.\n- Improved architecture design and hands-on implementation.\n- Performance benchmarks demonstrating improvements.\n- Updated technical documentation.\n\nTo Apply: Please share relevant enterprise re-architecture projects, technical approaches, and measurable performance improvements you have achieved.\n\nI prefer a hands-on Solution Architect who can both design and implement practical, scalable, and cost-effective solutions.",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": true,
+  "engagementDurationWeeks": 9,
+  "clientHasFinancialPrivacy": false
+}

@@ -1,0 +1,122 @@
+{
+  "url": "https://www.upwork.com/jobs/~022115405961459870865",
+  "jobId": "2115405961459870865",
+  "title": "TI.com Inventory Monitoring & Checkout Automation Developer",
+  "skills": [
+    "Task Automation",
+    "Trading Automation",
+    "Business Process Automation",
+    "Scripting",
+    "Robotic Process Automation",
+    "API Integration",
+    "Web Application Development",
+    "Python",
+    "Automation",
+    "Data Scraping"
+  ],
+  "source": "upwork.com",
+  "jobType": "HOURLY",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022115405961459870865",
+  "salaryMax": null,
+  "salaryMin": null,
+  "scrapedAt": "2026-10-28T12:02:47.041Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-28T11:30:58.601Z",
+  "lastSeenAt": "2026-10-28T12:02:47.041Z",
+  "repostOfId": null,
+  "salaryType": "HOURLY",
+  "contentHash": "f68ace3b3c5147c86d2317dd65e8760376b37d9e8ce137baffc06e2979687f9f",
+  "description": "Project Overview\n\nWe are looking for an experienced developer to build a reliable,\nmaintainable inventory-monitoring and purchasing-assistance tool\nfor Texas Instruments (TI.com).\n\nThis is not a one-time web scraping or Excel export project.\nWe need a working application that continuously monitors selected\nTI part numbers and prepares purchases when our conditions are met.\n\nOur desired workflow is:\n\nMonitor selected part numbers → detect qualifying availability →\nrecheck price and quantity → add the correct items to the TI.com\nshopping cart → fill in approved checkout information → notify\nthe operator for final review.\n\nPhase 1 must stop before final order submission or payment.\nUnattended purchasing is not included in the initial scope.\n\n\n1. Inventory Monitoring and Configurable Rules\n\nProvide a simple interface to add, edit, import and remove monitored\npart numbers, including CSV or Excel import.\n\nUse exact orderable part numbers, including all package and ordering\nsuffixes. Do not substitute similar products automatically.\n\nFor each part number, allow us to configure:\n- Desired purchase quantity and minimum available quantity.\n- Maximum acceptable unit price and currency.\n- Whether partial quantities are acceptable.\n- Monitoring priority and an enable/disable switch.\n\nShow the latest available stock, price, applicable purchase limits,\nlast successful check and current monitoring status.\n\nDistinguish “out of stock” from failed requests, access restrictions\nor stale data. A monitoring failure must not be reported as zero stock.\n\n\n2. Integration Approach and Feasibility\n\nFirst assess TI’s official inventory, inventory-notification and\nordering APIs, including access approval, quotas and account eligibility.\n\nUse approved official integrations wherever practical.\nAny browser automation must be permitted by TI and remain within\nthe applicable access conditions and limits.\n\nOur primary requested experience is TI.com website cart preparation\nand checkout autofill. Do not assume that API order creation is the\nsame as adding items to the website shopping cart.\n\nExplain which parts of our desired workflow can actually be delivered.\nIf website cart automation is not permitted or technically feasible,\nidentify the blocker and propose an API-based approval workflow as\na separately agreed alternative, not a silent replacement.\n\n\n3. Automatic Cart Preparation and Checkout Autofill\n\nWhen stock and price meet our rules, revalidate the information\nbefore taking action.\n\nAdd the exact approved part number and quantity to the cart.\nRespect purchase limits, minimum order quantities and applicable\npackaging requirements.\n\nPrevent duplicate additions caused by repeated notifications,\nretries or application restarts. Coordinate operations on the same\ncart and do not remove or modify unrelated items.\n\nFill in information from approved company profiles, such as:\ncompany name, contact details, shipping address, billing address,\nand purchase-order or tax information where applicable.\n\nUse only information supplied and approved by us.\nDo not invent end-customer, end-use or compliance information.\n\nPause for human intervention when login verification, CAPTCHA,\nadditional declarations or other unexpected checks are required.\n\nStop before final order submission or payment and notify the operator.\nThe operator must be able to review and continue the prepared session.\n\n\n4. Reliability, Dashboard and Alerts\n\nDesign for continuous operation with configurable monitoring,\ncontrolled retries, rate limiting and recovery after interruptions.\n\nHandle expired sessions, API token renewal, timeouts, rate-limit\nresponses, unavailable stock and unexpected page changes.\n\nFor inventory subscriptions, handle initial stock checks,\nsubscription renewal, expiry and duplicate notifications.\n\nProvide a dashboard showing monitored parts, current status,\nrecent actions, failures and items awaiting manual review.\n\nInclude start, pause, stop and emergency-stop controls.\nSend email alerts for qualifying availability, checkout readiness\nand failures requiring attention.\n\nRecord timestamps so we can measure detection-to-action latency.\nDo not promise a refresh interval or monitoring capacity without\nexplaining the applicable quotas and technical assumptions.\n\n\n5. Security and Deployment\n\nDeploy the application in an environment controlled by us.\n\nProtect API credentials, login sessions and company information.\nDo not store payment-card security codes or expose secrets in logs.\n\nExplain whether the solution runs locally, on a server, or as a\nhybrid system, and how the operator takes over the checkout session.\n\nDisclose hosting costs, paid dependencies and recurring service fees.\n\nBypassing access controls, purchase limits or security challenges,\nand using multiple accounts to evade restrictions, are outside scope.\n\n\n6. Required Experience and Deliverables\n\nStrong experience with Python or TypeScript/Node.js, REST APIs,\nOAuth, webhooks and production automation is required.\n\nPlaywright or equivalent browser-automation experience is relevant\nfor any permitted browser-based components.\n\nExperience with TI integrations, electronic-component procurement,\ninventory monitoring or e-commerce checkout workflows is preferred.\n\nExperience diagnosing automation failures in Akamai-protected\nenvironments is useful, with appropriate escalation or human handoff.\n\nDeliver complete source code, dependency specifications,\nconfiguration examples, deployment instructions, user documentation,\nautomated tests and a demonstration of the agreed workflow.\n\nWe require maintainable source code, not only a compiled executable\nor a tool that depends on an undisclosed developer-owned service.\n\n\n7. Proposal and Initial Milestone\n\nPlease include:\n- Relevant projects or a redacted demonstration.\n- Your proposed API/browser architecture and required approvals.\n- Any limitations affecting TI.com cart and checkout automation.\n- Expected monitoring capacity and measurable latency assumptions.\n- A milestone-based quote, delivery schedule and maintenance terms.\n\nStart with a small paid feasibility milestone using a few agreed\npart numbers. Demonstrate monitoring, rule evaluation and the\npermitted purchase-preparation workflow before full development.\n\nTest restock transitions and failures using mocks or available\nofficial test facilities where appropriate. Do not place real\norders during testing without our explicit approval.\n\nWe are looking for an experienced Python web data extraction and browser\nautomation engineer to develop a maintainable website monitoring system.\n\nRequired experience:\n\n1. Python web scraping and data extraction\n2. Playwright, Scrapy, Puppeteer or Selenium\n3. Login sessions, cookies and authorized account workflows\n4. Product price, inventory and availability monitoring\n5. Scheduled tasks, retries, logging and failure alerts\n6. Data export to API, CSV, Excel or database\n7. Docker deployment and technical documentation\n8. Website structure change detection\n9. Experience troubleshooting automation compatibility in environments\n   protected by Akamai Bot Manager\n10. All work must be limited to websites, systems and accounts for which\n    we have authorization, and must comply with applicable terms,\n    rate limits and privacy requirements.\n\nThe developer must deliver complete source code, deployment documentation,\nlogging, monitoring and test cases.",
+  "firstSeenAt": "2026-10-28T12:02:47.041Z",
+  "publishTime": "2026-10-28T11:34:57.774Z",
+  "budgetAmount": null,
+  "clientRating": 4.6,
+  "clientCountry": "Hong Kong",
+  "enterpriseJob": false,
+  "personsToHire": 1,
+  "budgetCurrency": null,
+  "customJobScore": 2.3,
+  "engagementType": "PART_TIME",
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "1504884912043327488",
+      "name": "Task Automation",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1504884912039133184",
+      "name": "Trading Automation",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1192876963991666688",
+      "name": "Business Process Automation",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626778232733696",
+      "name": "Scripting",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626775523213312",
+      "name": "Robotic Process Automation",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1110580482566246400",
+      "name": "API Integration",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1691099314216513536",
+      "name": "Web Application Development",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "996364628025274386",
+      "name": "Python",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626717876699136",
+      "name": "Automation",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626730405085184",
+      "name": "Data Scraping",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "IntermediateLevel",
+  "hourlyBudgetMax": null,
+  "hourlyBudgetMin": null,
+  "totalApplicants": 13,
+  "clientTotalSpent": 828.16,
+  "repostDetectedAt": null,
+  "clientCountryCode": "HKG",
+  "clientReviewCount": 2,
+  "sourcingTimestamp": null,
+  "engagementDuration": "1 to 3 months",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "Project Overview\n\nWe are looking for an experienced developer to build a reliable,\nmaintainable inventory-monitoring and purchasing-assistance tool\nfor Texas Instruments (TI.com).\n\nThis is not a one-time web scraping or Excel export project.\nWe need a working application that continuously monitors selected\nTI part numbers and prepares purchases when our conditions are met.\n\nOur desired workflow is:\n\nMonitor selected part numbers → detect qualifying availability →\nrecheck price and quantity → add the correct items to the TI.com\nshopping cart → fill in approved checkout information → notify\nthe operator for final review.\n\nPhase 1 must stop before final order submission or payment.\nUnattended purchasing is not included in the initial scope.\n\n\n1. Inventory Monitoring and Configurable Rules\n\nProvide a simple interface to add, edit, import and remove monitored\npart numbers, including CSV or Excel import.\n\nUse exact orderable part numbers, including all package and ordering\nsuffixes. Do not substitute similar products automatically.\n\nFor each part number, allow us to configure:\n- Desired purchase quantity and minimum available quantity.\n- Maximum acceptable unit price and currency.\n- Whether partial quantities are acceptable.\n- Monitoring priority and an enable/disable switch.\n\nShow the latest available stock, price, applicable purchase limits,\nlast successful check and current monitoring status.\n\nDistinguish “out of stock” from failed requests, access restrictions\nor stale data. A monitoring failure must not be reported as zero stock.\n\n\n2. Integration Approach and Feasibility\n\nFirst assess TI’s official inventory, inventory-notification and\nordering APIs, including access approval, quotas and account eligibility.\n\nUse approved official integrations wherever practical.\nAny browser automation must be permitted by TI and remain within\nthe applicable access conditions and limits.\n\nOur primary requested experience is TI.com website cart preparation\nand checkout autofill. Do not assume that API order creation is the\nsame as adding items to the website shopping cart.\n\nExplain which parts of our desired workflow can actually be delivered.\nIf website cart automation is not permitted or technically feasible,\nidentify the blocker and propose an API-based approval workflow as\na separately agreed alternative, not a silent replacement.\n\n\n3. Automatic Cart Preparation and Checkout Autofill\n\nWhen stock and price meet our rules, revalidate the information\nbefore taking action.\n\nAdd the exact approved part number and quantity to the cart.\nRespect purchase limits, minimum order quantities and applicable\npackaging requirements.\n\nPrevent duplicate additions caused by repeated notifications,\nretries or application restarts. Coordinate operations on the same\ncart and do not remove or modify unrelated items.\n\nFill in information from approved company profiles, such as:\ncompany name, contact details, shipping address, billing address,\nand purchase-order or tax information where applicable.\n\nUse only information supplied and approved by us.\nDo not invent end-customer, end-use or compliance information.\n\nPause for human intervention when login verification, CAPTCHA,\nadditional declarations or other unexpected checks are required.\n\nStop before final order submission or payment and notify the operator.\nThe operator must be able to review and continue the prepared session.\n\n\n4. Reliability, Dashboard and Alerts\n\nDesign for continuous operation with configurable monitoring,\ncontrolled retries, rate limiting and recovery after interruptions.\n\nHandle expired sessions, API token renewal, timeouts, rate-limit\nresponses, unavailable stock and unexpected page changes.\n\nFor inventory subscriptions, handle initial stock checks,\nsubscription renewal, expiry and duplicate notifications.\n\nProvide a dashboard showing monitored parts, current status,\nrecent actions, failures and items awaiting manual review.\n\nInclude start, pause, stop and emergency-stop controls.\nSend email alerts for qualifying availability, checkout readiness\nand failures requiring attention.\n\nRecord timestamps so we can measure detection-to-action latency.\nDo not promise a refresh interval or monitoring capacity without\nexplaining the applicable quotas and technical assumptions.\n\n\n5. Security and Deployment\n\nDeploy the application in an environment controlled by us.\n\nProtect API credentials, login sessions and company information.\nDo not store payment-card security codes or expose secrets in logs.\n\nExplain whether the solution runs locally, on a server, or as a\nhybrid system, and how the operator takes over the checkout session.\n\nDisclose hosting costs, paid dependencies and recurring service fees.\n\nBypassing access controls, purchase limits or security challenges,\nand using multiple accounts to evade restrictions, are outside scope.\n\n\n6. Required Experience and Deliverables\n\nStrong experience with Python or TypeScript/Node.js, REST APIs,\nOAuth, webhooks and production automation is required.\n\nPlaywright or equivalent browser-automation experience is relevant\nfor any permitted browser-based components.\n\nExperience with TI integrations, electronic-component procurement,\ninventory monitoring or e-commerce checkout workflows is preferred.\n\nExperience diagnosing automation failures in Akamai-protected\nenvironments is useful, with appropriate escalation or human handoff.\n\nDeliver complete source code, dependency specifications,\nconfiguration examples, deployment instructions, user documentation,\nautomated tests and a demonstration of the agreed workflow.\n\nWe require maintainable source code, not only a compiled executable\nor a tool that depends on an undisclosed developer-owned service.\n\n\n7. Proposal and Initial Milestone\n\nPlease include:\n- Relevant projects or a redacted demonstration.\n- Your proposed API/browser architecture and required approvals.\n- Any limitations affecting TI.com cart and checkout automation.\n- Expected monitoring capacity and measurable latency assumptions.\n- A milestone-based quote, delivery schedule and maintenance terms.\n\nStart with a small paid feasibility milestone using a few agreed\npart numbers. Demonstrate monitoring, rule evaluation and the\npermitted purchase-preparation workflow before full development.\n\nTest restock transitions and failures using mocks or available\nofficial test facilities where appropriate. Do not place real\norders during testing without our explicit approval.\n\nWe are looking for an experienced Python web data extraction and browser\nautomation engineer to develop a maintainable website monitoring system.\n\nRequired experience:\n\n1. Python web scraping and data extraction\n2. Playwright, Scrapy, Puppeteer or Selenium\n3. Login sessions, cookies and authorized account workflows\n4. Product price, inventory and availability monitoring\n5. Scheduled tasks, retries, logging and failure alerts\n6. Data export to API, CSV, Excel or database\n7. Docker deployment and technical documentation\n8. Website structure change detection\n9. Experience troubleshooting automation compatibility in environments\n   protected by Akamai Bot Manager\n10. All work must be limited to websites, systems and accounts for which\n    we have authorization, and must comply with applicable terms,\n    rate limits and privacy requirements.\n\nThe developer must deliver complete source code, deployment documentation,\nlogging, monitoring and test cases.",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": true,
+  "engagementDurationWeeks": 9,
+  "clientHasFinancialPrivacy": false
+}

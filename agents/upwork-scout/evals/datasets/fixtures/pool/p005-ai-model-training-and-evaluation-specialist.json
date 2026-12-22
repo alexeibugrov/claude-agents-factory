@@ -1,0 +1,94 @@
+{
+  "url": "https://www.upwork.com/jobs/~022114833397172009199",
+  "jobId": "2114833397172009199",
+  "title": "AI Model Training and Evaluation Specialist",
+  "skills": [
+    "Machine Learning",
+    "Artificial Intelligence",
+    "Deep Learning",
+    "Data Science",
+    "Natural Language Processing",
+    "Python"
+  ],
+  "source": "upwork.com",
+  "jobType": "HOURLY",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022114833397172009199",
+  "salaryMax": 100,
+  "salaryMin": 60,
+  "scrapedAt": "2026-10-26T22:01:28.635Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-26T21:35:48.546Z",
+  "lastSeenAt": "2026-10-26T22:01:28.635Z",
+  "repostOfId": null,
+  "salaryType": "HOURLY",
+  "contentHash": "a69ef31afa6ddad9a019969705a706e3d348c25336fbe451b8970b2d093ff737",
+  "description": "We need a freelancer to train, evaluate, and fine-tune AI models and chatbots for our projects. The work includes improving model performance, testing responses, and refining outputs to meet project goals. You should be comfortable working with AI systems, analyzing results, and making adjustments to improve accuracy and effectiveness. This is a part-time role for someone who can support ongoing AI development and help ensure models deliver reliable, high-quality results.",
+  "firstSeenAt": "2026-10-26T22:01:28.635Z",
+  "publishTime": "2026-10-26T21:36:52.408Z",
+  "budgetAmount": null,
+  "clientRating": 0,
+  "clientCountry": "United States",
+  "enterpriseJob": false,
+  "personsToHire": 1,
+  "budgetCurrency": null,
+  "customJobScore": 1.5,
+  "engagementType": "PART_TIME",
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "1031626755474440192",
+      "name": "Machine Learning",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626716094119936",
+      "name": "Artificial Intelligence",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626730904207360",
+      "name": "Deep Learning",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626730384113664",
+      "name": "Data Science",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626761858170880",
+      "name": "Natural Language Processing",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "996364628025274386",
+      "name": "Python",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "IntermediateLevel",
+  "hourlyBudgetMax": 100,
+  "hourlyBudgetMin": 60,
+  "totalApplicants": 42,
+  "clientTotalSpent": 150,
+  "repostDetectedAt": null,
+  "clientCountryCode": "USA",
+  "clientReviewCount": 0,
+  "sourcingTimestamp": null,
+  "engagementDuration": "1 to 3 months",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "We need a freelancer to train, evaluate, and fine-tune AI models and chatbots for our projects. The work includes improving model performance, testing responses, and refining outputs to meet project goals. You should be comfortable working with AI systems, analyzing results, and making adjustments to improve accuracy and effectiveness. This is a part-time role for someone who can support ongoing AI development and help ensure models deliver reliable, high-quality results.",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": true,
+  "engagementDurationWeeks": 9,
+  "clientHasFinancialPrivacy": false
+}

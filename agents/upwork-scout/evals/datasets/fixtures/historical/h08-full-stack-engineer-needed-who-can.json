@@ -1,0 +1,115 @@
+{
+  "url": "https://www.upwork.com/jobs/~022114172353878572025",
+  "jobId": "2114172353878572025",
+  "title": "Full Stack Engineer needed who can use AI and help finish paltform",
+  "skills": [
+    "AI Agent Development",
+    "AI-Generated Code",
+    "PostgreSQL",
+    "JavaScript",
+    "Node.js",
+    "React",
+    "API",
+    "Amazon Web Services",
+    "Python"
+  ],
+  "source": "upwork.com",
+  "jobType": "FIXED",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022114172353878572025",
+  "salaryMax": 1000,
+  "salaryMin": 1000,
+  "scrapedAt": "2026-10-25T01:52:20.487Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-25T01:49:03.631Z",
+  "lastSeenAt": "2026-10-25T01:52:20.487Z",
+  "repostOfId": null,
+  "salaryType": "FIXED",
+  "contentHash": "d4de6e6f036380906e97a539d28873a92f482678cbcddd50f86c994fdc5f6a1d",
+  "description": "We are a Christian startup with a limited budget at the moment.  If you want to help us,  Here is what we are offering.  This is a flat negotiable rate.  If you want to contribute your talents to the Kingdom, this is a great opportunity.  We also get together to pray every Friday.\n\nThis role is for someone who:\n\nIS FLUENT IN ENGLISH\nKNOWS HOW TO USE AI (CLAUDE, CODEX ETC)\nWORKS VERY FAST\nCAN ALSO MANUALLY  WRITE CODE\n\nI DON'T HAVE TIME TO TRAIN YOU.\nYOU NEED TO HIT THE GROUND RUNNING\nOUR PLATFORM NEEDS:\n- Testing of onboarding, Features, admin panel functionality, UI fixes, and lots of testing, testing, testing.\nHelp with complex features related to stripe payments\n\nYOU need to be:\ndetail oriented \nhave a good eye for missing items\navailable for call s throughout the day\nfast, sharp, and intelligent\nbe creative and present ideas for implementation\n\nHELP US TO GET VERSION 2.0 LIVE ASAP.  WE HAVE LESS THAN 30 DAYS.  \nYou need a balance of AI and manual programming.  Average about 10 codex tickets per day need to be closed (tested and and implemented).  You will test your tickets,\n\nOur tech stack is node.js, next.js, and react.  We use expo for our app.  \n\nTHE MAIN EMPHASIS IS SOMEONE WHO WORKS FAST AND UNDERSTANDS THE IMPORTANCE OF SPEED IN THIS INDUSTRY.",
+  "firstSeenAt": "2026-10-25T01:52:20.487Z",
+  "publishTime": "2026-10-25T01:49:32.588Z",
+  "budgetAmount": 1000,
+  "clientRating": 5,
+  "clientCountry": "United States",
+  "enterpriseJob": false,
+  "personsToHire": 1,
+  "budgetCurrency": "USD",
+  "customJobScore": 2.65,
+  "engagementType": null,
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "1691099314245873665",
+      "name": "AI Agent Development",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1633880476564385792",
+      "name": "AI-Generated Code",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "996364628000108546",
+      "name": "PostgreSQL",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "996364628025274383",
+      "name": "JavaScript",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626762999021568",
+      "name": "Node.js",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626773660942336",
+      "name": "React",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1110580482322976768",
+      "name": "API",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "996364628012691471",
+      "name": "Amazon Web Services",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "996364628025274386",
+      "name": "Python",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "IntermediateLevel",
+  "hourlyBudgetMax": null,
+  "hourlyBudgetMin": null,
+  "totalApplicants": 0,
+  "clientTotalSpent": 140.19,
+  "repostDetectedAt": null,
+  "clientCountryCode": "USA",
+  "clientReviewCount": 3,
+  "sourcingTimestamp": null,
+  "engagementDuration": "1 to 3 months",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "We are a Christian startup with a limited budget at the moment.  If you want to help us,  Here is what we are offering.  This is a flat negotiable rate.  If you want to contribute your talents to the Kingdom, this is a great opportunity.  We also get together to pray every Friday.\n\nThis role is for someone who:\n\nIS FLUENT IN ENGLISH\nKNOWS HOW TO USE AI (CLAUDE, CODEX ETC)\nWORKS VERY FAST\nCAN ALSO MANUALLY  WRITE CODE\n\nI DON'T HAVE TIME TO TRAIN YOU.\nYOU NEED TO HIT THE GROUND RUNNING\nOUR PLATFORM NEEDS:\n- Testing of onboarding, Features, admin panel functionality, UI fixes, and lots of testing, testing, testing.\nHelp with complex features related to stripe payments\n\nYOU need to be:\ndetail oriented \nhave a good eye for missing items\navailable for call s throughout the day\nfast, sharp, and intelligent\nbe creative and present ideas for implementation\n\nHELP US TO GET VERSION 2.0 LIVE ASAP.  WE HAVE LESS THAN 30 DAYS.  \nYou need a balance of AI and manual programming.  Average about 10 codex tickets per day need to be closed (tested and and implemented).  You will test your tickets,\n\nOur tech stack is node.js, next.js, and react.  We use expo for our app.  \n\nTHE MAIN EMPHASIS IS SOMEONE WHO WORKS FAST AND UNDERSTANDS THE IMPORTANCE OF SPEED IN THIS INDUSTRY.",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": true,
+  "engagementDurationWeeks": 9,
+  "clientHasFinancialPrivacy": false
+}

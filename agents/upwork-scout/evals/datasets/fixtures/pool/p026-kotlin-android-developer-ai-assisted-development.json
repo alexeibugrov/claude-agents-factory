@@ -1,0 +1,80 @@
+{
+  "url": "https://www.upwork.com/jobs/~022115420049040604869",
+  "jobId": "2115420049040604869",
+  "title": "Kotlin Android Developer | AI-Assisted Development & Google Play Launches",
+  "skills": [
+    "Kotlin",
+    "Android App Development",
+    "Android SDK",
+    "Google Play"
+  ],
+  "source": "upwork.com",
+  "jobType": "HOURLY",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022115420049040604869",
+  "salaryMax": null,
+  "salaryMin": null,
+  "scrapedAt": "2026-10-28T12:31:53.822Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-28T12:26:57.265Z",
+  "lastSeenAt": "2026-10-28T12:31:53.822Z",
+  "repostOfId": null,
+  "salaryType": "HOURLY",
+  "contentHash": "90c6cf936690e61cf6a30ab7e4248a5ca2df619b8cc9db9bbeffa150e0c6e1fc",
+  "description": "We're looking for a hands-on Android developer to help us expand a portfolio of apps built on existing Kotlin codebases.\n\nYou'll work with ready source code, adapt the UI and functionality to each product's requirements, and take apps through testing and Google Play publication. We value someone who can make practical product decisions and manage delivery independently.\n\nResponsibilities:\n- Review and modify existing Kotlin Android projects.\n- Adapt interfaces, branding, and app-specific features.\n- Use AI coding tools to accelerate development and verify the results.\n- Test apps, resolve bugs, and prepare release builds.\n- Manage store listings and releases through designated Google Play Console accounts.\n- Handle review feedback and post-launch fixes.\n\nRequirements:\n- Solid experience with Kotlin and native Android development.\n- Practical experience with AI coding assistants.\n- Apps you have personally published on Google Play.\n- Confidence working with existing code and managing the full release process.\n\nWe'd like to start with one paid pilot project, with further app launches planned.\n\nTo apply, please share:\n1. Google Play links to apps you worked on and your role.\n2. Your experience adapting existing Kotlin projects.\n3. Which AI tools you use in your development workflow.",
+  "firstSeenAt": "2026-10-28T12:31:53.822Z",
+  "publishTime": "2026-10-28T12:29:28.949Z",
+  "budgetAmount": null,
+  "clientRating": 4.89,
+  "clientCountry": "Singapore",
+  "enterpriseJob": false,
+  "personsToHire": 1,
+  "budgetCurrency": null,
+  "customJobScore": 4.97,
+  "engagementType": "PART_TIME",
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "996364628025274384",
+      "name": "Kotlin",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626712726093824",
+      "name": "Android App Development",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626712755453952",
+      "name": "Android SDK",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626742295937024",
+      "name": "Google Play",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "IntermediateLevel",
+  "hourlyBudgetMax": null,
+  "hourlyBudgetMin": null,
+  "totalApplicants": 0,
+  "clientTotalSpent": 393180.31,
+  "repostDetectedAt": null,
+  "clientCountryCode": "SGP",
+  "clientReviewCount": 151,
+  "sourcingTimestamp": null,
+  "engagementDuration": "1 to 3 months",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "We're looking for a hands-on Android developer to help us expand a portfolio of apps built on existing Kotlin codebases.\n\nYou'll work with ready source code, adapt the UI and functionality to each product's requirements, and take apps through testing and Google Play publication. We value someone who can make practical product decisions and manage delivery independently.\n\nResponsibilities:\n- Review and modify existing Kotlin Android projects.\n- Adapt interfaces, branding, and app-specific features.\n- Use AI coding tools to accelerate development and verify the results.\n- Test apps, resolve bugs, and prepare release builds.\n- Manage store listings and releases through designated Google Play Console accounts.\n- Handle review feedback and post-launch fixes.\n\nRequirements:\n- Solid experience with Kotlin and native Android development.\n- Practical experience with AI coding assistants.\n- Apps you have personally published on Google Play.\n- Confidence working with existing code and managing the full release process.\n\nWe'd like to start with one paid pilot project, with further app launches planned.\n\nTo apply, please share:\n1. Google Play links to apps you worked on and your role.\n2. Your experience adapting existing Kotlin projects.\n3. Which AI tools you use in your development workflow.",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": true,
+  "engagementDurationWeeks": 9,
+  "clientHasFinancialPrivacy": false
+}

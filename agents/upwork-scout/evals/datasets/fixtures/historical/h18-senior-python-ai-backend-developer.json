@@ -1,0 +1,80 @@
+{
+  "url": "https://www.upwork.com/jobs/~022114922541461895509",
+  "jobId": "2114922541461895509",
+  "title": "Senior Python AI Backend Developer",
+  "skills": [
+    "Python",
+    "Django",
+    "PostgreSQL Programming",
+    "JSON"
+  ],
+  "source": "upwork.com",
+  "jobType": "FIXED",
+  "premium": true,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022114922541461895509",
+  "salaryMax": 3000,
+  "salaryMin": 3000,
+  "scrapedAt": "2026-10-27T04:01:28.659Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-27T03:30:02.252Z",
+  "lastSeenAt": "2026-10-27T04:01:28.659Z",
+  "repostOfId": null,
+  "salaryType": "FIXED",
+  "contentHash": "11af7ce659d1ac358b6c0d26855ab0a6f5b1ebebaa543bd0d048a9992410e24b",
+  "description": "We are BlenEarth Global Pte. Ltd., a Singapore-based technology company developing BlenAI, a proprietary AI intelligence platform for our global SaaS ecosystem.\n\nWe are seeking an experienced Senior Python AI Backend Developer to build the first phase of BlenAI as an independent, secure, API-first platform.\n\nProject Budget: USD 3,000 (Fixed Price)\nTimeline: 30–45 Days\nProject Type: Backend Development Only\n\nProject Requirements\n\n1. BlenAI Core Platform\n\n* Python and FastAPI backend.\n* Integration with OpenAI and other LLM providers.\n* Modular AI engine architecture.\n* PostgreSQL database.\n* Secure REST APIs with authentication.\n* Multi-tenant architecture.\n* Configurable prompts, business rules, and knowledge bases.\n* Structured JSON responses.\n* API usage tracking and logging.\n\n2. AI Conversation Intelligence\n\n* Upload and process recorded conversations.\n* Multilingual speech-to-text transcription.\n* Conversation summarization.\n* Customer intent identification.\n* Buyer requirements and budget extraction.\n* Objection and buying-signal detection.\n* Lead scoring.\n* Automated follow-up recommendations.\n* Structured conversation analysis through APIs.\n\n3. Knowledge and Intelligence Engine\n\n* Configurable industry-specific knowledge.\n* Business rules and prompt management.\n* Knowledge retrieval capabilities.\n* Support for future AI model integrations.\n* Extensible architecture for additional AI intelligence modules.\n\n4. AWS Hosting and Deployment\n\n* Docker containerization.\n* AWS deployment.\n* PostgreSQL database integration.\n* Amazon S3 for audio storage.\n* HTTPS and secure API access.\n* API documentation using Swagger/OpenAPI.\n* Automated testing and deployment documentation.\n\nImportant Requirements\n\n* No frontend or mobile application development is required.\n* The platform must operate independently of our existing SaaS applications.\n* External applications will access BlenAI through secure APIs.\n* All custom-developed source code and intellectual property must belong to BlenEarth Global Pte. Ltd. under the agreed contract.\n* Development must take place in our private GitHub repository.\n* AWS infrastructure and AI provider accounts will remain under our company’s control.\n* The developer must agree to confidentiality and IP assignment requirements.\n\nRequired Experience\n\n* Strong Python and FastAPI experience.\n* OpenAI API and LLM application development.\n* PostgreSQL and REST API architecture.\n* AWS deployment and Docker.\n* AI agents, structured outputs, and prompt engineering.\n* API security and multi-tenant SaaS systems.\n* Experience with speech transcription and conversation intelligence is preferred.\n\nDeliverables\n\n1. Complete BlenAI Core backend.\n2. Working AI Conversation Intelligence engine.\n3. Configurable knowledge and business rules.\n4. Secure REST APIs.\n5. AWS deployment.\n6. API documentation and automated tests.\n7. Complete source code and technical handover.\n\nFuture Opportunities\n\nThis is Phase 1 of a larger AI platform. We plan to develop additional intelligence engines for sales, construction, procurement, inventory, financial forecasting, and business analytics.\n\nWe are looking for a reliable developer interested in a long-term working relationship.\n\nTo Apply\n\nPlease share:\n\n1. Examples of similar AI backend projects.\n2. Your experience integrating LLMs and speech-to-text models.\n3. Your proposed technical architecture.\n4. Your estimated completion timeline.\n5. Confirmation that you can work on a USD 3,000 fixed-price contract.\n\nWe prefer experienced AI backend engineers who have built production systems, not developers specializing only in basic chatbots.",
+  "firstSeenAt": "2026-10-27T04:01:28.659Z",
+  "publishTime": "2026-10-27T03:30:06.825Z",
+  "budgetAmount": 3000,
+  "clientRating": 0,
+  "clientCountry": "Singapore",
+  "enterpriseJob": false,
+  "personsToHire": 1,
+  "budgetCurrency": "USD",
+  "customJobScore": 2,
+  "engagementType": null,
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "996364628025274386",
+      "name": "Python",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626732309299200",
+      "name": "Django",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626770108366848",
+      "name": "PostgreSQL Programming",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626751796035584",
+      "name": "JSON",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "ExpertLevel",
+  "hourlyBudgetMax": null,
+  "hourlyBudgetMin": null,
+  "totalApplicants": 72,
+  "clientTotalSpent": 5406.41,
+  "repostDetectedAt": null,
+  "clientCountryCode": "SGP",
+  "clientReviewCount": 0,
+  "sourcingTimestamp": "2026-10-27T03:30:21.155Z",
+  "engagementDuration": "1 to 3 months",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "We are BlenEarth Global Pte. Ltd., a Singapore-based technology company developing BlenAI, a proprietary AI intelligence platform for our global SaaS ecosystem.\n\nWe are seeking an experienced Senior Python AI Backend Developer to build the first phase of BlenAI as an independent, secure, API-first platform.\n\nProject Budget: USD 3,000 (Fixed Price)\nTimeline: 30–45 Days\nProject Type: Backend Development Only\n\nProject Requirements\n\n1. BlenAI Core Platform\n\n* Python and FastAPI backend.\n* Integration with OpenAI and other LLM providers.\n* Modular AI engine architecture.\n* PostgreSQL database.\n* Secure REST APIs with authentication.\n* Multi-tenant architecture.\n* Configurable prompts, business rules, and knowledge bases.\n* Structured JSON responses.\n* API usage tracking and logging.\n\n2. AI Conversation Intelligence\n\n* Upload and process recorded conversations.\n* Multilingual speech-to-text transcription.\n* Conversation summarization.\n* Customer intent identification.\n* Buyer requirements and budget extraction.\n* Objection and buying-signal detection.\n* Lead scoring.\n* Automated follow-up recommendations.\n* Structured conversation analysis through APIs.\n\n3. Knowledge and Intelligence Engine\n\n* Configurable industry-specific knowledge.\n* Business rules and prompt management.\n* Knowledge retrieval capabilities.\n* Support for future AI model integrations.\n* Extensible architecture for additional AI intelligence modules.\n\n4. AWS Hosting and Deployment\n\n* Docker containerization.\n* AWS deployment.\n* PostgreSQL database integration.\n* Amazon S3 for audio storage.\n* HTTPS and secure API access.\n* API documentation using Swagger/OpenAPI.\n* Automated testing and deployment documentation.\n\nImportant Requirements\n\n* No frontend or mobile application development is required.\n* The platform must operate independently of our existing SaaS applications.\n* External applications will access BlenAI through secure APIs.\n* All custom-developed source code and intellectual property must belong to BlenEarth Global Pte. Ltd. under the agreed contract.\n* Development must take place in our private GitHub repository.\n* AWS infrastructure and AI provider accounts will remain under our company’s control.\n* The developer must agree to confidentiality and IP assignment requirements.\n\nRequired Experience\n\n* Strong Python and FastAPI experience.\n* OpenAI API and LLM application development.\n* PostgreSQL and REST API architecture.\n* AWS deployment and Docker.\n* AI agents, structured outputs, and prompt engineering.\n* API security and multi-tenant SaaS systems.\n* Experience with speech transcription and conversation intelligence is preferred.\n\nDeliverables\n\n1. Complete BlenAI Core backend.\n2. Working AI Conversation Intelligence engine.\n3. Configurable knowledge and business rules.\n4. Secure REST APIs.\n5. AWS deployment.\n6. API documentation and automated tests.\n7. Complete source code and technical handover.\n\nFuture Opportunities\n\nThis is Phase 1 of a larger AI platform. We plan to develop additional intelligence engines for sales, construction, procurement, inventory, financial forecasting, and business analytics.\n\nWe are looking for a reliable developer interested in a long-term working relationship.\n\nTo Apply\n\nPlease share:\n\n1. Examples of similar AI backend projects.\n2. Your experience integrating LLMs and speech-to-text models.\n3. Your proposed technical architecture.\n4. Your estimated completion timeline.\n5. Confirmation that you can work on a USD 3,000 fixed-price contract.\n\nWe prefer experienced AI backend engineers who have built production systems, not developers specializing only in basic chatbots.",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": true,
+  "engagementDurationWeeks": 9,
+  "clientHasFinancialPrivacy": false
+}

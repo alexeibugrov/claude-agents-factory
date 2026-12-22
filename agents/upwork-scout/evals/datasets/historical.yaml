@@ -1,0 +1,477 @@
+# Screener historical evaluation: 30 jobs sampled from production Postgres (history.jsonl),
+# stratified by search, outcome, budget, client, theme (seed 2027). Labels: evals/labels/historical.yaml.
+# metadata.outcome is what happened in production: context, never a label.
+dataset:
+  id: historical
+  version: 1
+  split: tuning
+  description: 30 historical jobs for screener calibration, sampled with seed 2027.
+cases:
+- id: h01-asp-net-mvc-deployment-to-azure
+  job_file: fixtures/historical/h01-asp-net-mvc-deployment-to-azure.json
+  metadata:
+    title: ASP.NET MVC Deployment to Azure
+    source: history
+    search: devops-cloud
+    outcome: applied
+    budget: hourly-unstated
+    client: new
+    theme: S4
+    searches:
+    - devops-cloud
+    status: delivered
+    reason: null
+    applied: true
+- id: h02-sql-server-azure-consultant-build-customer
+  job_file: fixtures/historical/h02-sql-server-azure-consultant-build-customer.json
+  metadata:
+    title: SQL Server / Azure Consultant --- Build Customer Controlled Backup & Reporting Environment
+    source: history
+    search: devops-cloud
+    outcome: applied
+    budget: hourly-unstated
+    client: established
+    theme: S1
+    searches:
+    - devops-cloud
+    status: delivered
+    reason: null
+    applied: true
+- id: h03-looking-for-an-experienced-cto-to
+  job_file: fixtures/historical/h03-looking-for-an-experienced-cto-to.json
+  metadata:
+    title: Looking for an experienced CTO to lead a client's startup to IPO
+    source: history
+    search: devops-cloud
+    outcome: applied
+    budget: hourly-100+
+    client: established
+    theme: S1
+    searches:
+    - devops-cloud
+    status: delivered
+    reason: null
+    applied: true
+- id: h04-senior-video-editor-short-form-and
+  job_file: fixtures/historical/h04-senior-video-editor-short-form-and.json
+  metadata:
+    title: Senior Video Editor (short-form and long-form content)
+    source: history
+    search: ai-llm-claude
+    outcome: rejected-min_hourly_rate
+    budget: hourly-<60
+    client: mixed
+    theme: other
+    searches:
+    - ai-llm-claude
+    status: prefiltered
+    reason: 'min_hourly_rate: 40 < 70'
+    applied: false
+- id: h05-ai-automation-rag-exert
+  job_file: fixtures/historical/h05-ai-automation-rag-exert.json
+  metadata:
+    title: AI AUTOMATION RAG Exert
+    source: history
+    search: ai-agents-automation
+    outcome: rejected-include_client_country_codes
+    budget: fixed-1000+
+    client: new
+    theme: S3
+    searches:
+    - ai-agents-automation
+    - ai-llm-claude
+    status: prefiltered
+    reason: 'include_client_country_codes: NGA not in allowed regions'
+    applied: false
+- id: h06-salesforce-agentforce-developer-security-proof-of
+  job_file: fixtures/historical/h06-salesforce-agentforce-developer-security-proof-of.json
+  metadata:
+    title: 'Salesforce Agentforce Developer: Security Proof of Concept'
+    source: history
+    search: ai-agents-automation
+    outcome: offered-ignored
+    budget: hourly-60-99
+    client: mixed
+    theme: S7
+    searches:
+    - ai-agents-automation
+    - devops-cloud
+    status: offered
+    reason: null
+    applied: false
+- id: h07-aws-developer-needed-for-amazon-bedrock
+  job_file: fixtures/historical/h07-aws-developer-needed-for-amazon-bedrock.json
+  metadata:
+    title: AWS Developer Needed for Amazon Bedrock Integration
+    source: history
+    search: ai-llm-claude
+    outcome: rejected-min_hourly_rate
+    budget: hourly-<60
+    client: new
+    theme: S6
+    searches:
+    - ai-llm-claude
+    - devops-cloud
+    status: prefiltered
+    reason: 'min_hourly_rate: 55 < 70'
+    applied: false
+- id: h08-full-stack-engineer-needed-who-can
+  job_file: fixtures/historical/h08-full-stack-engineer-needed-who-can.json
+  metadata:
+    title: Full Stack Engineer needed who can use AI and help finish paltform
+    source: history
+    search: ai-agents-automation
+    outcome: offered-ignored
+    budget: fixed-1000+
+    client: mixed
+    theme: S2
+    searches:
+    - ai-agents-automation
+    - devops-cloud
+    status: offered
+    reason: null
+    applied: false
+- id: h09-german-speaking-product-generalist-ux-ai
+  job_file: fixtures/historical/h09-german-speaking-product-generalist-ux-ai.json
+  metadata:
+    title: 'German-Speaking Product Generalist: UX + AI Coding Agents, Not a Classic Full-Stack Role'
+    source: history
+    search: ai-agents-automation
+    outcome: rejected-min_hourly_rate
+    budget: hourly-60-99
+    client: established
+    theme: S5
+    searches:
+    - ai-agents-automation
+    - ai-llm-claude
+    status: prefiltered
+    reason: 'min_hourly_rate: 35 < 70'
+    applied: false
+- id: h10-ai-agent-developer-needed
+  job_file: fixtures/historical/h10-ai-agent-developer-needed.json
+  metadata:
+    title: AI Agent Developer Needed
+    source: history
+    search: ai-agents-automation
+    outcome: rejected-include_client_country_codes
+    budget: hourly-100+
+    client: new
+    theme: S2
+    searches:
+    - ai-agents-automation
+    - ai-llm-claude
+    status: prefiltered
+    reason: 'include_client_country_codes: PAK not in allowed regions'
+    applied: false
+- id: h11-need-qualified-meetings-b2b-services
+  job_file: fixtures/historical/h11-need-qualified-meetings-b2b-services.json
+  metadata:
+    title: Need Qualified Meetings b2b services
+    source: history
+    search: ai-llm-claude
+    outcome: offered-ignored
+    budget: hourly-100+
+    client: established
+    theme: other
+    searches:
+    - ai-llm-claude
+    status: offered
+    reason: null
+    applied: false
+- id: h12-gcp-devops-engineer
+  job_file: fixtures/historical/h12-gcp-devops-engineer.json
+  metadata:
+    title: GCP DevOps Engineer
+    source: history
+    search: devops-cloud
+    outcome: rejected-include_client_country_codes
+    budget: fixed-1000+
+    client: mixed
+    theme: S6
+    searches:
+    - devops-cloud
+    status: prefiltered
+    reason: 'include_client_country_codes: PHL not in allowed regions'
+    applied: false
+- id: h13-llm-response-quality-evaluators-needed-english
+  job_file: fixtures/historical/h13-llm-response-quality-evaluators-needed-english.json
+  metadata:
+    title: LLM Response Quality Evaluators Needed – English Fluency & AI Evaluation Experience
+    source: history
+    search: ai-llm-claude
+    outcome: rejected-min_hourly_rate
+    budget: hourly-<60
+    client: mixed
+    theme: S4
+    searches:
+    - ai-llm-claude
+    status: prefiltered
+    reason: 'min_hourly_rate: 10 < 70'
+    applied: false
+- id: h14-market-researchers-needed-sourcing-exp-chatgpt
+  job_file: fixtures/historical/h14-market-researchers-needed-sourcing-exp-chatgpt.json
+  metadata:
+    title: Market researchers needed (sourcing exp / Chatgpt LLM-powered research)
+    source: history
+    search: ai-llm-claude
+    outcome: offered-ignored
+    budget: hourly-unstated
+    client: established
+    theme: S3
+    searches:
+    - ai-llm-claude
+    status: offered
+    reason: null
+    applied: false
+- id: h15-pre-launch-security-review-pentest-of
+  job_file: fixtures/historical/h15-pre-launch-security-review-pentest-of.json
+  metadata:
+    title: Pre-launch security review & pentest of Node.js web app (medical practice, German UI)
+    source: history
+    search: devops-cloud
+    outcome: offered-ignored
+    budget: hourly-60-99
+    client: new
+    theme: S7
+    searches:
+    - devops-cloud
+    status: offered
+    reason: null
+    applied: false
+- id: h16-claude-code-and-codex-expert-for
+  job_file: fixtures/historical/h16-claude-code-and-codex-expert-for.json
+  metadata:
+    title: Claude Code and Codex expert for Shopify and Klaviyo management
+    source: history
+    search: ai-agents-automation
+    outcome: rejected-min_hourly_rate
+    budget: hourly-<60
+    client: established
+    theme: S5
+    searches:
+    - ai-agents-automation
+    - ai-llm-claude
+    status: prefiltered
+    reason: 'min_hourly_rate: 27 < 70'
+    applied: false
+- id: h17-zoho-crm-consultant-needed-dental-clinic
+  job_file: fixtures/historical/h17-zoho-crm-consultant-needed-dental-clinic.json
+  metadata:
+    title: 'Zoho CRM Consultant Needed: Dental Clinic Lead-to-Consultation Automation System'
+    source: history
+    search: devops-cloud
+    outcome: rejected-include_client_country_codes
+    budget: hourly-unstated
+    client: new
+    theme: S1
+    searches:
+    - devops-cloud
+    status: prefiltered
+    reason: 'include_client_country_codes: IND not in allowed regions'
+    applied: false
+- id: h18-senior-python-ai-backend-developer
+  job_file: fixtures/historical/h18-senior-python-ai-backend-developer.json
+  metadata:
+    title: Senior Python AI Backend Developer
+    source: history
+    search: ai-llm-claude
+    outcome: rejected-include_client_country_codes
+    budget: fixed-1000+
+    client: mixed
+    theme: S2
+    searches:
+    - ai-llm-claude
+    - devops-cloud
+    - ai-agents-automation
+    status: prefiltered
+    reason: 'include_client_country_codes: SGP not in allowed regions'
+    applied: false
+- id: h19-senior-accountant-fp-a-lead-for
+  job_file: fixtures/historical/h19-senior-accountant-fp-a-lead-for.json
+  metadata:
+    title: Senior Accountant / FP&A Lead for Advanced Manufacturing and Robotics Startup (U.S. Only)
+    source: history
+    search: ai-agents-automation
+    outcome: offered-ignored
+    budget: hourly-100+
+    client: established
+    theme: other
+    searches:
+    - ai-agents-automation
+    status: offered
+    reason: null
+    applied: false
+- id: h20-martech-systems-integrator-social-command-center
+  job_file: fixtures/historical/h20-martech-systems-integrator-social-command-center.json
+  metadata:
+    title: MarTech Systems Integrator — Social Command Center, Content Operations and Marketing Data Platform
+    source: history
+    search: devops-cloud
+    outcome: rejected-min_hourly_rate
+    budget: hourly-60-99
+    client: new
+    theme: S6
+    searches:
+    - devops-cloud
+    status: prefiltered
+    reason: 'min_hourly_rate: 65 < 70'
+    applied: false
+- id: h21-ai-first-senior-full-stack-engineer
+  job_file: fixtures/historical/h21-ai-first-senior-full-stack-engineer.json
+  metadata:
+    title: 'AI-First Senior Full-Stack Engineer: Node.js, Python, .NET | System Design, Security, SEO,
+      AEO & GEO'
+    source: history
+    search: ai-agents-automation
+    outcome: rejected-include_client_country_codes
+    budget: hourly-unstated
+    client: mixed
+    theme: S7
+    searches:
+    - ai-agents-automation
+    - ai-llm-claude
+    - devops-cloud
+    status: prefiltered
+    reason: 'include_client_country_codes: CHN not in allowed regions'
+    applied: false
+- id: h22-consumer-research-specialist-data-analyst-frameworks
+  job_file: fixtures/historical/h22-consumer-research-specialist-data-analyst-frameworks.json
+  metadata:
+    title: Consumer Research Specialist / Data Analyst - Frameworks for AI Research Automation
+    source: history
+    search: ai-llm-claude
+    outcome: offered-ignored
+    budget: fixed-1000+
+    client: mixed
+    theme: S3
+    searches:
+    - ai-llm-claude
+    status: offered
+    reason: null
+    applied: false
+- id: h23-cloud-deployment-devops
+  job_file: fixtures/historical/h23-cloud-deployment-devops.json
+  metadata:
+    title: Cloud Deployment & DevOps
+    source: history
+    search: devops-cloud
+    outcome: rejected-min_hourly_rate
+    budget: hourly-<60
+    client: established
+    theme: S4
+    searches:
+    - devops-cloud
+    status: prefiltered
+    reason: 'min_hourly_rate: 45 < 70'
+    applied: false
+- id: h24-fast-full-stack-developer-next-js
+  job_file: fixtures/historical/h24-fast-full-stack-developer-next-js.json
+  metadata:
+    title: Fast Full-Stack Developer (Next.js / Node / MongoDB), AI-Native (Claude Code / Codex)
+    source: history
+    search: ai-agents-automation
+    outcome: offered-ignored
+    budget: hourly-60-99
+    client: new
+    theme: S5
+    searches:
+    - ai-agents-automation
+    - ai-llm-claude
+    - devops-cloud
+    status: offered
+    reason: null
+    applied: false
+- id: h25-senior-solution-architect-enterprise-platform-re
+  job_file: fixtures/historical/h25-senior-solution-architect-enterprise-platform-re.json
+  metadata:
+    title: Senior Solution Architect – Enterprise Platform Re-Architecture & Performance Optimization
+    source: history
+    search: devops-cloud
+    outcome: rejected-include_client_country_codes
+    budget: hourly-100+
+    client: mixed
+    theme: S1
+    searches:
+    - devops-cloud
+    status: prefiltered
+    reason: 'include_client_country_codes: PHL not in allowed regions'
+    applied: false
+- id: h26-ai-tool-expert-for-enterprise-training
+  job_file: fixtures/historical/h26-ai-tool-expert-for-enterprise-training.json
+  metadata:
+    title: AI Tool Expert for Enterprise Training
+    source: history
+    search: ai-llm-claude
+    outcome: rejected-min_hourly_rate
+    budget: hourly-<60
+    client: new
+    theme: S2
+    searches:
+    - ai-llm-claude
+    status: prefiltered
+    reason: 'min_hourly_rate: 20 < 70'
+    applied: false
+- id: h27-devops-engineer-for-aws
+  job_file: fixtures/historical/h27-devops-engineer-for-aws.json
+  metadata:
+    title: DevOps Engineer for AWS
+    source: history
+    search: ai-llm-claude
+    outcome: rejected-include_client_country_codes
+    budget: hourly-unstated
+    client: established
+    theme: S6
+    searches:
+    - ai-llm-claude
+    - devops-cloud
+    status: prefiltered
+    reason: 'include_client_country_codes: IND not in allowed regions'
+    applied: false
+- id: h28-data-mining-build-an-automated-web
+  job_file: fixtures/historical/h28-data-mining-build-an-automated-web.json
+  metadata:
+    title: 'Data mining: build an automated web scraping + ETL pipeline for summer camp data'
+    source: history
+    search: ai-llm-claude
+    outcome: offered-ignored
+    budget: fixed-1000+
+    client: new
+    theme: other
+    searches:
+    - ai-llm-claude
+    status: offered
+    reason: null
+    applied: false
+- id: h29-senior-microsoft-copilot-studio-for-ai
+  job_file: fixtures/historical/h29-senior-microsoft-copilot-studio-for-ai.json
+  metadata:
+    title: Senior Microsoft Copilot Studio for AI Agent
+    source: history
+    search: ai-agents-automation
+    outcome: rejected-min_hourly_rate
+    budget: hourly-60-99
+    client: established
+    theme: S3
+    searches:
+    - ai-agents-automation
+    - ai-llm-claude
+    status: prefiltered
+    reason: 'min_hourly_rate: 60 < 70'
+    applied: false
+- id: h30-senior-security-architect-application-cloud-ai
+  job_file: fixtures/historical/h30-senior-security-architect-application-cloud-ai.json
+  metadata:
+    title: Senior Security Architect — Application, Cloud & AI Agent Security
+    source: history
+    search: ai-agents-automation
+    outcome: offered-ignored
+    budget: hourly-100+
+    client: mixed
+    theme: S7
+    searches:
+    - ai-agents-automation
+    - ai-llm-claude
+    - devops-cloud
+    status: offered
+    reason: null
+    applied: false

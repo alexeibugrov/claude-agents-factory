@@ -1,0 +1,192 @@
+{
+  "url": "https://www.upwork.com/jobs/~022114376406569468202",
+  "jobId": "2114376406569468202",
+  "title": "MCP Server Developer to Connect Claude to Our Supabase and Notion Data",
+  "skills": [
+    "AI Agent Development",
+    "Claude",
+    "Claude Code",
+    "Model Context Protocol (MCP)",
+    "Retrieval Augmented Generation",
+    "AI Automation",
+    "n8n",
+    "SaaS Development",
+    "Next.js",
+    "Supabase",
+    "API Integration",
+    "Stripe",
+    "React",
+    "Node.js",
+    "Business Process Automation",
+    "Chatbot Development",
+    "TypeScript",
+    "PostgreSQL",
+    "Vibe Coding",
+    "HighLevel"
+  ],
+  "source": "upwork.com",
+  "jobType": "HOURLY",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022114376406569468202",
+  "salaryMax": null,
+  "salaryMin": null,
+  "scrapedAt": "2026-10-25T15:22:20.043Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-25T15:19:53.601Z",
+  "lastSeenAt": "2026-10-25T15:22:20.043Z",
+  "repostOfId": null,
+  "salaryType": "HOURLY",
+  "contentHash": "af20741b22c7af727a6eb54ad800786c542f1c7e9e618ff09e4a36afc3b44df5",
+  "description": "We want our team to ask Claude questions and get answers from our live business data instead of exporting spreadsheets. We need a developer to build a custom MCP (Model Context Protocol) server that connects Claude to our Supabase database and Notion workspace.\n\nWhat you'll build:\n- A deployed MCP server exposing 4 tools: search customer records, summarize recent activity, look up a Notion page, and create a task\n- Secure authentication, read-only access to start\n- Short setup docs so our team can connect it to Claude in under 15 minutes\n- One round of fixes after handoff\n\nWhat we're looking for:\n- You have built an MCP server or Claude tool-use integration before\n- Comfortable with Node.js or TypeScript and Supabase\n- Clear daily or every-other-day updates\n\nTo apply, send a short note describing a similar integration you've built and how you'd keep access secure.",
+  "firstSeenAt": "2026-10-25T15:22:20.043Z",
+  "publishTime": "2026-10-25T15:19:58.208Z",
+  "budgetAmount": null,
+  "clientRating": 5,
+  "clientCountry": "United States",
+  "enterpriseJob": false,
+  "personsToHire": 0,
+  "budgetCurrency": null,
+  "customJobScore": 3.5,
+  "engagementType": "PART_TIME",
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "1691099314245873665",
+      "name": "AI Agent Development",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1691099315571273728",
+      "name": "Claude",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "2096951345291300864",
+      "name": "Claude Code",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "2098024707689533440",
+      "name": "Model Context Protocol (MCP)",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1733104401058775043",
+      "name": "Retrieval Augmented Generation",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "2098024691122032640",
+      "name": "AI Automation",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1733104400597401607",
+      "name": "n8n",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1577360225766813696",
+      "name": "SaaS Development",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626762688643072",
+      "name": "Next.js",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1691099315067957248",
+      "name": "Supabase",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1110580482566246400",
+      "name": "API Integration",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626783291064320",
+      "name": "Stripe",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626773660942336",
+      "name": "React",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626762999021568",
+      "name": "Node.js",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1192876963991666688",
+      "name": "Business Process Automation",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626723769696256",
+      "name": "Chatbot Development",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "996364628025274389",
+      "name": "TypeScript",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "996364628000108546",
+      "name": "PostgreSQL",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "2098024744708460544",
+      "name": "Vibe Coding",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1549040414804021248",
+      "name": "HighLevel",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "IntermediateLevel",
+  "hourlyBudgetMax": null,
+  "hourlyBudgetMin": null,
+  "totalApplicants": 0,
+  "clientTotalSpent": 636.22,
+  "repostDetectedAt": null,
+  "clientCountryCode": "USA",
+  "clientReviewCount": 41,
+  "sourcingTimestamp": null,
+  "engagementDuration": "Less than 1 month",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "We want our team to ask Claude questions and get answers from our live business data instead of exporting spreadsheets. We need a developer to build a custom MCP (Model Context Protocol) server that connects Claude to our Supabase database and Notion workspace.\n\nWhat you'll build:\n- A deployed MCP server exposing 4 tools: search customer records, summarize recent activity, look up a Notion page, and create a task\n- Secure authentication, read-only access to start\n- Short setup docs so our team can connect it to Claude in under 15 minutes\n- One round of fixes after handoff\n\nWhat we're looking for:\n- You have built an MCP server or Claude tool-use integration before\n- Comfortable with Node.js or TypeScript and Supabase\n- Clear daily or every-other-day updates\n\nTo apply, send a short note describing a similar integration you've built and how you'd keep access secure.",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": true,
+  "engagementDurationWeeks": 3,
+  "clientHasFinancialPrivacy": false
+}

@@ -1,0 +1,80 @@
+{
+  "url": "https://www.upwork.com/jobs/~022115488203170377457",
+  "jobId": "2115488203170377457",
+  "title": "Senior AI & Data Architecture Consultant",
+  "skills": [
+    "Python",
+    "Data Science",
+    "Machine Learning",
+    "Data Analysis"
+  ],
+  "source": "upwork.com",
+  "jobType": "HOURLY",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022115488203170377457",
+  "salaryMax": 120,
+  "salaryMin": 80,
+  "scrapedAt": "2026-10-28T17:03:34.371Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-28T16:57:46.608Z",
+  "lastSeenAt": "2026-10-28T17:03:34.371Z",
+  "repostOfId": null,
+  "salaryType": "HOURLY",
+  "contentHash": "4c4cf022c29a54130e13ccd0fb8e0a710f7c35c0e18596c38b9640215ce42b9a",
+  "description": "We are seeking an experienced AI & Data Architecture Consultant to help design and implement scalable data infrastructure for our AI-powered platform.\n\nThe ideal candidate has strong experience in data architecture, cloud infrastructure, and modern AI technologies, including LLMs, RAG, vector databases, and AI agents.\n\n**Key Responsibilities:**\n- Design database schemas, data models, and scalable architectures.\n- Build AI data pipelines and RAG workflows.\n- Integrate LLMs, vector databases, and APIs.\n- Recommend AWS infrastructure and storage solutions.\n- Optimize system performance, security, and costs.\n- Provide technical consulting and architecture documentation.\n\n**Requirements:**\n- 5+ years in data engineering or architecture.\n- Strong Python, SQL, PostgreSQL, and AWS experience.\n- Familiarity with LangChain, LangGraph, and AI agents.\n- Strong communication and problem-solving skills.\n\n**Engagement:** We will start with 2–3 small paid consulting tasks to evaluate technical expertise and collaboration. Successful completion may lead to a long-term, part-time engagement.\n\n**Rate:** $50–$70/hour | Remote | Flexible schedule",
+  "firstSeenAt": "2026-10-28T17:03:34.371Z",
+  "publishTime": "2026-10-28T16:57:49.458Z",
+  "budgetAmount": null,
+  "clientRating": 5,
+  "clientCountry": "United States",
+  "enterpriseJob": false,
+  "personsToHire": 1,
+  "budgetCurrency": null,
+  "customJobScore": 2.35,
+  "engagementType": "FULL_TIME",
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "996364628025274386",
+      "name": "Python",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626730384113664",
+      "name": "Data Science",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626755474440192",
+      "name": "Machine Learning",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626729515892736",
+      "name": "Data Analysis",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "ExpertLevel",
+  "hourlyBudgetMax": 120,
+  "hourlyBudgetMin": 80,
+  "totalApplicants": 2,
+  "clientTotalSpent": 232.41,
+  "repostDetectedAt": null,
+  "clientCountryCode": "USA",
+  "clientReviewCount": 2,
+  "sourcingTimestamp": null,
+  "engagementDuration": "1 to 3 months",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "We are seeking an experienced AI & Data Architecture Consultant to help design and implement scalable data infrastructure for our AI-powered platform.\n\nThe ideal candidate has strong experience in data architecture, cloud infrastructure, and modern AI technologies, including LLMs, RAG, vector databases, and AI agents.\n\n**Key Responsibilities:**\n- Design database schemas, data models, and scalable architectures.\n- Build AI data pipelines and RAG workflows.\n- Integrate LLMs, vector databases, and APIs.\n- Recommend AWS infrastructure and storage solutions.\n- Optimize system performance, security, and costs.\n- Provide technical consulting and architecture documentation.\n\n**Requirements:**\n- 5+ years in data engineering or architecture.\n- Strong Python, SQL, PostgreSQL, and AWS experience.\n- Familiarity with LangChain, LangGraph, and AI agents.\n- Strong communication and problem-solving skills.\n\n**Engagement:** We will start with 2–3 small paid consulting tasks to evaluate technical expertise and collaboration. Successful completion may lead to a long-term, part-time engagement.\n\n**Rate:** $50–$70/hour | Remote | Flexible schedule",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": true,
+  "engagementDurationWeeks": 9,
+  "clientHasFinancialPrivacy": false
+}

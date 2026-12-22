@@ -1,0 +1,122 @@
+{
+  "url": "https://www.upwork.com/jobs/~022114732438760503416",
+  "jobId": "2114732438760503416",
+  "title": "AI Engineer: Optimize Cost & Latency of a Multi-Stage Agentic Pipeline (Medical SaaS / Clinical RAG)",
+  "skills": [
+    "Machine Learning",
+    "PyTorch",
+    "Deep Learning",
+    "AI Agent Development",
+    "AI App Development",
+    "AI Architecture",
+    "AI Implementation",
+    "AI Model Development",
+    "Python",
+    "Retrieval Augmented Generation"
+  ],
+  "source": "upwork.com",
+  "jobType": "HOURLY",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022114732438760503416",
+  "salaryMax": 60,
+  "salaryMin": 30,
+  "scrapedAt": "2026-10-26T15:22:00.197Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-26T14:54:38.222Z",
+  "lastSeenAt": "2026-10-26T15:22:00.197Z",
+  "repostOfId": null,
+  "salaryType": "HOURLY",
+  "contentHash": "e5120b95065f93870a8c875ac57813ad86fb9c15f5567db525fcdd749632caf4",
+  "description": "We’re looking for an experienced AI Engineer to analyze and optimize our core agentic pipeline for a medical SaaS platform. Our system assists healthcare providers with medical diagnosis decisions, structures clinical notes, and streamlines patient management workflows.\nBecause this is a clinical decision-support tool, the main goal is to drastically reduce response time (latency) and operating costs while strictly maintaining or improving the precision, safety, and quality of the AI's outputs.\nThe system is a multi-stage agentic pipeline that processes complex patient data, electronic health records (EHR), and queries external medical knowledge bases (PubMed, clinical guidelines). It is used daily by doctors and medical staff to find relevant research, summarize patient histories, and cross-reference diagnostic criteria.\n\nWhat we’ve already done:\n\nThe pipeline is in production, and we’ve already implemented several baseline optimizations:\n• Medical Guardrails: Implemented strict clinical guardrails for input/output validation to eliminate hallucinations and flag unsafe outputs.\n• Rigorous Evals: Set up structured clinical evaluation filters to verify medical accuracy.\n• Model Routing: Introduced dynamic routing (directing simpler synthesis tasks to smaller models, and complex diagnostic reasoning to frontier models).\n\nNow we need a specialist to take it to the next level with a systematic, data-driven optimization focused on speed and cost reduction without sacrificing clinical safety.\n\nWhat you’ll do\n\n• Audit the current pipeline architecture, agent orchestration, and stage-by-stage token usage and latency.\n• Find bottlenecks, redundant LLM calls, and cost drivers in our clinical RAG workflows.\n• Propose and implement optimizations (e.g., advanced caching, prompt compression, state management).\n• Document your findings, performance benchmarks, and recommendations for the engineering team.\n\nRequirements\n\n• Proven experience building and optimizing production LLM agents or multi-stage agentic pipelines.\n• Strong Python skills and hands-on experience with LangChain and LangGraph.\n• Solid understanding of Advanced RAG: medical text embeddings, vector search, semantic chunking, and specialized reranking strategies.\n• Experience with OpenAI and Anthropic APIs, including token economics, prompt caching, and strict structured outputs (JSON mode / Pydantic).\n• Experience with LLM evaluation and observability tools (e.g., LangSmith, Phoenix, or Arize).\n• Ability to explain trade-offs between cost, speed, and clinical safety clearly.\n\nNice to have\n\n• Experience handling sensitive healthcare data (PHII) and working within HIPAA / GDPR / SOC2 compliance frameworks.\n• Experience with Hugging Face models (fine-tuning small medical classifiers, open-source embeddings, or local rerankers).\n• Slack API / Slack bot integrations\n• Experience integrating AI pipelines with EHR/EMR systems (via HL7, FHIR APIs).\n\nTo apply, please include:\n\n1. A short description of an agentic or RAG system you’ve optimized, including the results you achieved (specifically cost, latency, or accuracy numbers).\n2. Your experience (if any) handling medical, healthcare, or highly regulated data.\n3. Your availability and hourly rate.",
+  "firstSeenAt": "2026-10-26T15:22:00.197Z",
+  "publishTime": "2026-10-26T14:56:21.968Z",
+  "budgetAmount": null,
+  "clientRating": 5,
+  "clientCountry": "United States",
+  "enterpriseJob": false,
+  "personsToHire": 1,
+  "budgetCurrency": null,
+  "customJobScore": 2.35,
+  "engagementType": "PART_TIME",
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "1031626755474440192",
+      "name": "Machine Learning",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626772218101760",
+      "name": "PyTorch",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626730904207360",
+      "name": "Deep Learning",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1691099314245873665",
+      "name": "AI Agent Development",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1691099314241679360",
+      "name": "AI App Development",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "2098024662051311616",
+      "name": "AI Architecture",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1691099315051180032",
+      "name": "AI Implementation",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1691099315550302209",
+      "name": "AI Model Development",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "996364628025274386",
+      "name": "Python",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1733104401058775043",
+      "name": "Retrieval Augmented Generation",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "ExpertLevel",
+  "hourlyBudgetMax": 60,
+  "hourlyBudgetMin": 30,
+  "totalApplicants": 102,
+  "clientTotalSpent": 760.33,
+  "repostDetectedAt": null,
+  "clientCountryCode": "USA",
+  "clientReviewCount": 2,
+  "sourcingTimestamp": null,
+  "engagementDuration": "1 to 3 months",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "We’re looking for an experienced AI Engineer to analyze and optimize our core agentic pipeline for a medical SaaS platform. Our system assists healthcare providers with medical diagnosis decisions, structures clinical notes, and streamlines patient management workflows.\nBecause this is a clinical decision-support tool, the main goal is to drastically reduce response time (latency) and operating costs while strictly maintaining or improving the precision, safety, and quality of the AI's outputs.\nThe system is a multi-stage agentic pipeline that processes complex patient data, electronic health records (EHR), and queries external medical knowledge bases (PubMed, clinical guidelines). It is used daily by doctors and medical staff to find relevant research, summarize patient histories, and cross-reference diagnostic criteria.\n\nWhat we’ve already done:\n\nThe pipeline is in production, and we’ve already implemented several baseline optimizations:\n• Medical Guardrails: Implemented strict clinical guardrails for input/output validation to eliminate hallucinations and flag unsafe outputs.\n• Rigorous Evals: Set up structured clinical evaluation filters to verify medical accuracy.\n• Model Routing: Introduced dynamic routing (directing simpler synthesis tasks to smaller models, and complex diagnostic reasoning to frontier models).\n\nNow we need a specialist to take it to the next level with a systematic, data-driven optimization focused on speed and cost reduction without sacrificing clinical safety.\n\nWhat you’ll do\n\n• Audit the current pipeline architecture, agent orchestration, and stage-by-stage token usage and latency.\n• Find bottlenecks, redundant LLM calls, and cost drivers in our clinical RAG workflows.\n• Propose and implement optimizations (e.g., advanced caching, prompt compression, state management).\n• Document your findings, performance benchmarks, and recommendations for the engineering team.\n\nRequirements\n\n• Proven experience building and optimizing production LLM agents or multi-stage agentic pipelines.\n• Strong Python skills and hands-on experience with LangChain and LangGraph.\n• Solid understanding of Advanced RAG: medical text embeddings, vector search, semantic chunking, and specialized reranking strategies.\n• Experience with OpenAI and Anthropic APIs, including token economics, prompt caching, and strict structured outputs (JSON mode / Pydantic).\n• Experience with LLM evaluation and observability tools (e.g., LangSmith, Phoenix, or Arize).\n• Ability to explain trade-offs between cost, speed, and clinical safety clearly.\n\nNice to have\n\n• Experience handling sensitive healthcare data (PHII) and working within HIPAA / GDPR / SOC2 compliance frameworks.\n• Experience with Hugging Face models (fine-tuning small medical classifiers, open-source embeddings, or local rerankers).\n• Slack API / Slack bot integrations\n• Experience integrating AI pipelines with EHR/EMR systems (via HL7, FHIR APIs).\n\nTo apply, please include:\n\n1. A short description of an agentic or RAG system you’ve optimized, including the results you achieved (specifically cost, latency, or accuracy numbers).\n2. Your experience (if any) handling medical, healthcare, or highly regulated data.\n3. Your availability and hourly rate.",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": true,
+  "engagementDurationWeeks": 9,
+  "clientHasFinancialPrivacy": false
+}

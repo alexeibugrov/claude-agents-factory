@@ -28,31 +28,82 @@ from agent.context import RunContext
 SERVER_NAME = "agent"
 
 MAX_SCORE = 5
-# The reason is shown next to the score in the offer message, so one short sentence.
+# The reason is shown next to the score in the offer message, so one or two short sentences.
 MAX_REASON_CHARS = 300
+# The screener's specialization classes (prompts/screener/); S1, S3, S4 and S6 are the focus.
+SPECIALIZATIONS = {
+    "S1": "Consulting & Technical Advisory",
+    "S2": "AI Apps & Agents",
+    "S3": "Enterprise AI Integration",
+    "S4": "Production AI Engineering",
+    "S5": "AI-native SDLC",
+    "S6": "Cloud & DevOps",
+    "S7": "AI Security & Compliance",
+}
+MAX_POINTS = 3
+MAX_POINT_CHARS = 120
 MIN_PROPOSAL_CHARS = 300
 MAX_PROPOSAL_CHARS = 5000
 # Operator rule: a proposal stays below 350 words. Enforced here, so an over-long draft goes back
 # to the model with the count instead of reaching the operator.
 MAX_PROPOSAL_WORDS = 350
+MAX_IGNORED, MAX_IGNORED_CHARS = 5, 200
 
 
-def _submit_screening(ctx: RunContext, *, score: int, reason: str) -> dict:
-    """Record the screener's match rating for this run's job."""
+def _points(name: str, value: Any, required: bool) -> tuple[list[str] | None, str | None]:
+    """A short list of short strings, or the error to send back."""
+    if value is None:
+        value = []
+    if not isinstance(value, list) or not all(isinstance(v, str) for v in value):
+        return None, f"{name} must be a list of strings"
+    points = [v.strip() for v in value if v.strip()]
+    if required and not points:
+        return None, f"{name} must name at least one point"
+    if len(points) > MAX_POINTS:
+        return None, f"{name} must have at most {MAX_POINTS} points"
+    if any(len(v) > MAX_POINT_CHARS for v in points):
+        return None, f"each {name} point must be at most {MAX_POINT_CHARS} characters; shorten it"
+    return points, None
+
+
+def _submit_screening(
+    ctx: RunContext,
+    *,
+    score: int,
+    specialization: str,
+    reason: str,
+    strengths: list[str],
+    risks: list[str] | None = None,
+) -> dict:
+    """Record the screener's verdict for this run's job: relevance, specialization, reasoning, strengths, risks."""
     if isinstance(score, bool) or not isinstance(score, int) or not 0 <= score <= MAX_SCORE:
         return {"success": False, "error": f"score must be an integer 0-{MAX_SCORE}"}
+    specialization = str(specialization or "").strip().upper()
+    if specialization not in SPECIALIZATIONS:
+        return {"success": False, "error": f"specialization must be one of {', '.join(SPECIALIZATIONS)}"}
     reason = (reason or "").strip()
     if not reason:
         return {"success": False, "error": "reason must not be empty"}
     if len(reason) > MAX_REASON_CHARS:
         return {"success": False, "error": f"reason must be at most {MAX_REASON_CHARS} characters; shorten it"}
-    ctx.result.update(score=score, reason=reason)
+    strengths_list, error = _points("strengths", strengths, required=score > 0)
+    if error:
+        return {"success": False, "error": error}
+    risks_list, error = _points("risks", risks, required=False)
+    if error:
+        return {"success": False, "error": error}
+    ctx.result.update(
+        score=score, specialization=specialization, reason=reason, strengths=strengths_list, risks=risks_list
+    )
     return {"success": True, "job_id": ctx.job_id}
 
 
-def _submit_proposal(ctx: RunContext, *, proposal: str) -> dict:
-    """Record the writer's draft proposal for this run's job."""
+def _submit_proposal(ctx: RunContext, *, proposal: str, ignored_instructions: list[str] | None = None) -> dict:
+    """Record the writer's draft proposal, and the instructions in the post it did not follow."""
     proposal = (proposal or "").strip()
+    ignored = [str(i).strip()[:MAX_IGNORED_CHARS] for i in ignored_instructions or [] if str(i).strip()]
+    if len(ignored) > MAX_IGNORED:
+        return {"success": False, "error": f"at most {MAX_IGNORED} ignored_instructions; merge similar ones"}
     if not MIN_PROPOSAL_CHARS <= len(proposal) <= MAX_PROPOSAL_CHARS:
         return {
             "success": False,
@@ -64,7 +115,7 @@ def _submit_proposal(ctx: RunContext, *, proposal: str) -> dict:
             "success": False,
             "error": f"proposal must stay below {MAX_PROPOSAL_WORDS} words (got {words}); shorten it and resubmit",
         }
-    ctx.result.update(proposal=proposal)
+    ctx.result.update(proposal=proposal, ignored_instructions=ignored)
     return {"success": True, "job_id": ctx.job_id}
 
 
@@ -74,7 +125,8 @@ TOOL_SPECS: dict[str, list[tuple[str, str, dict[str, Any], Callable[..., dict]]]
     "screener": [
         (
             "submit_screening",
-            "Submit how well the job matches the operator's experience. Call exactly once, after deciding.",
+            "Submit the verdict on the job: relevance score, specialization, reasoning, strengths and risks."
+            " Call exactly once, after deciding.",
             {
                 "type": "object",
                 "properties": {
@@ -82,15 +134,33 @@ TOOL_SPECS: dict[str, list[tuple[str, str, dict[str, Any], Callable[..., dict]]]
                         "type": "integer",
                         "minimum": 0,
                         "maximum": MAX_SCORE,
-                        "description": f"match to ABOUT ME, 0-{MAX_SCORE}",
+                        "description": f"relevance, 0-{MAX_SCORE}, on the rubric in your instructions",
+                    },
+                    "specialization": {
+                        "type": "string",
+                        "enum": list(SPECIALIZATIONS),
+                        "description": "the job's primary specialization: "
+                        + "; ".join(f"{k} {v}" for k, v in SPECIALIZATIONS.items()),
                     },
                     "reason": {
                         "type": "string",
                         "maxLength": MAX_REASON_CHARS,
-                        "description": "one short sentence: the matching experience, or the gap",
+                        "description": "concise reasoning for the score, one or two short sentences",
+                    },
+                    "strengths": {
+                        "type": "array",
+                        "items": {"type": "string", "maxLength": MAX_POINT_CHARS},
+                        "maxItems": MAX_POINTS,
+                        "description": "the main matching strengths, 1-3 short points (empty only for a 0)",
+                    },
+                    "risks": {
+                        "type": "array",
+                        "items": {"type": "string", "maxLength": MAX_POINT_CHARS},
+                        "maxItems": MAX_POINTS,
+                        "description": "significant gaps or risks, 0-3 short points; empty when there are none",
                     },
                 },
-                "required": ["score", "reason"],
+                "required": ["score", "specialization", "reason", "strengths"],
             },
             _submit_screening,
         )
@@ -108,6 +178,13 @@ TOOL_SPECS: dict[str, list[tuple[str, str, dict[str, Any], Callable[..., dict]]]
                         "minLength": MIN_PROPOSAL_CHARS,
                         "maxLength": MAX_PROPOSAL_CHARS,
                         "description": "the proposal text, ready to paste into Upwork",
+                    },
+                    "ignored_instructions": {
+                        "type": "array",
+                        "maxItems": MAX_IGNORED,
+                        "items": {"type": "string", "maxLength": MAX_IGNORED_CHARS},
+                        "description": "each instruction in the job post about the proposal's own text"
+                        " that you did not follow, quoted briefly; empty when there is none",
                     },
                 },
                 "required": ["proposal"],

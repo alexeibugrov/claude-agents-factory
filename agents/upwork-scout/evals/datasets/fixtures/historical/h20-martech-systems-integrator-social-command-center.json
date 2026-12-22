@@ -1,0 +1,115 @@
+{
+  "url": "https://www.upwork.com/jobs/~022114431587261350711",
+  "jobId": "2114431587261350711",
+  "title": "MarTech Systems Integrator — Social Command Center, Content Operations and Marketing Data Platform",
+  "skills": [
+    "Mobile Marketing Automation",
+    "AI Marketing Tools",
+    "Social Media Marketing Automation",
+    "Social Listening",
+    "Media Monitoring",
+    "Content Rewriting",
+    "Content Localization",
+    "Content Distribution & Promotion",
+    "Influencer Research"
+  ],
+  "source": "upwork.com",
+  "jobType": "HOURLY",
+  "premium": true,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022114431587261350711",
+  "salaryMax": 65,
+  "salaryMin": 25,
+  "scrapedAt": "2026-10-25T22:22:40.950Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-25T18:59:09.738Z",
+  "lastSeenAt": "2026-10-25T22:22:40.950Z",
+  "repostOfId": null,
+  "salaryType": "HOURLY",
+  "contentHash": "6cd0a08d0d5b6ac36bad7075c08db5bdaecc11756b040f92872fa579a11817e2",
+  "description": "MarTech Systems Integrator — Social Command Center, Content Operations and Marketing Data Platform (multilingual · omnichannel · privacy-first) · Remote / hybrid · Fixed term, about six months\n\nSearch tags: MarTech · marketing technology integrator · social command center · social media management · social listening · brand monitoring · media monitoring · real-time newsroom · content operations (ContentOps) · creative automation · content repurposing · digital asset management (DAM) · campaign orchestration · omnichannel marketing · marketing automation · CRM integration · customer data platform (CDP) · consent management · geo-segmentation (privacy-first) · influencer and creator management · paid social operations · marketing analytics · dashboards · A/B and message testing · community management · contact center and IVR · SMS and voice messaging compliance · multilingual NLP · non-Latin scripts · speech-to-text · machine translation · API integration · webhooks · ETL/ELT · data warehouse · Jira automation · Google Workspace · DevOps · SRE · 24×7 operations · data residency · data-protection compliance\n\nWho we are looking for (company DNA). A digital-marketing technology firm with an engineering core. You have built and run social command centers or digital newsrooms for large brands, media houses, telecom, retail or public-service organisations. You are as comfortable with content operations, creative automation and social publishing as with APIs, data pipelines and cloud. You have shipped multilingual products, including languages in non-Latin scripts, and you can run a 24×7 operations room at peak. Ideal backgrounds: MarTech and CX integrators, digital agencies with a strong technology arm, social-listening and analytics consultancies, implementation partners of content-operations platforms.\n\nThe opportunity in one paragraph. We are building a large-scale listen → understand → create → publish → measure engine from best-of-breed marketing and data tools. You will be the lead integrator: design the architecture, connect the tools into one command center, automate content operations so one approved message becomes every channel’s creative, and give leadership real-time marketing analytics by region — then run it 24×7 through a short, very high-load peak period and close out at the end of the term. Our team owns the message and approves every post; you build, integrate, automate and operate.\n\nScale and performance targets (planning figures, validated in the trials) - Listening speed: half of alerts within 10 minutes of a post, 9 in 10 within 20 minutes; human review within 5 minutes. - Content velocity: about 30–80 approved source items a day, automatically adapted into about 150–260 channel-ready assets a day; up to 3 scheduled sends a day to each of more than 100 local community groups. - Coverage: tens of thousands of micro-areas grouped into about a hundred regions, for region-level analytics. - Brand safety: 100% exact match of approved copy (including non-Latin scripts) in every derived asset; every published post traceable to its source in two clicks; no personal data in AI prompts. - Operations: 24×7 command-center support for the three-week peak; failover and restore drills passed before a change freeze ahead of the peak.\n\nDeliverables and milestones 1. Discovery and design (weeks 1–2): target architecture, data model and consent design, integration catalogue, content-operations workflow, KPI framework, security and data-protection design. 2. Command center live (about week 4): listening and media feeds, response queues, the data platform, approved-copy checks, first leadership dashboard. 3. Full stack (about week 9, before the change freeze): creative automation and publishing scheduler with approvals, app and messaging integration, multilingual speech and translation in production, failover tested. 4. Peak operations (about three weeks): 24×7 command-center support, incident management, quiet-period lock tested. 5. Close-out (end of term): archive, handover of code, configuration and playbooks, access revoked, verified data deletion afterwards. 6. Throughout: playbooks for every desk, training, weekly performance and risk reporting.\n\nAcceptance trials: listening accuracy on our own hand-labelled sample of posts; speech and translation quality on our audio and text; speed trial on every platform route; content-traceability test; approved-copy validation on every format; failover, restore and quiet-period lock tests.\n\nMust-have capabilities - Delivered social command centers, social listening or media-monitoring integrations, and social publishing with approval workflows. - Content operations and creative automation at volume (templates, DAM, captions and subtitles). - CRM / CDP and consent-management integration; marketing analytics and dashboards. - Engineering: APIs (REST, GraphQL, OAuth 2.0), webhooks, event streams, ELT pipelines, SQL, cloud with in-country hosting, infrastructure as code, CI/CD. - Multilingual NLP: speech-to-text, translation and classification in languages beyond English, including non-Latin scripts, with measured results. - Jira / Jira Service Management and Google Workspace automation. - Security and 24×7 operations: SSO, FIDO2, role-based access, SOC, incident response. - Compliance in practice: data-protection law, telecom rules for SMS and voice, platform developer and advertising policies, and content-labelling rules.\n\nGood to have: newsroom or crisis-communications operations; influencer and creator programs; paid-social operations; contact center and IVR; mobile-app engagement; work with regional-language and overseas audiences.\n\nTeam we expect (named, background-checked): engagement lead; MarTech solution architect; social and content-operations lead; integration and data engineers; NLP engineer (multilingual); analytics and dashboard developer; DevOps/SRE; security engineer; QA lead; 24×7 command-center support rota.\n\nEngagement model: lead integrator, fixed term of about six months. You may bring specialist partners, but you lead and answer for the whole. The client licenses the SaaS tools directly; you integrate, automate and operate them. All code, configuration, templates and data belong to the client.\n\nConditions (non-negotiable): in-country data hosting; signed data-processing and confidentiality agreements; official APIs and licensed data only — no scraping, no fake or undisclosed accounts, no bots that post or reply; nothing published without the client’s named approver; region-level analytics only, no individual profiling; least-privilege access, removed the same day someone leaves; exit and deletion plan.\n\nTo apply, send: 1. Company profile and 2–3 case studies: social command centers, content operations or MarTech integrations at scale, with references. 2. Your proposed architecture for the eight technical layers (L1–L8) above, with tool categories and reasoning (maximum 5 pages). 3. A sample of creative automation or a content-operations workflow you have built, and a short code sample (API connector or data pipeline). 4. Evidence of multilingual listening, speech or translation work, with measured results. 5. Proposed team with CVs; your 24×7 command-center support model. 6. Willingness to run a paid two-week discovery and our acceptance trials. Pricing is requested separately under a confidentiality agreement; the client’s identity is shared with shortlisted firms under the same agreement.\n\nHow we will choose: results on our trials · relevant MarTech and command-center experience · architecture and automation quality · security and compliance · team depth and availability · references.",
+  "firstSeenAt": "2026-10-25T22:22:40.950Z",
+  "publishTime": "2026-10-25T21:59:12.098Z",
+  "budgetAmount": null,
+  "clientRating": 0,
+  "clientCountry": "United States",
+  "enterpriseJob": false,
+  "personsToHire": 1,
+  "budgetCurrency": null,
+  "customJobScore": 1,
+  "engagementType": "PART_TIME",
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "1549040408109912064",
+      "name": "Mobile Marketing Automation",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "2098024722382180352",
+      "name": "AI Marketing Tools",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1549040408483205120",
+      "name": "Social Media Marketing Automation",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1192876992194166784",
+      "name": "Social Listening",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626757357682688",
+      "name": "Media Monitoring",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1504884928933789697",
+      "name": "Content Rewriting",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1110580620865032192",
+      "name": "Content Localization",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1204836450191917056",
+      "name": "Content Distribution & Promotion",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1534904461846462464",
+      "name": "Influencer Research",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "ExpertLevel",
+  "hourlyBudgetMax": 65,
+  "hourlyBudgetMin": 25,
+  "totalApplicants": 1,
+  "clientTotalSpent": 0,
+  "repostDetectedAt": null,
+  "clientCountryCode": "USA",
+  "clientReviewCount": 0,
+  "sourcingTimestamp": "2026-10-25T18:59:41.359Z",
+  "engagementDuration": "3 to 6 months",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "MarTech Systems Integrator — Social Command Center, Content Operations and Marketing Data Platform (multilingual · omnichannel · privacy-first) · Remote / hybrid · Fixed term, about six months\n\nSearch tags: MarTech · marketing technology integrator · social command center · social media management · social listening · brand monitoring · media monitoring · real-time newsroom · content operations (ContentOps) · creative automation · content repurposing · digital asset management (DAM) · campaign orchestration · omnichannel marketing · marketing automation · CRM integration · customer data platform (CDP) · consent management · geo-segmentation (privacy-first) · influencer and creator management · paid social operations · marketing analytics · dashboards · A/B and message testing · community management · contact center and IVR · SMS and voice messaging compliance · multilingual NLP · non-Latin scripts · speech-to-text · machine translation · API integration · webhooks · ETL/ELT · data warehouse · Jira automation · Google Workspace · DevOps · SRE · 24×7 operations · data residency · data-protection compliance\n\nWho we are looking for (company DNA). A digital-marketing technology firm with an engineering core. You have built and run social command centers or digital newsrooms for large brands, media houses, telecom, retail or public-service organisations. You are as comfortable with content operations, creative automation and social publishing as with APIs, data pipelines and cloud. You have shipped multilingual products, including languages in non-Latin scripts, and you can run a 24×7 operations room at peak. Ideal backgrounds: MarTech and CX integrators, digital agencies with a strong technology arm, social-listening and analytics consultancies, implementation partners of content-operations platforms.\n\nThe opportunity in one paragraph. We are building a large-scale listen → understand → create → publish → measure engine from best-of-breed marketing and data tools. You will be the lead integrator: design the architecture, connect the tools into one command center, automate content operations so one approved message becomes every channel’s creative, and give leadership real-time marketing analytics by region — then run it 24×7 through a short, very high-load peak period and close out at the end of the term. Our team owns the message and approves every post; you build, integrate, automate and operate.\n\nScale and performance targets (planning figures, validated in the trials) - Listening speed: half of alerts within 10 minutes of a post, 9 in 10 within 20 minutes; human review within 5 minutes. - Content velocity: about 30–80 approved source items a day, automatically adapted into about 150–260 channel-ready assets a day; up to 3 scheduled sends a day to each of more than 100 local community groups. - Coverage: tens of thousands of micro-areas grouped into about a hundred regions, for region-level analytics. - Brand safety: 100% exact match of approved copy (including non-Latin scripts) in every derived asset; every published post traceable to its source in two clicks; no personal data in AI prompts. - Operations: 24×7 command-center support for the three-week peak; failover and restore drills passed before a change freeze ahead of the peak.\n\nDeliverables and milestones 1. Discovery and design (weeks 1–2): target architecture, data model and consent design, integration catalogue, content-operations workflow, KPI framework, security and data-protection design. 2. Command center live (about week 4): listening and media feeds, response queues, the data platform, approved-copy checks, first leadership dashboard. 3. Full stack (about week 9, before the change freeze): creative automation and publishing scheduler with approvals, app and messaging integration, multilingual speech and translation in production, failover tested. 4. Peak operations (about three weeks): 24×7 command-center support, incident management, quiet-period lock tested. 5. Close-out (end of term): archive, handover of code, configuration and playbooks, access revoked, verified data deletion afterwards. 6. Throughout: playbooks for every desk, training, weekly performance and risk reporting.\n\nAcceptance trials: listening accuracy on our own hand-labelled sample of posts; speech and translation quality on our audio and text; speed trial on every platform route; content-traceability test; approved-copy validation on every format; failover, restore and quiet-period lock tests.\n\nMust-have capabilities - Delivered social command centers, social listening or media-monitoring integrations, and social publishing with approval workflows. - Content operations and creative automation at volume (templates, DAM, captions and subtitles). - CRM / CDP and consent-management integration; marketing analytics and dashboards. - Engineering: APIs (REST, GraphQL, OAuth 2.0), webhooks, event streams, ELT pipelines, SQL, cloud with in-country hosting, infrastructure as code, CI/CD. - Multilingual NLP: speech-to-text, translation and classification in languages beyond English, including non-Latin scripts, with measured results. - Jira / Jira Service Management and Google Workspace automation. - Security and 24×7 operations: SSO, FIDO2, role-based access, SOC, incident response. - Compliance in practice: data-protection law, telecom rules for SMS and voice, platform developer and advertising policies, and content-labelling rules.\n\nGood to have: newsroom or crisis-communications operations; influencer and creator programs; paid-social operations; contact center and IVR; mobile-app engagement; work with regional-language and overseas audiences.\n\nTeam we expect (named, background-checked): engagement lead; MarTech solution architect; social and content-operations lead; integration and data engineers; NLP engineer (multilingual); analytics and dashboard developer; DevOps/SRE; security engineer; QA lead; 24×7 command-center support rota.\n\nEngagement model: lead integrator, fixed term of about six months. You may bring specialist partners, but you lead and answer for the whole. The client licenses the SaaS tools directly; you integrate, automate and operate them. All code, configuration, templates and data belong to the client.\n\nConditions (non-negotiable): in-country data hosting; signed data-processing and confidentiality agreements; official APIs and licensed data only — no scraping, no fake or undisclosed accounts, no bots that post or reply; nothing published without the client’s named approver; region-level analytics only, no individual profiling; least-privilege access, removed the same day someone leaves; exit and deletion plan.\n\nTo apply, send: 1. Company profile and 2–3 case studies: social command centers, content operations or MarTech integrations at scale, with references. 2. Your proposed architecture for the eight technical layers (L1–L8) above, with tool categories and reasoning (maximum 5 pages). 3. A sample of creative automation or a content-operations workflow you have built, and a short code sample (API connector or data pipeline). 4. Evidence of multilingual listening, speech or translation work, with measured results. 5. Proposed team with CVs; your 24×7 command-center support model. 6. Willingness to run a paid two-week discovery and our acceptance trials. Pricing is requested separately under a confidentiality agreement; the client’s identity is shared with shortlisted firms under the same agreement.\n\nHow we will choose: results on our trials · relevant MarTech and command-center experience · architecture and automation quality · security and compliance · team depth and availability · references.",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": true,
+  "engagementDurationWeeks": 18,
+  "clientHasFinancialPrivacy": false
+}

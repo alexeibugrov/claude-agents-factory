@@ -1,0 +1,80 @@
+{
+  "url": "https://www.upwork.com/jobs/~022114201364855179349",
+  "jobId": "2114201364855179349",
+  "title": "Title: Full-Stack Developer for AI SaaS Platform — Initial Paid Task, Potential Long-Term Work",
+  "skills": [
+    "TypeScript",
+    "PostgreSQL",
+    "React",
+    "Node.js"
+  ],
+  "source": "upwork.com",
+  "jobType": "HOURLY",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022114201364855179349",
+  "salaryMax": 100,
+  "salaryMin": 50,
+  "scrapedAt": "2026-10-25T03:52:39.900Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-25T03:44:20.413Z",
+  "lastSeenAt": "2026-10-25T03:52:39.900Z",
+  "repostOfId": null,
+  "salaryType": "HOURLY",
+  "contentHash": "b2ba1b6d0461704e0d8b0ec56a6047e2d86b887cefee0f5c7c66d2c492855c70",
+  "description": "About the Project\n\nWe're looking for an experienced full-stack developer to help build and improve an AI-powered SaaS platform.\n\nWe'll start with a clearly scoped, paid assignment expected to take 1-2 working days. This initial task will help us evaluate technical fit, communication, and code quality, with the possibility of ongoing collaboration.\n\nWhat You'll Work On\n\nDepending on the agreed scope, your initial assignment may involve:\n- Building or improving a frontend feature using React, Next.js, and TypeScript.\n- Developing backend APIs or integrating third-party services.\n- Updating PostgreSQL queries, schemas, or data access logic.\n- Integrating an LLM API into an existing product workflow.\n- Fixing bugs and improving validation, error handling, or application reliability.\n\nWe'll agree on the deliverables and acceptance criteria before work begins. The initial task will focus on one specific improvement.\n\nRelevant Technical Experience\n\n- Frontend: React, Next.js, TypeScript.\n- Backend: Node.js or Python.\n- Database: PostgreSQL.\n- AI: OpenAI API, Claude API, or Gemini API.\n- Infrastructure: Docker, cloud deployment, and CI/CD.\n- Integrations: REST APIs, webhooks, and authentication.\n\nExperience with structured LLM outputs, embeddings, document processing, RAG, or AI workflow automation is a plus.\n\nWhat We're Looking For\n\nYou should have experience shipping and maintaining production applications, be comfortable working in an existing codebase, and communicate clearly when requirements need clarification.\n\nWe value practical engineering decisions, maintainable code, and reliable delivery. Please be prepared to explain the tradeoffs behind your implementation.\n\nExpected Deliverables\n\n- A working implementation of the agreed feature or fix.\n- A clean Git pull request with a concise description.\n- Appropriate testing for the changes.\n- Brief setup notes, including any configuration or database changes.\n- A summary of any remaining limitations or follow-up work.\n\nHow to Apply\n\nPlease include:\n1. One or two relevant SaaS or full-stack projects, with your specific contribution.\n2. An example of an AI feature or API integration you have delivered.\n3. Your strongest technologies and experience working with existing codebases.\n4. Your hourly rate, availability, and earliest start date.\n\nPlease keep your proposal focused on relevant experience. Links to live products, GitHub repositories, or short demos are welcome.",
+  "firstSeenAt": "2026-10-25T03:52:39.900Z",
+  "publishTime": "2026-10-25T03:44:23.056Z",
+  "budgetAmount": null,
+  "clientRating": 0,
+  "clientCountry": "China",
+  "enterpriseJob": false,
+  "personsToHire": 1,
+  "budgetCurrency": null,
+  "customJobScore": 1,
+  "engagementType": "PART_TIME",
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "996364628025274389",
+      "name": "TypeScript",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "996364628000108546",
+      "name": "PostgreSQL",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626773660942336",
+      "name": "React",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626762999021568",
+      "name": "Node.js",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "ExpertLevel",
+  "hourlyBudgetMax": 100,
+  "hourlyBudgetMin": 50,
+  "totalApplicants": 15,
+  "clientTotalSpent": 0,
+  "repostDetectedAt": null,
+  "clientCountryCode": "CHN",
+  "clientReviewCount": 0,
+  "sourcingTimestamp": null,
+  "engagementDuration": "1 to 3 months",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "About the Project\n\nWe're looking for an experienced full-stack developer to help build and improve an AI-powered SaaS platform.\n\nWe'll start with a clearly scoped, paid assignment expected to take 1-2 working days. This initial task will help us evaluate technical fit, communication, and code quality, with the possibility of ongoing collaboration.\n\nWhat You'll Work On\n\nDepending on the agreed scope, your initial assignment may involve:\n- Building or improving a frontend feature using React, Next.js, and TypeScript.\n- Developing backend APIs or integrating third-party services.\n- Updating PostgreSQL queries, schemas, or data access logic.\n- Integrating an LLM API into an existing product workflow.\n- Fixing bugs and improving validation, error handling, or application reliability.\n\nWe'll agree on the deliverables and acceptance criteria before work begins. The initial task will focus on one specific improvement.\n\nRelevant Technical Experience\n\n- Frontend: React, Next.js, TypeScript.\n- Backend: Node.js or Python.\n- Database: PostgreSQL.\n- AI: OpenAI API, Claude API, or Gemini API.\n- Infrastructure: Docker, cloud deployment, and CI/CD.\n- Integrations: REST APIs, webhooks, and authentication.\n\nExperience with structured LLM outputs, embeddings, document processing, RAG, or AI workflow automation is a plus.\n\nWhat We're Looking For\n\nYou should have experience shipping and maintaining production applications, be comfortable working in an existing codebase, and communicate clearly when requirements need clarification.\n\nWe value practical engineering decisions, maintainable code, and reliable delivery. Please be prepared to explain the tradeoffs behind your implementation.\n\nExpected Deliverables\n\n- A working implementation of the agreed feature or fix.\n- A clean Git pull request with a concise description.\n- Appropriate testing for the changes.\n- Brief setup notes, including any configuration or database changes.\n- A summary of any remaining limitations or follow-up work.\n\nHow to Apply\n\nPlease include:\n1. One or two relevant SaaS or full-stack projects, with your specific contribution.\n2. An example of an AI feature or API integration you have delivered.\n3. Your strongest technologies and experience working with existing codebases.\n4. Your hourly rate, availability, and earliest start date.\n\nPlease keep your proposal focused on relevant experience. Links to live products, GitHub repositories, or short demos are welcome.",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": true,
+  "engagementDurationWeeks": 9,
+  "clientHasFinancialPrivacy": false
+}

@@ -1,0 +1,73 @@
+{
+  "url": "https://www.upwork.com/jobs/~022113950900712395666",
+  "jobId": "2113950900712395666",
+  "title": "AI & Workflow Automation Specialist: Data Extraction, Automated PDF Schedules & WhatsApp Query Bot",
+  "skills": [
+    "Python",
+    "Data Scraping",
+    "Data Extraction"
+  ],
+  "source": "upwork.com",
+  "jobType": "HOURLY",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022113950900712395666",
+  "salaryMax": null,
+  "salaryMin": null,
+  "scrapedAt": "2026-10-24T11:22:01.512Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-24T11:09:05.082Z",
+  "lastSeenAt": "2026-10-24T11:22:01.512Z",
+  "repostOfId": null,
+  "salaryType": "HOURLY",
+  "contentHash": "e21e80f97694ab35e697ec575dde1e873b72bff04820cc3fdb7e4123b7593b4f",
+  "description": "Job Description\n​About the Project:\nWe are a freight forwarding company looking for an experienced AI & Automation Specialist to immediately streamline our weekly ocean freight scheduling operations.\n​Currently, our team spends significant manual effort extracting vessel schedules from multiple shipping lines, designing individual destination schedule PDFs, and manually answering schedule inquiries from clients and sales teams.\n​We are executing this in two phases. This contract is strictly for Phase 1 (Quick Operational Win), with the selected freelancer having the first opportunity to build Phase 2 (Customer Web Portal & Instant Pricing Engine).\nScope of Work (Phase 1 Deliverables)\n​Schedule Data Ingestion & Centralized Database:\n​Extract schedule data points (POL, POD/Destination, Carrier, Vessel Name, ETD, ETA, Transit Time) from incoming carrier emails, Excel files, or PDFs using AI parsing / OCR tools.\n​Centralize the data into a structured cloud database (Airtable, Google Sheets, or Supabase) designed with clean schema so it can later power a web app frontend.\n​Automated Weekly PDF Generation:\n​Automate the creation of our standardized weekly PDF sailing schedules across 15+ destination ports using our brand template and layout.\n​Auto-organize and save generated files into weekly cloud folders (e.g., Week 40, Week 41).\n​Internal & Client AI Query Bot (WhatsApp / Web / Slack):\n​Deploy an AI query assistant connected to the live database so our internal team can look up next available vessels, transit times, and ETDs using natural language (English / Arabic).\n​Integrate with our WhatsApp Business number to automatically answer vessel schedule inquiries and send the corresponding destination PDF to clients on demand.Required Skills & Tech Stack\n​Demonstrated expertise in workflow automation tools: Make.com, n8n, Python, or Zapier.\n​Strong background in AI document parsing & LLM integration (OpenAI API, Claude, or specialized OCR).\n​Experience with WhatsApp Business API (via Twilio, 360dialog, WATI, or similar).\n​Proficiency in database design (Airtable, PostgreSQL, Supabase, or Google Sheets).\n​Prior experience with logistics, shipping lines, or freight forwarding data is a major plus.\n​Fluent written and verbal English communication.\n\nHow to Apply\n​Please submit your proposal including:\n​Two or three relevant automation or document-parsing projects you have previously delivered.\n​Your recommended architecture/tools for this setup (e.g., n8n vs. Make.com, database choice).\n​Estimated turnaround time and milestone-based cost breakdown for Phase 1.",
+  "firstSeenAt": "2026-10-24T11:22:01.512Z",
+  "publishTime": "2026-10-24T11:10:08.063Z",
+  "budgetAmount": null,
+  "clientRating": 0,
+  "clientCountry": "Egypt",
+  "enterpriseJob": false,
+  "personsToHire": 1,
+  "budgetCurrency": null,
+  "customJobScore": 1.5,
+  "engagementType": "NOT_SURE",
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "996364628025274386",
+      "name": "Python",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626730405085184",
+      "name": "Data Scraping",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626730153426944",
+      "name": "Data Extraction",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "ExpertLevel",
+  "hourlyBudgetMax": null,
+  "hourlyBudgetMin": null,
+  "totalApplicants": 31,
+  "clientTotalSpent": 300,
+  "repostDetectedAt": null,
+  "clientCountryCode": "EGY",
+  "clientReviewCount": 0,
+  "sourcingTimestamp": null,
+  "engagementDuration": "Less than 1 month",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "Job Description\n​About the Project:\nWe are a freight forwarding company looking for an experienced AI & Automation Specialist to immediately streamline our weekly ocean freight scheduling operations.\n​Currently, our team spends significant manual effort extracting vessel schedules from multiple shipping lines, designing individual destination schedule PDFs, and manually answering schedule inquiries from clients and sales teams.\n​We are executing this in two phases. This contract is strictly for Phase 1 (Quick Operational Win), with the selected freelancer having the first opportunity to build Phase 2 (Customer Web Portal & Instant Pricing Engine).\nScope of Work (Phase 1 Deliverables)\n​Schedule Data Ingestion & Centralized Database:\n​Extract schedule data points (POL, POD/Destination, Carrier, Vessel Name, ETD, ETA, Transit Time) from incoming carrier emails, Excel files, or PDFs using AI parsing / OCR tools.\n​Centralize the data into a structured cloud database (Airtable, Google Sheets, or Supabase) designed with clean schema so it can later power a web app frontend.\n​Automated Weekly PDF Generation:\n​Automate the creation of our standardized weekly PDF sailing schedules across 15+ destination ports using our brand template and layout.\n​Auto-organize and save generated files into weekly cloud folders (e.g., Week 40, Week 41).\n​Internal & Client AI Query Bot (WhatsApp / Web / Slack):\n​Deploy an AI query assistant connected to the live database so our internal team can look up next available vessels, transit times, and ETDs using natural language (English / Arabic).\n​Integrate with our WhatsApp Business number to automatically answer vessel schedule inquiries and send the corresponding destination PDF to clients on demand.Required Skills & Tech Stack\n​Demonstrated expertise in workflow automation tools: Make.com, n8n, Python, or Zapier.\n​Strong background in AI document parsing & LLM integration (OpenAI API, Claude, or specialized OCR).\n​Experience with WhatsApp Business API (via Twilio, 360dialog, WATI, or similar).\n​Proficiency in database design (Airtable, PostgreSQL, Supabase, or Google Sheets).\n​Prior experience with logistics, shipping lines, or freight forwarding data is a major plus.\n​Fluent written and verbal English communication.\n\nHow to Apply\n​Please submit your proposal including:\n​Two or three relevant automation or document-parsing projects you have previously delivered.\n​Your recommended architecture/tools for this setup (e.g., n8n vs. Make.com, database choice).\n​Estimated turnaround time and milestone-based cost breakdown for Phase 1.",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": true,
+  "engagementDurationWeeks": 3,
+  "clientHasFinancialPrivacy": false
+}

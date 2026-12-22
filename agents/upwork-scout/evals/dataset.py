@@ -28,6 +28,7 @@ class Case:
     operator_instructions: str | None = None
     reference: str | None = None
     metadata: dict[str, Any] = field(default_factory=dict)
+    checks: dict[str, Any] = field(default_factory=dict)  # writer only: excludes [phrases], warns bool
 
 
 @dataclass(frozen=True)
@@ -49,6 +50,18 @@ class Dataset:
             "sha256": self.sha256,
             "case_ids": [c.id for c in self.cases],
         }
+
+
+def _checks(where: str, case_id: str, raw: Any) -> dict[str, Any]:
+    checks = dict(raw or {})
+    unknown = set(checks) - {"excludes", "warns"}
+    if unknown:
+        raise EvalError(f"{where}: case {case_id!r}: unknown checks {sorted(unknown)} (excludes, warns)")
+    if not all(isinstance(p, str) and p for p in checks.get("excludes") or []):
+        raise EvalError(f"{where}: case {case_id!r}: checks.excludes must be a list of phrases")
+    if "warns" in checks and not isinstance(checks["warns"], bool):
+        raise EvalError(f"{where}: case {case_id!r}: checks.warns must be true or false")
+    return checks
 
 
 def load(path: Path) -> Dataset:
@@ -99,6 +112,7 @@ def load(path: Path) -> Dataset:
                 operator_instructions=(entry.get("operator_instructions") or "").strip() or None,
                 reference=(entry.get("reference") or "").strip() or None,
                 metadata=dict(entry.get("metadata") or {}),
+                checks=_checks(where, case_id, entry.get("checks")),
             )
         )
     if not cases:

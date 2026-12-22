@@ -20,7 +20,7 @@ screener:
   effort: medium
   max_turns: 4          # one submit call; the slack absorbs a rejected argument and a retry
   max_budget_usd: null
-  system_prompt_file: prompts/screener/v2.md   # the live version: a change is a new vN file, rollback is this line
+  system_prompt_file: prompts/screener/v5.md   # the live version: a change is a new vN file, rollback is this line
 
 # Agent 2: drafts the proposal for an offer someone replied to with a trigger word.
 writer:
@@ -30,23 +30,24 @@ writer:
   timeout_s: 1200       # a run past this fails and is retried (max_attempts)
   max_turns: 8          # each over-long submit is rejected with the word count and costs a turn
   max_budget_usd: null
-  system_prompt_file: prompts/writer/v5.md   # the live version: a change is a new vN file, rollback is this line
+  system_prompt_file: prompts/writer/v6.md   # the live version: a change is a new vN file, rollback is this line
 
 # Agent-specific knobs, available as typed config (agent/config.py). Anything secret belongs in .env.
 settings:
   schedule:
-    interval_minutes: 30
+    interval_minutes: 15
 
   apify:
     actor_id: FlbDgNCfA8bOdFQWT        # blackfalcondata/upwork-scraper
     timeout_secs: 600
     memory_mbytes: 1024                # actor start is charged per GB; keep <= 1 GB
     max_charge_per_run_usd: 0.05       # Apify-enforced hard cap per run
+    max_parallel_searches: 4           # searches run concurrently; each run takes memory_mbytes on Apify
     # Merged under every search's run_input. maxResults may never exceed 10 (validated).
     defaults_input:
       sort: recency
       maxResults: 10
-      maxAgeMinutes: 120               # recovery margin for ~3 missed cycles; see README
+      maxAgeMinutes: 120               # recovery margin for ~7 missed cycles; see README
       incrementalMode: true            # cost lever only; dedup is the DB's jobId constraint
       descriptionMaxLength: 0          # full descriptions
       descriptionFormat: all
@@ -64,26 +65,35 @@ settings:
       - name: ai-agents-automation
         run_input:
           searchUrl: >-
-            https://www.upwork.com/nx/search/jobs/?q=%22ai%20agent%22%20OR%20%22ai%20agents%22%20OR%20%22agentic%20ai%22%20OR%20%22agentic%20workflow%22%20OR%20%22agentic%20workflows%22%20OR%20%22agentic%20system%22%20OR%20%22agentic%20systems%22%20OR%20%22agentic%20automation%22%20OR%20%22multi-agent%22%20OR%20%22multi%20agent%22%20OR%20%22autonomous%20agent%22%20OR%20%22autonomous%20agents%22%20OR%20%22agent%20sdk%22%20OR%20%22agents%20sdk%22%20OR%20%22crewai%22%20OR%20%22autogen%22%20OR%20%22langgraph%22%20OR%20%22langchain%22%20OR%20%22model%20context%20protocol%22%20OR%20%22voice%20agent%22%20OR%20%22voice%20agents%22%20OR%20%22agent%20development%22%20OR%20%22agent%20developer%22%20OR%20%22ai%20automation%22%20OR%20%22ai%20automations%22%20OR%20%22ai%20developer%22%20OR%20%22ai%20developers%22%20OR%20%22workflow%20automation%22%20OR%20%22workflow%20automations%22%20OR%20%22n8n%22%20OR%20%22openai%20api%22%20OR%20%22codex%22&t=0,1&amount=1000-&sort=recency
+            https://www.upwork.com/nx/search/jobs/?q=%22ai%20agent%22%20OR%20%22ai%20agents%22%20OR%20%22agentic%20ai%22%20OR%20%22agentic%20workflow%22%20OR%20%22agentic%20workflows%22%20OR%20%22agentic%20system%22%20OR%20%22agentic%20systems%22%20OR%20%22agentic%20automation%22%20OR%20%22multi-agent%22%20OR%20%22multi%20agent%22%20OR%20%22autonomous%20agent%22%20OR%20%22autonomous%20agents%22%20OR%20%22agent%20sdk%22%20OR%20%22agents%20sdk%22%20OR%20%22crewai%22%20OR%20%22autogen%22%20OR%20%22langgraph%22%20OR%20%22langchain%22%20OR%20%22model%20context%20protocol%22%20OR%20%22voice%20agent%22%20OR%20%22voice%20agents%22%20OR%20%22agent%20development%22%20OR%20%22agent%20developer%22%20OR%20%22ai%20automation%22%20OR%20%22ai%20automations%22%20OR%20%22ai%20developer%22%20OR%20%22ai%20developers%22%20OR%20%22workflow%20automation%22%20OR%20%22workflow%20automations%22%20OR%20%22n8n%22%20OR%20%22openai%20api%22%20OR%20%22codex%22&t=0,1&amount=200-&sort=recency
       - name: ai-llm-claude
         run_input:
           searchUrl: >-
-            https://www.upwork.com/nx/search/jobs/?q=%22claude%20code%22%20OR%20%22claude%20api%22%20OR%20%22claude%20expert%22%20OR%20%22claude%20developer%22%20OR%20%22claude%20agent%22%20OR%20%22claude%20agents%22%20OR%20%22claude-based%22%20OR%20%22anthropic%22%20OR%20%22llm%22%20OR%20%22llms%22%20OR%20%22large%20language%20model%22%20OR%20%22large%20language%20models%22%20OR%20%22rag%22%20OR%20%22retrieval%20augmented%22%20OR%20%22retrieval-augmented%22%20OR%20%22vector%20database%22%20OR%20%22ai%20engineer%22%20OR%20%22ai%20engineering%22%20OR%20%22ai%20architect%22%20OR%20%22ai%20integration%22%20OR%20%22ai%20implementation%22%20OR%20%22ai%20adoption%22%20OR%20%22ai%20transformation%22%20OR%20%22forward%20deployed%22%20OR%20%22ai%20coding%22%20OR%20%22ai-assisted%20development%22%20OR%20%22bedrock%22%20OR%20%22azure%20openai%22%20OR%20%22vertex%20ai%22%20OR%20%22llm%20evaluation%22%20OR%20%22prompt%20injection%22%20OR%20%22fractional%20cto%22%20OR%20%22technical%20advisor%22%20OR%20%22architecture%20review%22%20OR%20%22production%20readiness%22&t=0,1&amount=1000-&sort=recency
+            https://www.upwork.com/nx/search/jobs/?q=%22claude%20code%22%20OR%20%22claude%20api%22%20OR%20%22claude%20expert%22%20OR%20%22claude%20developer%22%20OR%20%22claude%20agent%22%20OR%20%22claude%20agents%22%20OR%20%22claude-based%22%20OR%20%22anthropic%22%20OR%20%22llm%22%20OR%20%22llms%22%20OR%20%22large%20language%20model%22%20OR%20%22large%20language%20models%22%20OR%20%22rag%22%20OR%20%22retrieval%20augmented%22%20OR%20%22retrieval-augmented%22%20OR%20%22vector%20database%22%20OR%20%22ai%20engineer%22%20OR%20%22ai%20engineering%22%20OR%20%22ai%20architect%22%20OR%20%22ai%20integration%22%20OR%20%22ai%20implementation%22%20OR%20%22ai%20adoption%22%20OR%20%22ai%20transformation%22%20OR%20%22forward%20deployed%22%20OR%20%22ai%20coding%22%20OR%20%22ai-assisted%20development%22%20OR%20%22bedrock%22%20OR%20%22azure%20openai%22%20OR%20%22vertex%20ai%22%20OR%20%22llm%20evaluation%22%20OR%20%22prompt%20injection%22%20OR%20%22fractional%20cto%22%20OR%20%22technical%20advisor%22%20OR%20%22architecture%20review%22%20OR%20%22production%20readiness%22&t=0,1&amount=200-&sort=recency
       - name: devops-cloud
         run_input:
           searchUrl: >-
-            https://www.upwork.com/nx/search/jobs/?q=%22devops%22%20OR%20%22site%20reliability%22%20OR%20%22platform%20engineer%22%20OR%20%22platform%20engineering%22%20OR%20%22kubernetes%22%20OR%20%22terraform%22%20OR%20%22infrastructure%20as%20code%22%20OR%20%22pulumi%22%20OR%20%22github%20actions%22%20OR%20%22gitlab%20ci%22%20OR%20%22cloud%20architect%22%20OR%20%22cloud%20engineer%22%20OR%20%22solutions%20architect%22%20OR%20%22cloud%20infrastructure%22%20OR%20%22devsecops%22%20OR%20%22mlops%22%20OR%20%22llmops%22%20OR%20%22ai%20infrastructure%22%20OR%20%22finops%22%20OR%20%22cloud%20migration%22%20OR%20%22aws%22%20OR%20%22azure%22%20OR%20%22gcp%22%20OR%20%22google%20cloud%22%20OR%20%22docker%22&t=0,1&amount=1000-&sort=recency
+            https://www.upwork.com/nx/search/jobs/?q=%22devops%22%20OR%20%22site%20reliability%22%20OR%20%22platform%20engineer%22%20OR%20%22platform%20engineering%22%20OR%20%22kubernetes%22%20OR%20%22terraform%22%20OR%20%22infrastructure%20as%20code%22%20OR%20%22pulumi%22%20OR%20%22github%20actions%22%20OR%20%22gitlab%20ci%22%20OR%20%22cloud%20architect%22%20OR%20%22cloud%20engineer%22%20OR%20%22solutions%20architect%22%20OR%20%22cloud%20infrastructure%22%20OR%20%22devsecops%22%20OR%20%22mlops%22%20OR%20%22llmops%22%20OR%20%22ai%20infrastructure%22%20OR%20%22finops%22%20OR%20%22cloud%20migration%22%20OR%20%22aws%22%20OR%20%22azure%22%20OR%20%22gcp%22%20OR%20%22google%20cloud%22%20OR%20%22docker%22%20OR%20%22infrastructure%20audit%22%20OR%20%22cloud%20optimization%22%20OR%20%22deployment%20issues%22%20OR%20%22ci%2Fcd%20troubleshooting%22%20OR%20%22cloud%20security%22&t=0,1&amount=200-&sort=recency
+      # Its own search: the three above are near MAX_QUERY_WORDS.
+      - name: advisory-enterprise-ai
+        run_input:
+          searchUrl: >-
+            https://www.upwork.com/nx/search/jobs/?q=%22ai%20consultant%22%20OR%20%22ai%20consultants%22%20OR%20%22technical%20consultant%22%20OR%20%22ai%20strategy%22%20OR%20%22architecture%20assessment%22%20OR%20%22technical%20due%20diligence%22%20OR%20%22solution%20design%22%20OR%20%22ai%20roadmap%22%20OR%20%22enterprise%20search%22%20OR%20%22knowledge%20base%22%20OR%20%22knowledge%20management%22%20OR%20%22document%20intelligence%22%20OR%20%22microsoft%20copilot%22%20OR%20%22copilot%20studio%22%20OR%20%22mcp%20server%22%20OR%20%22mcp%20servers%22%20OR%20%22ai%20deployment%22%20OR%20%22ai%20observability%22%20OR%20%22agent%20evaluation%22%20OR%20%22production%20deployment%22%20OR%20%22ai%20security%22&t=0,1&amount=200-&sort=recency
 
   pipeline:
-    screening_enabled: true            # on: rate every job past the prefilters before offering it; off: offer unrated
+    screening_enabled: true            # on: rate every job past the hard filters before offering it; off: offer unrated
+    # evaluation (default): every screened job is posted, whatever its score, to calibrate the screener.
+    # filtering: only a score >= min_publish_score is posted; the rest stay in Postgres as below_threshold.
+    screening_mode: evaluation
+    min_publish_score: 3
     max_screen_per_cycle: 20
     max_offers_per_cycle: 50           # one Telegram message each; the rest wait for the next cycle
     max_draft_per_cycle: 5             # per poll: proposals written on request
     max_attempts: 3
-    max_age_hours_to_screen: 6         # in-code backstop for a flood after state loss
-    skip_known_reposts: true
+    max_age_hours_to_screen: 6         # hard filter: a job published longer ago is skipped_stale
+    skip_known_reposts: true           # hard filter: a repost of a job already stored is skipped_repost
 
-  # Code prefilters on structured fields, applied before the screener. null = rule off.
+  # Hard filters on structured fields, before the screener. null = rule off; an unknown value passes.
   # Ship permissive; harden from real data with a config-only redeploy.
   prefilter:
     require_payment_verified: null
@@ -92,8 +102,9 @@ settings:
     min_client_review_count: null
     max_total_applicants: null
     job_types: null                    # e.g. [HOURLY, FIXED]
-    min_hourly_rate: 70                # drops hourly ranges topping out below $70; no-rate hourly passes
-    min_fixed_budget: 1000             # backstop; the URLs already carry amount=1000-
+    min_hourly_rate: 50                # a range passes when its top is >= 50 ($12-55 passes); no-rate hourly passes
+    min_fixed_budget: 200              # backstop; the URLs already carry amount=200-
+    exclude_engagement_types: null     # e.g. [FULL_TIME] (30+ h/week); off: operator keeps every offer
     exclude_client_country_codes: null  # e.g. [IND, PAK]
     # Europe, Northern America, Western Asia (Middle East), Australia and New Zealand: UN M49, ISO3.
     # Matched on the actor's clientCountryCode; a job with no code passes.
@@ -105,6 +116,18 @@ settings:
       ARE, ARM, AZE, BHR, CYP, GEO, IRQ, ISR, JOR, KWT, LBN, OMN, PSE, QAT, SAU, SYR, TUR, YEM,
       AUS, NZL, NFK]
 
+  # Soft signals: true / false / null (unknown) per job, never a rejection; null switches one off.
+  signals:
+    client_payment_verified: true
+    min_client_total_spent: 1000
+    min_client_rating: 4.5             # a client without reviews has no rating (unknown, not 0)
+    min_client_review_count: 3
+    applicants_below: 20
+    experience_levels: [IntermediateLevel, ExpertLevel]
+    engagement_types: [PART_TIME]      # NOT_SURE counts as unknown
+    engagement_durations: [More than 6 months]
+    max_job_age_minutes: 15            # age when the scout first decided on the job
+
   telegram:
     # The private group: the agent account (its own Telethon session) posts one message per offer;
     # any member replying to an offer with a trigger gets a proposal back as a reply.
@@ -114,6 +137,7 @@ settings:
     send_interval_s: 1.0
     triggers: ["+", "go"]              # whole word or sign in the reply, case-insensitive
     poll_interval_s: 60                # safety net only: a reply event wakes the poll at once
+    submit_commands: ["sent"]          # a reply that is exactly this registers the job as submitted
 
   db:
     host: db

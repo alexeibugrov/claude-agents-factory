@@ -1,0 +1,80 @@
+{
+  "url": "https://www.upwork.com/jobs/~022114565436653322538",
+  "jobId": "2114565436653322538",
+  "title": "AI Agent Specialist – Intelligent Autonomous Property Search Agent",
+  "skills": [
+    "AI-assisted research",
+    "Lead Generation",
+    "Data Mining",
+    "Market Research"
+  ],
+  "source": "upwork.com",
+  "jobType": "HOURLY",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022114565436653322538",
+  "salaryMax": 100,
+  "salaryMin": 50,
+  "scrapedAt": "2026-10-26T07:21:47.508Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-26T03:51:01.841Z",
+  "lastSeenAt": "2026-10-26T07:21:47.508Z",
+  "repostOfId": null,
+  "salaryType": "HOURLY",
+  "contentHash": "55605cd339d86c828476e2dff68af909deecbb3c5a973203549d0a4728580ad3",
+  "description": "AI Agent Specialist – Intelligent Autonomous Property Search Agent\n\nWe are looking for an experienced AI agent specialist to configure an intelligent, autonomous AI agent capable of independently identifying and analysing residential development opportunities across Queensland and NSW, Australia.\n\nThe objective is to replicate the research and assessment process of an experienced land acquisition consultant using AI.\n\nKey Requirements:\n\n* Navigate and research properties using our existing Zoned account, supplemented by council mapping and planning resources.\n* Identify suitable land parcels based on zoning, land size and configurable search criteria.\n* Analyse planning constraints, including steep terrain, flooding and koala habitat, based on the percentage of land affected.\n* Research median house prices and available property ownership information.\n* Independently assess, filter and rank development opportunities.\n* Generate detailed property reports, maintain shortlists and export results to Excel.\n* Perform autonomous searches with minimal user intervention.\n\nTechnology Requirements:\n\nWe are open to ChatGPT Work, OpenClaw, Grok or other suitable AI agent platforms.\n\nOur preference is to configure an existing intelligent AI agent rather than develop custom software from scratch.\n\nNo API access. The solution must use browser-based interaction with the relevant platforms, where permitted.\n\nWorking AI Agent Required:\n\nThe initial deliverable must be a functional AI agent capable of demonstrating its abilities through actual property searches and assessments.\n\nThe working agent itself will serve as the proof of concept and will be further refined as required.\n\nWhen Applying:\n\nPlease provide:\n\n* Examples of similar autonomous AI agents you have configured.\n* Your recommended platform and proposed approach.\n* Estimated cost and timeframe.\n* Any ongoing operating costs.\n\nA detailed project brief will be provided to shortlisted applicants",
+  "firstSeenAt": "2026-10-26T07:21:47.508Z",
+  "publishTime": "2026-10-26T06:53:10.705Z",
+  "budgetAmount": null,
+  "clientRating": 2.49,
+  "clientCountry": "Australia",
+  "enterpriseJob": false,
+  "personsToHire": 1,
+  "budgetCurrency": null,
+  "customJobScore": 2.05,
+  "engagementType": "PART_TIME",
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "2098024702752837632",
+      "name": "AI-assisted research",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626753582809088",
+      "name": "Lead Generation",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626730287644672",
+      "name": "Data Mining",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626756485267456",
+      "name": "Market Research",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "ExpertLevel",
+  "hourlyBudgetMax": 100,
+  "hourlyBudgetMin": 50,
+  "totalApplicants": 24,
+  "clientTotalSpent": 279.15,
+  "repostDetectedAt": null,
+  "clientCountryCode": "AUS",
+  "clientReviewCount": 2,
+  "sourcingTimestamp": null,
+  "engagementDuration": "Less than 1 month",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "AI Agent Specialist – Intelligent Autonomous Property Search Agent\n\nWe are looking for an experienced AI agent specialist to configure an intelligent, autonomous AI agent capable of independently identifying and analysing residential development opportunities across Queensland and NSW, Australia.\n\nThe objective is to replicate the research and assessment process of an experienced land acquisition consultant using AI.\n\nKey Requirements:\n\n* Navigate and research properties using our existing Zoned account, supplemented by council mapping and planning resources.\n* Identify suitable land parcels based on zoning, land size and configurable search criteria.\n* Analyse planning constraints, including steep terrain, flooding and koala habitat, based on the percentage of land affected.\n* Research median house prices and available property ownership information.\n* Independently assess, filter and rank development opportunities.\n* Generate detailed property reports, maintain shortlists and export results to Excel.\n* Perform autonomous searches with minimal user intervention.\n\nTechnology Requirements:\n\nWe are open to ChatGPT Work, OpenClaw, Grok or other suitable AI agent platforms.\n\nOur preference is to configure an existing intelligent AI agent rather than develop custom software from scratch.\n\nNo API access. The solution must use browser-based interaction with the relevant platforms, where permitted.\n\nWorking AI Agent Required:\n\nThe initial deliverable must be a functional AI agent capable of demonstrating its abilities through actual property searches and assessments.\n\nThe working agent itself will serve as the proof of concept and will be further refined as required.\n\nWhen Applying:\n\nPlease provide:\n\n* Examples of similar autonomous AI agents you have configured.\n* Your recommended platform and proposed approach.\n* Estimated cost and timeframe.\n* Any ongoing operating costs.\n\nA detailed project brief will be provided to shortlisted applicants",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": true,
+  "engagementDurationWeeks": 3,
+  "clientHasFinancialPrivacy": false
+}

@@ -93,7 +93,10 @@ async def main(argv: list[str] | None = None) -> int:
     await store.reset_in_flight(conn)
     logger.info(
         "agent starting: screening=%s writer=%s searches=%s interval=%smin allow_writes=%s migrations_applied=%s",
-        f"{cfg.screener.model} {cfg.screener.prompt_ref}" if cfg.pipeline.screening_enabled else "off",
+        f"{cfg.screener.model} {cfg.screener.prompt_ref} mode={cfg.pipeline.screening_mode}"
+        + (f" min_publish_score={cfg.pipeline.min_publish_score}" if cfg.pipeline.screening_mode == "filtering" else "")
+        if cfg.pipeline.screening_enabled
+        else "off",
         f"{cfg.writer.model} {cfg.writer.prompt_ref}",
         [s.name for s in cfg.apify.searches],
         cfg.interval_minutes,

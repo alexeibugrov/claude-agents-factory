@@ -1,0 +1,87 @@
+{
+  "url": "https://www.upwork.com/jobs/~022115438828080540817",
+  "jobId": "2115438828080540817",
+  "title": "Senior Security Architect — Application, Cloud & AI Agent Security",
+  "skills": [
+    "Application Security",
+    "Penetration Testing",
+    "AI Security",
+    "API",
+    "Cloud Security"
+  ],
+  "source": "upwork.com",
+  "jobType": "HOURLY",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022115438828080540817",
+  "salaryMax": 200,
+  "salaryMin": 50,
+  "scrapedAt": "2026-10-28T14:03:03.638Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-28T13:41:34.473Z",
+  "lastSeenAt": "2026-10-28T14:03:03.638Z",
+  "repostOfId": null,
+  "salaryType": "HOURLY",
+  "contentHash": "6bc5d1914bc14e47ff41e798801c612679be43228220a2e280885f0c5bae32dd",
+  "description": "We are looking for an experienced, hands-on security specialist to independently assess and strengthen security across our web applications, cloud infrastructure and use of AI agents.\n\nYou will work directly with our technical lead and existing developers, who will own most implementation. Your role is to challenge assumptions, validate risks, recommend practical improvements and verify that important fixes work.\n\nWe value deep expertise and sound judgment, and welcome senior specialist rates.\n\nSCOPE\n\n- Application and API security: Review architecture and selected source code, including authentication, authorization, sessions, business logic and sensitive data handling. Experience with PHP/Laravel and WordPress/WooCommerce is valuable.\n- Cloud security and access: Assess infrastructure, secrets management, developer access, least privilege, deployment pipelines and separation between environments.\n- AI and agent security: Assess risks from AI-assisted attackers and from our own use of coding agents, MCP servers and tool integrations. This includes prompt injection, tool permissions, credential handling, sandboxing and human approval boundaries.\n- Security assurance: Review existing automated security checks, distinguish actionable findings from false positives and identify gaps that require manual testing.\n- Operational resilience: Advise on monitoring, incident response, alert escalation, backups and recovery testing. Help define practical runbooks and knowledge transfer so operations are less dependent on individual people.\n\nSecurity is the primary focus. Where deeper operational work requires a separate DevOps or SRE specialist, we welcome a clear recommendation.\n\nINITIAL DELIVERABLES\n\n1. A focused assessment with an agreed scope and clearly stated limitations.\n2. A prioritized risk register explaining evidence, business impact and recommended action.\n3. A practical remediation plan our developers can execute.\n4. A walkthrough with the team and verification of selected fixes.\n\nWe would start with a paid discovery engagement, then agree on further work based on your findings. There may be an ongoing advisory and review role.\n\nWHAT WE ARE LOOKING FOR\n\n- Typically 7+ years of relevant experience in application security, security architecture, cloud security or DevSecOps.\n- Evidence of hands-on assessments for production web applications or SaaS businesses.\n- Ability to read code, trace real attack paths and assess infrastructure configuration.\n- Practical understanding of AI/LLM security, supported by projects, research or a credible technical demonstration.\n- Clear communication and recommendations proportionate to business risk.\n- Familiarity with European privacy and data protection requirements.\n\nExperience leading security at a technology company is valuable, provided you remain comfortable doing detailed technical work yourself.\n\nNordic or European location is preferred. Strong English is required; Swedish is a bonus.\n\nPLEASE INCLUDE IN YOUR PROPOSAL\n\n- Two relevant engagements: your personal role, what you found and the outcome.\n- Evidence of your work with AI agent, MCP or LLM security.\n- How you would structure the initial assessment and what access you would need.\n- Your hourly rate, availability and whether you would personally perform the work.\n\nDetailed system information and access will be shared privately following appropriate confidentiality arrangements.",
+  "firstSeenAt": "2026-10-28T14:03:03.638Z",
+  "publishTime": "2026-10-28T13:42:07.890Z",
+  "budgetAmount": null,
+  "clientRating": 5,
+  "clientCountry": "Sweden",
+  "enterpriseJob": false,
+  "personsToHire": 0,
+  "budgetCurrency": null,
+  "customJobScore": 1.75,
+  "engagementType": "NOT_SURE",
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "1031626715037155328",
+      "name": "Application Security",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626768158015488",
+      "name": "Penetration Testing",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1691099315495776256",
+      "name": "AI Security",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1110580482322976768",
+      "name": "API",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1270387307190665216",
+      "name": "Cloud Security",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "ExpertLevel",
+  "hourlyBudgetMax": 200,
+  "hourlyBudgetMin": 50,
+  "totalApplicants": 12,
+  "clientTotalSpent": 31.05,
+  "repostDetectedAt": null,
+  "clientCountryCode": "SWE",
+  "clientReviewCount": 1,
+  "sourcingTimestamp": null,
+  "engagementDuration": "1 to 3 months",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "We are looking for an experienced, hands-on security specialist to independently assess and strengthen security across our web applications, cloud infrastructure and use of AI agents.\n\nYou will work directly with our technical lead and existing developers, who will own most implementation. Your role is to challenge assumptions, validate risks, recommend practical improvements and verify that important fixes work.\n\nWe value deep expertise and sound judgment, and welcome senior specialist rates.\n\nSCOPE\n\n- Application and API security: Review architecture and selected source code, including authentication, authorization, sessions, business logic and sensitive data handling. Experience with PHP/Laravel and WordPress/WooCommerce is valuable.\n- Cloud security and access: Assess infrastructure, secrets management, developer access, least privilege, deployment pipelines and separation between environments.\n- AI and agent security: Assess risks from AI-assisted attackers and from our own use of coding agents, MCP servers and tool integrations. This includes prompt injection, tool permissions, credential handling, sandboxing and human approval boundaries.\n- Security assurance: Review existing automated security checks, distinguish actionable findings from false positives and identify gaps that require manual testing.\n- Operational resilience: Advise on monitoring, incident response, alert escalation, backups and recovery testing. Help define practical runbooks and knowledge transfer so operations are less dependent on individual people.\n\nSecurity is the primary focus. Where deeper operational work requires a separate DevOps or SRE specialist, we welcome a clear recommendation.\n\nINITIAL DELIVERABLES\n\n1. A focused assessment with an agreed scope and clearly stated limitations.\n2. A prioritized risk register explaining evidence, business impact and recommended action.\n3. A practical remediation plan our developers can execute.\n4. A walkthrough with the team and verification of selected fixes.\n\nWe would start with a paid discovery engagement, then agree on further work based on your findings. There may be an ongoing advisory and review role.\n\nWHAT WE ARE LOOKING FOR\n\n- Typically 7+ years of relevant experience in application security, security architecture, cloud security or DevSecOps.\n- Evidence of hands-on assessments for production web applications or SaaS businesses.\n- Ability to read code, trace real attack paths and assess infrastructure configuration.\n- Practical understanding of AI/LLM security, supported by projects, research or a credible technical demonstration.\n- Clear communication and recommendations proportionate to business risk.\n- Familiarity with European privacy and data protection requirements.\n\nExperience leading security at a technology company is valuable, provided you remain comfortable doing detailed technical work yourself.\n\nNordic or European location is preferred. Strong English is required; Swedish is a bonus.\n\nPLEASE INCLUDE IN YOUR PROPOSAL\n\n- Two relevant engagements: your personal role, what you found and the outcome.\n- Evidence of your work with AI agent, MCP or LLM security.\n- How you would structure the initial assessment and what access you would need.\n- Your hourly rate, availability and whether you would personally perform the work.\n\nDetailed system information and access will be shared privately following appropriate confidentiality arrangements.",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": true,
+  "engagementDurationWeeks": 9,
+  "clientHasFinancialPrivacy": false
+}

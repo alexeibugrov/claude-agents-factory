@@ -17,8 +17,10 @@ _HIGHLIGHT = "!highlight"
 _ERROR_REASON = 2  # Promptfoo ResultFailureReason.ERROR: the provider failed, nothing to review
 # Submits per draft at or above this, or any failed run, is flagged: each retry is a paid generation.
 HEAVY_SUBMITS = 3
-# A screener review comment starts with the operator's own mark: "2 — mostly frontend".
-_MARK = re.compile(r"^\s*([0-5])(?![\d.])")
+# A screener review comment starts with the operator's own mark, optionally with their class:
+# "2 — mostly frontend", "4 S3 — RAG on SharePoint". A 👍 with only a class ("S3") keeps the score.
+_MARK = re.compile(r"^\s*([0-5])(?![\d.])(?:\s*[,/]?\s*(S[1-7])\b)?", re.IGNORECASE)
+_CLASS_ONLY = re.compile(r"^\s*(S[1-7])\b", re.IGNORECASE)
 
 
 def _results(export: dict[str, Any]) -> list[dict[str, Any]]:
@@ -65,6 +67,16 @@ def operator_score(review: dict[str, Any], agent_score: int | None) -> int | Non
     return int(match.group(1)) if review["verdict"] == REJECTED and match else None
 
 
+def operator_specialization(review: dict[str, Any], agent_class: str | None) -> str | None:
+    """The class the operator stands by: one named in the comment, else the agent's on a 👍."""
+    comment = review["comment"] or ""
+    match = _MARK.match(comment)
+    named = (match.group(2) if match else None) or (m.group(1) if (m := _CLASS_ONLY.match(comment)) else None)
+    if named:
+        return named.upper()
+    return agent_class if review["verdict"] == APPROVED else None
+
+
 def case_record(result: dict[str, Any]) -> dict[str, Any]:
     meta = (result.get("response") or {}).get("metadata") or {}
     test_meta = (result.get("testCase") or {}).get("metadata") or {}
@@ -94,8 +106,17 @@ def case_record(result: dict[str, Any]) -> dict[str, Any]:
         "review": review_of(result),
     }
     if meta.get("role") == "screener":
-        record["output"].update(score=meta.get("score"), reason=meta.get("reason"))
+        record["output"].update(
+            score=meta.get("score"),
+            reason=meta.get("reason"),
+            specialization=meta.get("specialization"),
+            strengths=meta.get("strengths"),
+            risks=meta.get("risks"),
+        )
         record["review"]["operator_score"] = operator_score(record["review"], meta.get("score"))
+        record["review"]["operator_specialization"] = operator_specialization(
+            record["review"], meta.get("specialization")
+        )
     return record
 
 

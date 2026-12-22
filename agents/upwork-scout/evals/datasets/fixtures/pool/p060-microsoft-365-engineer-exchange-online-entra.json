@@ -1,0 +1,115 @@
+{
+  "url": "https://www.upwork.com/jobs/~022115353392804991284",
+  "jobId": "2115353392804991284",
+  "title": "Microsoft 365 Engineer: Exchange Online, Entra ID, Intune, SharePoint, Teams & Security",
+  "skills": [
+    "Windows Server",
+    "macOS",
+    "Office 365",
+    "Microsoft SharePoint Administration",
+    "Microsoft Active Directory",
+    "Microsoft Exchange Server",
+    "Microsoft Azure",
+    "Microsoft 365 Copilot",
+    "Windows 11 Administration"
+  ],
+  "source": "upwork.com",
+  "jobType": "HOURLY",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022115353392804991284",
+  "salaryMax": 10,
+  "salaryMin": 10,
+  "scrapedAt": "2026-10-28T08:32:11.883Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-28T08:02:05.301Z",
+  "lastSeenAt": "2026-10-28T08:32:11.883Z",
+  "repostOfId": null,
+  "salaryType": "HOURLY",
+  "contentHash": "11dbc6d39a7fe04762836f72b0f182762c45ce17dca9d53a9c541d54c18e5862",
+  "description": "Description:\n\nWe are a managed IT services company looking for an experienced Microsoft 365 Engineer to support our clients’ M365 environments. The work covers administration, migrations, security hardening, and troubleshooting for small and mid-sized businesses.\n\nWhat you’ll do:\n\nAdminister Microsoft 365 tenants: users, licensing, groups, and admin roles\nManage Exchange Online: mailboxes, shared mailboxes, mail flow rules, connectors, and SPF/DKIM/DMARC\nConfigure Microsoft Entra ID (Azure AD): Conditional Access, MFA, SSO, PIM, and hybrid identity with Entra Connect\nDeploy and manage devices with Microsoft Intune: Autopilot, compliance policies, configuration profiles, and app deployment\nSet up and govern SharePoint Online, OneDrive, and Microsoft Teams: permissions, external sharing, and Teams Phone where needed\nImplement Microsoft Purview: DLP, sensitivity labels, retention policies, eDiscovery, and audit\nConfigure Microsoft Defender for Office 365 and Defender for Endpoint: anti-phishing, Safe Links, and Safe Attachments\nPerform tenant migrations, including on-prem Exchange to Exchange Online, tenant-to-tenant, Google Workspace to M365, and file share to SharePoint\nAutomate tasks with PowerShell (Exchange Online, Microsoft Graph, Entra modules)\nReview and improve Microsoft Secure Score and follow CIS benchmarks\nDocument configurations and hand over clear runbooks\n\nRequirements:\n\n4+ years of hands-on Microsoft 365 administration and engineering\nStrong PowerShell scripting skills\nExperience with hybrid environments (Active Directory + Entra ID)\nProven migration experience, with examples you can share\nGood written English and clear communication with clients\nAbility to work independently and meet deadlines\n\nNice to have:\n\nCertifications: MS-102, SC-300, MD-102, MS-700, AZ-104, or SC-200\nAzure Virtual Desktop or Windows 365 experience\nPower Automate and Power Platform basics\nPrior experience working with an MSP",
+  "firstSeenAt": "2026-10-28T08:32:11.883Z",
+  "publishTime": "2026-10-28T08:04:51.616Z",
+  "budgetAmount": null,
+  "clientRating": 5,
+  "clientCountry": "India",
+  "enterpriseJob": false,
+  "personsToHire": 1,
+  "budgetCurrency": null,
+  "customJobScore": 2.65,
+  "engagementType": "PART_TIME",
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "1031626759672938496",
+      "name": "Windows Server",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1192876960191627264",
+      "name": "macOS",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1110580643849818112",
+      "name": "Office 365",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626759157039104",
+      "name": "Microsoft SharePoint Administration",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626758242680832",
+      "name": "Microsoft Active Directory",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626758653722624",
+      "name": "Microsoft Exchange Server",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626795962056704",
+      "name": "Microsoft Azure",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1653395151698432000",
+      "name": "Microsoft 365 Copilot",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1484275316182142976",
+      "name": "Windows 11 Administration",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "IntermediateLevel",
+  "hourlyBudgetMax": 10,
+  "hourlyBudgetMin": 10,
+  "totalApplicants": 8,
+  "clientTotalSpent": 827.78,
+  "repostDetectedAt": null,
+  "clientCountryCode": "IND",
+  "clientReviewCount": 3,
+  "sourcingTimestamp": null,
+  "engagementDuration": "1 to 3 months",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "Description:\n\nWe are a managed IT services company looking for an experienced Microsoft 365 Engineer to support our clients’ M365 environments. The work covers administration, migrations, security hardening, and troubleshooting for small and mid-sized businesses.\n\nWhat you’ll do:\n\nAdminister Microsoft 365 tenants: users, licensing, groups, and admin roles\nManage Exchange Online: mailboxes, shared mailboxes, mail flow rules, connectors, and SPF/DKIM/DMARC\nConfigure Microsoft Entra ID (Azure AD): Conditional Access, MFA, SSO, PIM, and hybrid identity with Entra Connect\nDeploy and manage devices with Microsoft Intune: Autopilot, compliance policies, configuration profiles, and app deployment\nSet up and govern SharePoint Online, OneDrive, and Microsoft Teams: permissions, external sharing, and Teams Phone where needed\nImplement Microsoft Purview: DLP, sensitivity labels, retention policies, eDiscovery, and audit\nConfigure Microsoft Defender for Office 365 and Defender for Endpoint: anti-phishing, Safe Links, and Safe Attachments\nPerform tenant migrations, including on-prem Exchange to Exchange Online, tenant-to-tenant, Google Workspace to M365, and file share to SharePoint\nAutomate tasks with PowerShell (Exchange Online, Microsoft Graph, Entra modules)\nReview and improve Microsoft Secure Score and follow CIS benchmarks\nDocument configurations and hand over clear runbooks\n\nRequirements:\n\n4+ years of hands-on Microsoft 365 administration and engineering\nStrong PowerShell scripting skills\nExperience with hybrid environments (Active Directory + Entra ID)\nProven migration experience, with examples you can share\nGood written English and clear communication with clients\nAbility to work independently and meet deadlines\n\nNice to have:\n\nCertifications: MS-102, SC-300, MD-102, MS-700, AZ-104, or SC-200\nAzure Virtual Desktop or Windows 365 experience\nPower Automate and Power Platform basics\nPrior experience working with an MSP",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": true,
+  "engagementDurationWeeks": 9,
+  "clientHasFinancialPrivacy": false
+}

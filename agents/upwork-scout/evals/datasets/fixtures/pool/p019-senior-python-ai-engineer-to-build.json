@@ -1,0 +1,122 @@
+{
+  "url": "https://www.upwork.com/jobs/~022114793065533478942",
+  "jobId": "2114793065533478942",
+  "title": "Senior Python / AI Engineer to build AI platform for real estate agencies (RAG, API integrations)",
+  "skills": [
+    "LLM API Integration",
+    "Python",
+    "FastAPI",
+    "Retrieval Augmented Generation",
+    "Docker",
+    "Amazon Web Services",
+    "API",
+    "Machine Learning",
+    "Artificial Intelligence",
+    "Node.js"
+  ],
+  "source": "upwork.com",
+  "jobType": "HOURLY",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022114793065533478942",
+  "salaryMax": 70,
+  "salaryMin": 35,
+  "scrapedAt": "2026-10-26T19:22:29.413Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-26T18:55:32.852Z",
+  "lastSeenAt": "2026-10-26T19:22:29.413Z",
+  "repostOfId": null,
+  "salaryType": "HOURLY",
+  "contentHash": "fed352b5a5589ba4315c10595b0a21b2f85fba82de39509daff3243b7c675885",
+  "description": "I'm building an AI-powered SaaS platform for real estate agencies, starting with the UAE market. The goal is to cut the manual work agents do every day with developer brochures, payment plans, listings and leads.\n\nFull requirements are in the attached PDF. Please read it before applying.\n\nWhat the platform does:\n• Turns unstructured developer documents (PDF brochures, payment plans, floor plans, price lists) into a structured, searchable property database\n• Lets agents search, filter and compare projects and units with exact, source-backed data (price, size, payment plan, handover date, service charges)\n• Generates client-ready materials: unit comparisons, offer summaries, follow-up messages in English and Arabic\n• Qualifies incoming leads and matches them to suitable units\n• Syncs with CRMs and listing portals via API\n• Offers an AI assistant for agents and an embeddable widget for agency websites\n\nMVP scope:\n• Multi-tenant backend on FastAPI + PostgreSQL\n• Document ingestion and structured data extraction from messy PDFs and tables\n• Hybrid search: structured filters + vector search (pgvector or Qdrant, your recommendation)\n• LLM layer with RAG, source citations and strict validation for prices and numbers\n• REST API for integrations, first CRM connector\n• Eval set to measure extraction and answer accuracy\n• Docker, CI/CD, AWS deploy\n\nRequirements:\n• 5+ years Python in production\n• At least one shipped LLM/RAG product with real users\n• Strong experience with PDF and table data extraction\n• API integrations with third-party systems (CRM, webhooks)\n• You make architecture decisions and explain trade-offs\n• React/Next.js for a simple admin panel is a strong plus\n• 3-4 hours overlap with GST\n\nProcess: paid test task (4-6 hours), then MVP in ~6-8 weeks, then long-term work if we're a good fit.\n\nHow to apply:\n• Start your proposal with \"payment plan\"\n• Answer: how would you make sure the platform never shows a wrong price or payment plan?\n• Send a rough estimate for the MVP scope from the attached PDF: hours per main block (ingestion and extraction, search, LLM layer, API and CRM connector, deploy) and the total\n• Record a short Loom (2-5 minutes): introduce yourself and walk through one LLM/RAG project you built - the architecture, the main problem you solved and what you would do differently today\n\nProposals without a Loom and an estimate will not be reviewed.",
+  "firstSeenAt": "2026-10-26T19:22:29.413Z",
+  "publishTime": "2026-10-26T18:56:10.247Z",
+  "budgetAmount": null,
+  "clientRating": 5,
+  "clientCountry": "United Arab Emirates",
+  "enterpriseJob": false,
+  "personsToHire": 1,
+  "budgetCurrency": null,
+  "customJobScore": 2.35,
+  "engagementType": "FULL_TIME",
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "2098024585828225024",
+      "name": "LLM API Integration",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "996364628025274386",
+      "name": "Python",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1691099315655159809",
+      "name": "FastAPI",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1733104401058775043",
+      "name": "Retrieval Augmented Generation",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626732393185280",
+      "name": "Docker",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "996364628012691471",
+      "name": "Amazon Web Services",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1110580482322976768",
+      "name": "API",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626755474440192",
+      "name": "Machine Learning",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626716094119936",
+      "name": "Artificial Intelligence",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626762999021568",
+      "name": "Node.js",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "ExpertLevel",
+  "hourlyBudgetMax": 70,
+  "hourlyBudgetMin": 35,
+  "totalApplicants": 58,
+  "clientTotalSpent": 933.15,
+  "repostDetectedAt": null,
+  "clientCountryCode": "ARE",
+  "clientReviewCount": 2,
+  "sourcingTimestamp": null,
+  "engagementDuration": "More than 6 months",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "I'm building an AI-powered SaaS platform for real estate agencies, starting with the UAE market. The goal is to cut the manual work agents do every day with developer brochures, payment plans, listings and leads.\n\nFull requirements are in the attached PDF. Please read it before applying.\n\nWhat the platform does:\n• Turns unstructured developer documents (PDF brochures, payment plans, floor plans, price lists) into a structured, searchable property database\n• Lets agents search, filter and compare projects and units with exact, source-backed data (price, size, payment plan, handover date, service charges)\n• Generates client-ready materials: unit comparisons, offer summaries, follow-up messages in English and Arabic\n• Qualifies incoming leads and matches them to suitable units\n• Syncs with CRMs and listing portals via API\n• Offers an AI assistant for agents and an embeddable widget for agency websites\n\nMVP scope:\n• Multi-tenant backend on FastAPI + PostgreSQL\n• Document ingestion and structured data extraction from messy PDFs and tables\n• Hybrid search: structured filters + vector search (pgvector or Qdrant, your recommendation)\n• LLM layer with RAG, source citations and strict validation for prices and numbers\n• REST API for integrations, first CRM connector\n• Eval set to measure extraction and answer accuracy\n• Docker, CI/CD, AWS deploy\n\nRequirements:\n• 5+ years Python in production\n• At least one shipped LLM/RAG product with real users\n• Strong experience with PDF and table data extraction\n• API integrations with third-party systems (CRM, webhooks)\n• You make architecture decisions and explain trade-offs\n• React/Next.js for a simple admin panel is a strong plus\n• 3-4 hours overlap with GST\n\nProcess: paid test task (4-6 hours), then MVP in ~6-8 weeks, then long-term work if we're a good fit.\n\nHow to apply:\n• Start your proposal with \"payment plan\"\n• Answer: how would you make sure the platform never shows a wrong price or payment plan?\n• Send a rough estimate for the MVP scope from the attached PDF: hours per main block (ingestion and extraction, search, LLM layer, API and CRM connector, deploy) and the total\n• Record a short Loom (2-5 minutes): introduce yourself and walk through one LLM/RAG project you built - the architecture, the main problem you solved and what you would do differently today\n\nProposals without a Loom and an estimate will not be reviewed.",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": true,
+  "engagementDurationWeeks": 52,
+  "clientHasFinancialPrivacy": false
+}

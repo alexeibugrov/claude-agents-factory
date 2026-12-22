@@ -1,0 +1,87 @@
+{
+  "url": "https://www.upwork.com/jobs/~022115035151687425838",
+  "jobId": "2115035151687425838",
+  "title": "Consumer Research Specialist / Data Analyst - Frameworks for AI Research Automation",
+  "skills": [
+    "Quantitative Research Services",
+    "Quantitative Research Skills",
+    "Data Analysis Consultation",
+    "Linear Discriminant Analysis",
+    "Data Analytics Expertise"
+  ],
+  "source": "upwork.com",
+  "jobType": "FIXED",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022115035151687425838",
+  "salaryMax": 1000,
+  "salaryMin": 1000,
+  "scrapedAt": "2026-10-27T11:02:35.588Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-27T10:57:30.742Z",
+  "lastSeenAt": "2026-10-27T11:02:35.588Z",
+  "repostOfId": null,
+  "salaryType": "FIXED",
+  "contentHash": "37bc544d1218bec6683163ad7b5f388c3455be58ca3d70c5665109da20ba7911",
+  "description": "About Insight Out\nInsight Out is a consumer intelligence platform that combines quantitative data collection, analytics and business insights. We are moving toward an automated research workflow and need an experienced researcher to build the methodological frameworks that guide our AI at each stage.\nOur workflow-and where we need your help\nStage 1: Business brief → Research design\nThe client describes their business question and what they need to decide. We need frameworks that help AI identify the research objectives, ask for missing information and recommend the appropriate study design, audience and sample requirements.\nStage 2: Research design → Questionnaire\nAI creates a questionnaire based on the agreed objectives. We need validated templates and rules for quantitative question wording, scales, question order, screening, branching and randomization, so questionnaires are relevant, unbiased and methodologically sound.\nStage 3: Data collection → Quality assessment\nOur platform recruits respondents and collects responses. We need research-defined criteria for evaluating response quality, handling missing data and identifying cases that require exclusion or human review.\nStage 4: Validated data → Analysis\nAI analyzes the collected data. We need frameworks that specify which analytical methods to use for each research objective, including descriptive statistics, cross-tabulations, segment comparisons, statistical testing and open-text analysis.\nStage 5: Analysis → Business insights and reporting\nThe client receives findings through their dashboard and AI-generated reports. We need reporting frameworks that explain what the results mean for the original business question, identify actionable insights and clearly communicate limitations.\nStage 6: Pilot projects → Validation and improvement\nYou will help evaluate the automated workflow through 1–2 real projects, review the outputs at each stage and refine the frameworks before broader use.\nWhat you will deliver\n\nStructured frameworks, decision rules and templates for each stage.\nAn AI-ready knowledge base with methodological guidance, references and worked examples.\nRecommendations on established research methods and analytical tools appropriate to our use cases.\nEvaluation criteria for checking AI-generated designs, questionnaires, analyses and reports.\nClear rules for when AI can proceed independently and when researcher review is needed.\nPilot findings, improvements and documentation for our product and technical team.\nThe work involves making research methodology usable by an AI system; model development and technical implementation will be handled with our technical team.\nWho we are looking for\n\nStrong academic grounding in research methods and statistics, especially quantitative research and digital research\nPractical experience designing questionnaires and delivering end-to-end consumer research.\nStrong quantitative analysis skills and experience analyzing open-ended responses.\nProficiency in R, Python, SPSS or equivalent analytical tools.\nAbility to connect statistical findings to business decisions.\nExperience with AI-assisted research or LLM evaluation is a strong advantage.\nEngagement\nRemote, project-based work with agreed milestones: review the current workflow, develop the frameworks, then validate them through 1–2 projects. Potential for ongoing collaboration.\nTo apply\nShare your relevant background, examples of questionnaires and analytical reports, your approach to this project, and your availability and rate. Anonymized work samples are welcome.",
+  "firstSeenAt": "2026-10-27T11:02:35.588Z",
+  "publishTime": "2026-10-27T10:57:35.820Z",
+  "budgetAmount": 1000,
+  "clientRating": 0,
+  "clientCountry": "Georgia",
+  "enterpriseJob": false,
+  "personsToHire": 1,
+  "budgetCurrency": "USD",
+  "customJobScore": 1.5,
+  "engagementType": null,
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "1484275241435451392",
+      "name": "Quantitative Research Services",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1484275241401896960",
+      "name": "Quantitative Research Skills",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1534904340131954688",
+      "name": "Data Analysis Consultation",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1653395611322847232",
+      "name": "Linear Discriminant Analysis",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1253342872674643968",
+      "name": "Data Analytics Expertise",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "ExpertLevel",
+  "hourlyBudgetMax": null,
+  "hourlyBudgetMin": null,
+  "totalApplicants": 0,
+  "clientTotalSpent": 400,
+  "repostDetectedAt": null,
+  "clientCountryCode": "GEO",
+  "clientReviewCount": 0,
+  "sourcingTimestamp": null,
+  "engagementDuration": "1 to 3 months",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "About Insight Out\nInsight Out is a consumer intelligence platform that combines quantitative data collection, analytics and business insights. We are moving toward an automated research workflow and need an experienced researcher to build the methodological frameworks that guide our AI at each stage.\nOur workflow-and where we need your help\nStage 1: Business brief → Research design\nThe client describes their business question and what they need to decide. We need frameworks that help AI identify the research objectives, ask for missing information and recommend the appropriate study design, audience and sample requirements.\nStage 2: Research design → Questionnaire\nAI creates a questionnaire based on the agreed objectives. We need validated templates and rules for quantitative question wording, scales, question order, screening, branching and randomization, so questionnaires are relevant, unbiased and methodologically sound.\nStage 3: Data collection → Quality assessment\nOur platform recruits respondents and collects responses. We need research-defined criteria for evaluating response quality, handling missing data and identifying cases that require exclusion or human review.\nStage 4: Validated data → Analysis\nAI analyzes the collected data. We need frameworks that specify which analytical methods to use for each research objective, including descriptive statistics, cross-tabulations, segment comparisons, statistical testing and open-text analysis.\nStage 5: Analysis → Business insights and reporting\nThe client receives findings through their dashboard and AI-generated reports. We need reporting frameworks that explain what the results mean for the original business question, identify actionable insights and clearly communicate limitations.\nStage 6: Pilot projects → Validation and improvement\nYou will help evaluate the automated workflow through 1–2 real projects, review the outputs at each stage and refine the frameworks before broader use.\nWhat you will deliver\n\nStructured frameworks, decision rules and templates for each stage.\nAn AI-ready knowledge base with methodological guidance, references and worked examples.\nRecommendations on established research methods and analytical tools appropriate to our use cases.\nEvaluation criteria for checking AI-generated designs, questionnaires, analyses and reports.\nClear rules for when AI can proceed independently and when researcher review is needed.\nPilot findings, improvements and documentation for our product and technical team.\nThe work involves making research methodology usable by an AI system; model development and technical implementation will be handled with our technical team.\nWho we are looking for\n\nStrong academic grounding in research methods and statistics, especially quantitative research and digital research\nPractical experience designing questionnaires and delivering end-to-end consumer research.\nStrong quantitative analysis skills and experience analyzing open-ended responses.\nProficiency in R, Python, SPSS or equivalent analytical tools.\nAbility to connect statistical findings to business decisions.\nExperience with AI-assisted research or LLM evaluation is a strong advantage.\nEngagement\nRemote, project-based work with agreed milestones: review the current workflow, develop the frameworks, then validate them through 1–2 projects. Potential for ongoing collaboration.\nTo apply\nShare your relevant background, examples of questionnaires and analytical reports, your approach to this project, and your availability and rate. Anonymized work samples are welcome.",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": true,
+  "engagementDurationWeeks": 9,
+  "clientHasFinancialPrivacy": false
+}

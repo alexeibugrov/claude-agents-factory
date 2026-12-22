@@ -1,0 +1,192 @@
+{
+  "url": "https://www.upwork.com/jobs/~022114409882618954551",
+  "jobId": "2114409882618954551",
+  "title": "Compact Stereo I²S Audio PCB- Premium Sound, Low Noise and Production Readiness",
+  "skills": [
+    "Product Development Life Cycle",
+    "Electrical Engineering",
+    "Hardware Design",
+    "Audio Engineering",
+    "Acoustical Engineering",
+    "PCB Design",
+    "Circuit Design",
+    "Power Electronics",
+    "PADS Mentor Graphics",
+    "Bluetooth",
+    "Embedded System",
+    "Product Design",
+    "Prototyping",
+    "Schematic",
+    "Manufacturing Engineering",
+    "Consumer Electronics",
+    "Digital Signal Processing",
+    "Design for Manufacturing",
+    "Altium Designer",
+    "Audio Speaker"
+  ],
+  "source": "upwork.com",
+  "jobType": "HOURLY",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022114409882618954551",
+  "salaryMax": null,
+  "salaryMin": null,
+  "scrapedAt": "2026-10-25T17:52:28.270Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-25T17:32:54.940Z",
+  "lastSeenAt": "2026-10-25T17:52:28.270Z",
+  "repostOfId": null,
+  "salaryType": "HOURLY",
+  "contentHash": "3c45146e2169150e3071a9e016991926582df27ee3a6f8168626ee96829700ca",
+  "description": "We are ., developing compact devices for immersive audio and sensory experiences.\n\nWe have already built an audio circuit using a UDA1334A I²S stereo DAC module and a TPA3110 Class-D stereo amplifier module. We need an experienced audio-electronics engineer to turn this into a compact, integrated, production-ready audio PCB.\n\nOur primary goals are COMPACT SIZE, PREMIUM STEREO SOUND and VERY LOW NOISE.\n\nWe want clear, natural and balanced playback of nature ambience, music and speech, distinct left/right channels, very low audible hiss and minimal distortion—including at low listening volumes.\n\nThis assignment includes implementing the design, producing physical prototypes, tuning and testing them, correcting issues and delivering complete manufacturing documentation.\n\nEXISTING DESIGN AND REDESIGN FLEXIBILITY\n\nWe will provide our existing circuit details, board photos and available information about the hiss/noise issues.\n\nUse this as a reference, but you may change components and architecture where justified. You may retain separate DAC and amplifier ICs or select a suitable digital-input Class-D amplifier with audio processing.\n\nThe final PCB should integrate the required ICs and supporting circuitry directly on one compact board.\n\nPlease optimize component selection, layout, grounding, power filtering, gain settings and speaker tuning together. Explain significant trade-offs involving sound quality, dimensions, power, cost and component availability before implementation.\n\nSPEAKERS AND PREMIUM SOUND\n\nOur initial candidate is two 8Ω, 2W cavity speakers:\nhttps://thinkrobotics.com/products/2030-cavity-speaker-8%CF%89-2w\n\nPlease evaluate these speakers rather than assume they will meet our sound-quality goals. If they are a limiting factor, recommend suitable alternatives and explain the size, enclosure and cost implications before finalizing the design.\n\nWe want the best practical stereo sound within agreed mechanical, power and budget constraints. We can agree on a specific commercial speaker as a listening reference, alongside measurable performance targets.\n\nThe scope should include speaker evaluation, mounting and acoustic-sealing guidance, and tuning in a representative enclosure.\n\nREPLACEABLE SPEAKERS AND REUSABILITY\n\nThe board should also be useful for other embedded audio projects, with replaceable passive speakers within a clearly documented compatibility range.\n\n• Assess support for both 4Ω and 8Ω speakers.\n• Provide separate, clearly labelled left and right speaker connectors.\n• Implement safe default gain and output limiting for our initial 8Ω, 2W speakers.\n• Allow suitable configurations for other supported speakers.\n• Include configurable EQ, high-pass filtering and limiting where needed.\n• Document output-power limits for supported supply voltages and speaker loads.\n• Explain how to select the correct settings when speakers are changed.\n• Document speaker wiring restrictions, including bridge-tied outputs where applicable.\n\nHOST COMPATIBILITY AND QUICK INTEGRATION\n\nThe initial host will be an ESP32. We want a documented I²S interface so other developers can integrate the board with compatible controllers and single-board computers.\n\n• Provide working ESP32 playback and initialization code.\n• Demonstrate operation on an agreed second platform, preferably Raspberry Pi or a suitable I²S-capable Arduino board.\n• Document pinout, logic levels, clock requirements, supported sample rates and audio formats.\n• Document any I²C configuration interface and volume, mute or other controls.\n• Deliver all initialization files and tuning profiles required for operation.\n• Clearly distinguish onboard processing from features requiring host software.\n• Provide a quick-start guide covering power, wiring, speakers, configuration and playback.\n\nPOWER, NOISE AND ACTUATOR INTERFERENCE\n\nThe audio board will operate alongside a nominal 12V power system and loads such as motors, Peltier modules, heaters, LEDs and mist drivers.\n\n• Select and document the required audio-board supply and any onboard regulation.\n• Optimize grounding, current-return paths, filtering, decoupling and PCB layout.\n• Minimize hiss, clipping and startup/shutdown pops.\n• Validate audio performance while representative actuator loads start, stop and PWM-switch.\n• Test for interference during ESP32 wireless activity.\n• Meet agreed noise and disturbance limits under specified operating conditions.\n\nCOMPACTNESS AND PRODUCTION READINESS\n\n• Minimize PCB footprint and component height while meeting electrical and thermal requirements.\n• Agree on maximum board dimensions, mounting holes and connector positions before layout.\n• Select components with practical availability and manufacturing cost.\n• Design for repeatable assembly, inspection and production testing.\n\nIMPLEMENTATION AND VALIDATION\n\nWe require you to complete the redesign, arrange prototype fabrication and assembly, physically test the boards and implement corrections needed to meet the agreed acceptance criteria.\n\nCompare the revised design against our existing setup using electrical measurements and listening tests with the same speakers, enclosure and playback level.\n\nBefore implementation, agree on measurable targets and test conditions covering:\n\n• Output power at a stated speaker load, supply voltage and distortion.\n• Idle noise and low-volume playback.\n• Frequency response, distortion and stereo channel separation.\n• Startup, shutdown and mute behavior.\n• Speaker limiting and relevant fault protection.\n• Thermal performance.\n• Interference from actuator operation and wireless activity.\n• Operation with agreed speaker configurations and host platforms.\n\nDELIVERABLES\n\n• Final editable schematic and PCB files, including custom symbols and footprints. KiCad is preferred; please state your proposed CAD tool.\n• BOM with manufacturer part numbers and suitable alternatives where practical.\n• Complete fabrication and assembly files, including Gerbers, drill files, pick-and-place files and assembly drawings.\n• Assembled and tested prototypes shipped to us.\n• ESP32 example code and integration files for the agreed second host.\n• All amplifier initialization files, DSP configurations and speaker-tuning profiles.\n• Instructions for reproducing and modifying the configuration.\n• Quick-start guide and interface documentation.\n• Documented operating limits and supported speaker configurations.\n• Electrical and acoustic test report.\n• Speaker mounting and enclosure guidance.\n• A practical production test procedure.\n\nWHAT WE WILL PROVIDE\n\nWe will share our current setup details, available design files, power-system information, mechanical constraints and representative audio content.\n\nFinal dimensions, supported speakers, performance targets, prototype quantity, milestones and acceptance criteria will be agreed at the start.\n\nWORKING RELATIONSHIP\n\nWe are looking for someone with practical experience in compact audio products, I²S amplifiers, low-noise PCB design, speaker tuning and production hardware.\n\nWe value clear communication, justified engineering decisions and ownership through testing and final delivery. There is potential for continued work on future variants and production support.\n\nPLEASE INCLUDE IN YOUR PROPOSAL\n\n• Examples of compact audio products or boards you have designed and tuned.\n• Your approach to diagnosing our current issues and selecting the revised architecture.\n• Available electrical and acoustic measurement equipment.\n• Your ability to coordinate fabrication, assembly, testing and shipment.\n• Estimated timeline and itemized costs for engineering, prototypes, testing and shipping.\n• Included prototype revision cycles and how testing-related corrections will be handled.\n• Any licensed tools required to maintain or modify the finished design.\n• Information you need from us to prepare an accurate quote.",
+  "firstSeenAt": "2026-10-25T17:52:28.270Z",
+  "publishTime": "2026-10-25T17:33:29.314Z",
+  "budgetAmount": null,
+  "clientRating": 0,
+  "clientCountry": "India",
+  "enterpriseJob": false,
+  "personsToHire": 0,
+  "budgetCurrency": null,
+  "customJobScore": 1,
+  "engagementType": "PART_TIME",
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "1484275195105169408",
+      "name": "Product Development Life Cycle",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626734372896768",
+      "name": "Electrical Engineering",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1281256054596648960",
+      "name": "Hardware Design",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626717130113024",
+      "name": "Audio Engineering",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1484275067816431616",
+      "name": "Acoustical Engineering",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626768036380672",
+      "name": "PCB Design",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626724277207040",
+      "name": "Circuit Design",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626770242584576",
+      "name": "Power Electronics",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1192876985739132928",
+      "name": "PADS Mentor Graphics",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1204836446245076992",
+      "name": "Bluetooth",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626734880407552",
+      "name": "Embedded System",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626770871730176",
+      "name": "Product Design",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1110580668327776256",
+      "name": "Prototyping",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1110580688963751936",
+      "name": "Schematic",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1484275067778682880",
+      "name": "Manufacturing Engineering",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1484275238797234176",
+      "name": "Consumer Electronics",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626731965366272",
+      "name": "Digital Signal Processing",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1281256032685604864",
+      "name": "Design for Manufacturing",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626711757209600",
+      "name": "Altium Designer",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1484275315494277120",
+      "name": "Audio Speaker",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "IntermediateLevel",
+  "hourlyBudgetMax": null,
+  "hourlyBudgetMin": null,
+  "totalApplicants": 1,
+  "clientTotalSpent": 0,
+  "repostDetectedAt": null,
+  "clientCountryCode": "IND",
+  "clientReviewCount": 0,
+  "sourcingTimestamp": null,
+  "engagementDuration": "Less than 1 month",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "We are ., developing compact devices for immersive audio and sensory experiences.\n\nWe have already built an audio circuit using a UDA1334A I²S stereo DAC module and a TPA3110 Class-D stereo amplifier module. We need an experienced audio-electronics engineer to turn this into a compact, integrated, production-ready audio PCB.\n\nOur primary goals are COMPACT SIZE, PREMIUM STEREO SOUND and VERY LOW NOISE.\n\nWe want clear, natural and balanced playback of nature ambience, music and speech, distinct left/right channels, very low audible hiss and minimal distortion—including at low listening volumes.\n\nThis assignment includes implementing the design, producing physical prototypes, tuning and testing them, correcting issues and delivering complete manufacturing documentation.\n\nEXISTING DESIGN AND REDESIGN FLEXIBILITY\n\nWe will provide our existing circuit details, board photos and available information about the hiss/noise issues.\n\nUse this as a reference, but you may change components and architecture where justified. You may retain separate DAC and amplifier ICs or select a suitable digital-input Class-D amplifier with audio processing.\n\nThe final PCB should integrate the required ICs and supporting circuitry directly on one compact board.\n\nPlease optimize component selection, layout, grounding, power filtering, gain settings and speaker tuning together. Explain significant trade-offs involving sound quality, dimensions, power, cost and component availability before implementation.\n\nSPEAKERS AND PREMIUM SOUND\n\nOur initial candidate is two 8Ω, 2W cavity speakers:\nhttps://thinkrobotics.com/products/2030-cavity-speaker-8%CF%89-2w\n\nPlease evaluate these speakers rather than assume they will meet our sound-quality goals. If they are a limiting factor, recommend suitable alternatives and explain the size, enclosure and cost implications before finalizing the design.\n\nWe want the best practical stereo sound within agreed mechanical, power and budget constraints. We can agree on a specific commercial speaker as a listening reference, alongside measurable performance targets.\n\nThe scope should include speaker evaluation, mounting and acoustic-sealing guidance, and tuning in a representative enclosure.\n\nREPLACEABLE SPEAKERS AND REUSABILITY\n\nThe board should also be useful for other embedded audio projects, with replaceable passive speakers within a clearly documented compatibility range.\n\n• Assess support for both 4Ω and 8Ω speakers.\n• Provide separate, clearly labelled left and right speaker connectors.\n• Implement safe default gain and output limiting for our initial 8Ω, 2W speakers.\n• Allow suitable configurations for other supported speakers.\n• Include configurable EQ, high-pass filtering and limiting where needed.\n• Document output-power limits for supported supply voltages and speaker loads.\n• Explain how to select the correct settings when speakers are changed.\n• Document speaker wiring restrictions, including bridge-tied outputs where applicable.\n\nHOST COMPATIBILITY AND QUICK INTEGRATION\n\nThe initial host will be an ESP32. We want a documented I²S interface so other developers can integrate the board with compatible controllers and single-board computers.\n\n• Provide working ESP32 playback and initialization code.\n• Demonstrate operation on an agreed second platform, preferably Raspberry Pi or a suitable I²S-capable Arduino board.\n• Document pinout, logic levels, clock requirements, supported sample rates and audio formats.\n• Document any I²C configuration interface and volume, mute or other controls.\n• Deliver all initialization files and tuning profiles required for operation.\n• Clearly distinguish onboard processing from features requiring host software.\n• Provide a quick-start guide covering power, wiring, speakers, configuration and playback.\n\nPOWER, NOISE AND ACTUATOR INTERFERENCE\n\nThe audio board will operate alongside a nominal 12V power system and loads such as motors, Peltier modules, heaters, LEDs and mist drivers.\n\n• Select and document the required audio-board supply and any onboard regulation.\n• Optimize grounding, current-return paths, filtering, decoupling and PCB layout.\n• Minimize hiss, clipping and startup/shutdown pops.\n• Validate audio performance while representative actuator loads start, stop and PWM-switch.\n• Test for interference during ESP32 wireless activity.\n• Meet agreed noise and disturbance limits under specified operating conditions.\n\nCOMPACTNESS AND PRODUCTION READINESS\n\n• Minimize PCB footprint and component height while meeting electrical and thermal requirements.\n• Agree on maximum board dimensions, mounting holes and connector positions before layout.\n• Select components with practical availability and manufacturing cost.\n• Design for repeatable assembly, inspection and production testing.\n\nIMPLEMENTATION AND VALIDATION\n\nWe require you to complete the redesign, arrange prototype fabrication and assembly, physically test the boards and implement corrections needed to meet the agreed acceptance criteria.\n\nCompare the revised design against our existing setup using electrical measurements and listening tests with the same speakers, enclosure and playback level.\n\nBefore implementation, agree on measurable targets and test conditions covering:\n\n• Output power at a stated speaker load, supply voltage and distortion.\n• Idle noise and low-volume playback.\n• Frequency response, distortion and stereo channel separation.\n• Startup, shutdown and mute behavior.\n• Speaker limiting and relevant fault protection.\n• Thermal performance.\n• Interference from actuator operation and wireless activity.\n• Operation with agreed speaker configurations and host platforms.\n\nDELIVERABLES\n\n• Final editable schematic and PCB files, including custom symbols and footprints. KiCad is preferred; please state your proposed CAD tool.\n• BOM with manufacturer part numbers and suitable alternatives where practical.\n• Complete fabrication and assembly files, including Gerbers, drill files, pick-and-place files and assembly drawings.\n• Assembled and tested prototypes shipped to us.\n• ESP32 example code and integration files for the agreed second host.\n• All amplifier initialization files, DSP configurations and speaker-tuning profiles.\n• Instructions for reproducing and modifying the configuration.\n• Quick-start guide and interface documentation.\n• Documented operating limits and supported speaker configurations.\n• Electrical and acoustic test report.\n• Speaker mounting and enclosure guidance.\n• A practical production test procedure.\n\nWHAT WE WILL PROVIDE\n\nWe will share our current setup details, available design files, power-system information, mechanical constraints and representative audio content.\n\nFinal dimensions, supported speakers, performance targets, prototype quantity, milestones and acceptance criteria will be agreed at the start.\n\nWORKING RELATIONSHIP\n\nWe are looking for someone with practical experience in compact audio products, I²S amplifiers, low-noise PCB design, speaker tuning and production hardware.\n\nWe value clear communication, justified engineering decisions and ownership through testing and final delivery. There is potential for continued work on future variants and production support.\n\nPLEASE INCLUDE IN YOUR PROPOSAL\n\n• Examples of compact audio products or boards you have designed and tuned.\n• Your approach to diagnosing our current issues and selecting the revised architecture.\n• Available electrical and acoustic measurement equipment.\n• Your ability to coordinate fabrication, assembly, testing and shipment.\n• Estimated timeline and itemized costs for engineering, prototypes, testing and shipping.\n• Included prototype revision cycles and how testing-related corrections will be handled.\n• Any licensed tools required to maintain or modify the finished design.\n• Information you need from us to prepare an accurate quote.",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": true,
+  "engagementDurationWeeks": 3,
+  "clientHasFinancialPrivacy": false
+}

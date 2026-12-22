@@ -1,0 +1,87 @@
+{
+  "url": "https://www.upwork.com/jobs/~022115057502265486481",
+  "jobId": "2115057502265486481",
+  "title": "LLM Response Quality Evaluators Needed – English Fluency & AI Evaluation Experience",
+  "skills": [
+    "English",
+    "Writing",
+    "Data Entry",
+    "Communications",
+    "Content Writing"
+  ],
+  "source": "upwork.com",
+  "jobType": "HOURLY",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022115057502265486481",
+  "salaryMax": 10,
+  "salaryMin": 6,
+  "scrapedAt": "2026-10-27T12:32:07.291Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-27T12:26:19.517Z",
+  "lastSeenAt": "2026-10-27T12:32:07.291Z",
+  "repostOfId": null,
+  "salaryType": "HOURLY",
+  "contentHash": "14f78f26a81c93abb223784639bba0763bb045b9259234c2ac7a790df0b28011",
+  "description": "Job Overview: Core Quality AI Evaluators\n\nWe are looking for fluent English speakers with strong critical-thinking skills and hands-on experience using Large Language Models (LLMs) to evaluate AI-generated responses for quality and performance.\n\nResponsibilities:\n\nInteract directly with different AI models and tools.\n\nCompare two or more AI-generated responses side by side (SxS).\n\nEvaluate responses across multiple dimensions, including accuracy, helpfulness, instruction-following, clarity, and overall quality.\n\nFollow multi-step evaluation workflows and detailed rating guidelines.\n\nProvide clear, well-reasoned explanations to support evaluation decisions.\n\nMaintain consistent, objective judgments across a wide range of prompts and topics.\n\nRequirements:\n\nFluency in English, with excellent reading comprehension and writing skills.\n\nHands-on experience using LLMs and evaluating their outputs.\n\nStrong analytical and critical-thinking skills.\n\nExcellent attention to detail and ability to follow instructions carefully.\n\nAbility to explain decisions clearly and logically.\n\nComfort working with multiple AI models, tools, and structured evaluation workflows.",
+  "firstSeenAt": "2026-10-27T12:32:07.291Z",
+  "publishTime": "2026-10-27T12:26:22.460Z",
+  "budgetAmount": null,
+  "clientRating": 5,
+  "clientCountry": "United Kingdom",
+  "enterpriseJob": false,
+  "personsToHire": 1,
+  "budgetCurrency": null,
+  "customJobScore": 2.05,
+  "engagementType": "FULL_TIME",
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "1031626735228534784",
+      "name": "English",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626796742197248",
+      "name": "Writing",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626730136649728",
+      "name": "Data Entry",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626726017843200",
+      "name": "Communications",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626727099973632",
+      "name": "Content Writing",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "IntermediateLevel",
+  "hourlyBudgetMax": 10,
+  "hourlyBudgetMin": 6,
+  "totalApplicants": 0,
+  "clientTotalSpent": 140,
+  "repostDetectedAt": null,
+  "clientCountryCode": "GBR",
+  "clientReviewCount": 1,
+  "sourcingTimestamp": null,
+  "engagementDuration": "1 to 3 months",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "Job Overview: Core Quality AI Evaluators\n\nWe are looking for fluent English speakers with strong critical-thinking skills and hands-on experience using Large Language Models (LLMs) to evaluate AI-generated responses for quality and performance.\n\nResponsibilities:\n\nInteract directly with different AI models and tools.\n\nCompare two or more AI-generated responses side by side (SxS).\n\nEvaluate responses across multiple dimensions, including accuracy, helpfulness, instruction-following, clarity, and overall quality.\n\nFollow multi-step evaluation workflows and detailed rating guidelines.\n\nProvide clear, well-reasoned explanations to support evaluation decisions.\n\nMaintain consistent, objective judgments across a wide range of prompts and topics.\n\nRequirements:\n\nFluency in English, with excellent reading comprehension and writing skills.\n\nHands-on experience using LLMs and evaluating their outputs.\n\nStrong analytical and critical-thinking skills.\n\nExcellent attention to detail and ability to follow instructions carefully.\n\nAbility to explain decisions clearly and logically.\n\nComfort working with multiple AI models, tools, and structured evaluation workflows.",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": true,
+  "engagementDurationWeeks": 9,
+  "clientHasFinancialPrivacy": false
+}

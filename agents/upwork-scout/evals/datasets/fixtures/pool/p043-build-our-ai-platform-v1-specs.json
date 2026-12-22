@@ -1,0 +1,122 @@
+{
+  "url": "https://www.upwork.com/jobs/~022114707939755795563",
+  "jobId": "2114707939755795563",
+  "title": "Build our AI platform V1 (specs + React UI code ready): RAG & LLM agents, NestJS - 8-12k EUR",
+  "skills": [
+    "AI Agent Development",
+    "NestJS",
+    "PostgreSQL",
+    "React",
+    "TypeScript",
+    "rag implementation",
+    "Large Language Model",
+    "Generative AI",
+    "Amazon Bedrock",
+    "pgvector"
+  ],
+  "source": "upwork.com",
+  "jobType": "FIXED",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022114707939755795563",
+  "salaryMax": 11000,
+  "salaryMin": 11000,
+  "scrapedAt": "2026-10-26T13:22:53.613Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-26T13:17:17.352Z",
+  "lastSeenAt": "2026-10-26T13:22:53.613Z",
+  "repostOfId": null,
+  "salaryType": "FIXED",
+  "contentHash": "39d892d74c03f957cb6ee88cff7f3e85e92e2035c6dcdd16a9939fdd4482f809",
+  "description": "I am the founder of an early-stage startup building an AI platform for French industrial SMEs. I run the project myself: it is lean, fully specified and ready to build. I am looking for a developer to build the V1 with me, and to keep growing the product with me after launch.\n\nThe platform has two parts: a client application (conversational assistants, automated agents for quotes, purchase orders, unpaid invoices and stock alerts, with two roles: admin and employee) and an internal back office to run the platform (customer accounts, agent catalogue, monitoring, read-only support access). In V1, business data comes from Excel/CSV files uploaded by the customer: no ERP integration yet.\n\nWhat is already done, so you can focus on building:\n- Detailed functional and technical specifications, available in English. Most decisions are already made and written down, so there is little to design or decide: the work is mainly building. Of course, some challenges will come up along the way; questions are answered quickly, in writing.\n- A working, clickable React prototype covering the screens and user flows. Its UI code can be reused wherever it saves time.\n- The visual style already set in the prototype: colours, typography and components.\n- An accessibility document (WCAG 2.1 AA is mandatory)\n- The infrastructure accounts, opened and paid by my company: AWS (including Bedrock for the AI models), hosting in France and a GitHub organisation. You get your own access from day one.\n\nThe work:\n- V1 split into 6 Lots, built in a fixed order\n- Budget: 8,000 to 12,000 EUR for the V1\n- Target: about 3 months for the V1, working close to full time\n- You send me your quote: a fixed price and a target date for each Lot, set by you\n- Automated tests included in every Lot (quotes \"without tests\" are not considered)\n- 4 AI agents in V1\n- Stack: React + Vite, NestJS, PostgreSQL\n- GDPR by design: personal-data vault, immutable legal log, multi-tenant isolation\n\nProfile:\n- Solid full-stack experience, ideally across different kinds of projects\n- Hands-on experience shipping LLM features in production: RAG (embeddings, vector search with pgvector, chunking, citations), tool / function calling, structured outputs, and prompt design\n- Committed to delivering a project end to end, carefully and with tests\n- Comfortable reading detailed specifications in English\n- Using AI coding tools (for example Claude Code) in your daily work is a strong plus\n\nHow we will work together:\n- Each Lot is paid at the price you quoted, after acceptance, through Upwork\n- 100% of the code belongs to my company, pushed daily to its GitHub\n- You never access real personal data (fictitious test data only)\n- A short written status every Friday\n- A long-term relationship: 15 more agents and ERP connectors (Sage, Cegid, SAP) are on the roadmap\n- After launch: a 1-month warranty starting with the first real customer (at the latest 3 months after delivery), then optional paid support if we both want it\n\nTo apply, please answer the screening questions, and in your cover letter tell me about a project you are proud of (your role, and how you used AI coding tools), with a link to your GitHub or portfolio.\n\nShortlisted candidates will sign an NDA, then receive the full specifications and the draft contract to prepare a detailed quote within 5 days. I would like to start as soon as possible.",
+  "firstSeenAt": "2026-10-26T13:22:53.613Z",
+  "publishTime": "2026-10-26T13:18:50.612Z",
+  "budgetAmount": 11000,
+  "clientRating": 0,
+  "clientCountry": "France",
+  "enterpriseJob": false,
+  "personsToHire": 1,
+  "budgetCurrency": "USD",
+  "customJobScore": 1,
+  "engagementType": null,
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "1691099314245873665",
+      "name": "AI Agent Development",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626762122412032",
+      "name": "NestJS",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "996364628000108546",
+      "name": "PostgreSQL",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626773660942336",
+      "name": "React",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "996364628025274389",
+      "name": "TypeScript",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "2098024632066232320",
+      "name": "rag implementation",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1631308909744410624",
+      "name": "Large Language Model",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1631308909400477696",
+      "name": "Generative AI",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1691099315239923712",
+      "name": "Amazon Bedrock",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "2098024630094909440",
+      "name": "pgvector",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "ExpertLevel",
+  "hourlyBudgetMax": null,
+  "hourlyBudgetMin": null,
+  "totalApplicants": 2,
+  "clientTotalSpent": 0,
+  "repostDetectedAt": null,
+  "clientCountryCode": "FRA",
+  "clientReviewCount": 0,
+  "sourcingTimestamp": null,
+  "engagementDuration": "3 to 6 months",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "I am the founder of an early-stage startup building an AI platform for French industrial SMEs. I run the project myself: it is lean, fully specified and ready to build. I am looking for a developer to build the V1 with me, and to keep growing the product with me after launch.\n\nThe platform has two parts: a client application (conversational assistants, automated agents for quotes, purchase orders, unpaid invoices and stock alerts, with two roles: admin and employee) and an internal back office to run the platform (customer accounts, agent catalogue, monitoring, read-only support access). In V1, business data comes from Excel/CSV files uploaded by the customer: no ERP integration yet.\n\nWhat is already done, so you can focus on building:\n- Detailed functional and technical specifications, available in English. Most decisions are already made and written down, so there is little to design or decide: the work is mainly building. Of course, some challenges will come up along the way; questions are answered quickly, in writing.\n- A working, clickable React prototype covering the screens and user flows. Its UI code can be reused wherever it saves time.\n- The visual style already set in the prototype: colours, typography and components.\n- An accessibility document (WCAG 2.1 AA is mandatory)\n- The infrastructure accounts, opened and paid by my company: AWS (including Bedrock for the AI models), hosting in France and a GitHub organisation. You get your own access from day one.\n\nThe work:\n- V1 split into 6 Lots, built in a fixed order\n- Budget: 8,000 to 12,000 EUR for the V1\n- Target: about 3 months for the V1, working close to full time\n- You send me your quote: a fixed price and a target date for each Lot, set by you\n- Automated tests included in every Lot (quotes \"without tests\" are not considered)\n- 4 AI agents in V1\n- Stack: React + Vite, NestJS, PostgreSQL\n- GDPR by design: personal-data vault, immutable legal log, multi-tenant isolation\n\nProfile:\n- Solid full-stack experience, ideally across different kinds of projects\n- Hands-on experience shipping LLM features in production: RAG (embeddings, vector search with pgvector, chunking, citations), tool / function calling, structured outputs, and prompt design\n- Committed to delivering a project end to end, carefully and with tests\n- Comfortable reading detailed specifications in English\n- Using AI coding tools (for example Claude Code) in your daily work is a strong plus\n\nHow we will work together:\n- Each Lot is paid at the price you quoted, after acceptance, through Upwork\n- 100% of the code belongs to my company, pushed daily to its GitHub\n- You never access real personal data (fictitious test data only)\n- A short written status every Friday\n- A long-term relationship: 15 more agents and ERP connectors (Sage, Cegid, SAP) are on the roadmap\n- After launch: a 1-month warranty starting with the first real customer (at the latest 3 months after delivery), then optional paid support if we both want it\n\nTo apply, please answer the screening questions, and in your cover letter tell me about a project you are proud of (your role, and how you used AI coding tools), with a link to your GitHub or portfolio.\n\nShortlisted candidates will sign an NDA, then receive the full specifications and the draft contract to prepare a detailed quote within 5 days. I would like to start as soon as possible.",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": true,
+  "engagementDurationWeeks": 18,
+  "clientHasFinancialPrivacy": false
+}

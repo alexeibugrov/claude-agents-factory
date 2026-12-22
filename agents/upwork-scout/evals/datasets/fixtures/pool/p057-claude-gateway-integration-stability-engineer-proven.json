@@ -1,0 +1,122 @@
+{
+  "url": "https://www.upwork.com/jobs/~022114963026230586513",
+  "jobId": "2114963026230586513",
+  "title": "Claude Gateway Integration & Stability Engineer - Proven Hands-on Experience",
+  "skills": [
+    "API Integration",
+    "Back-End Development",
+    "API Development",
+    "Docker",
+    "Golang",
+    "Database Architecture",
+    "PostgreSQL",
+    "Redis",
+    "OAuth",
+    "DSL Troubleshooting"
+  ],
+  "source": "upwork.com",
+  "jobType": "FIXED",
+  "premium": true,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022114963026230586513",
+  "salaryMax": 5000,
+  "salaryMin": 5000,
+  "scrapedAt": "2026-10-27T06:33:25.934Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-27T06:10:54.662Z",
+  "lastSeenAt": "2026-10-27T06:33:25.934Z",
+  "repostOfId": null,
+  "salaryType": "FIXED",
+  "contentHash": "895c316922b40a142aa0f5557e9bd56e1d59a42ef567e67324bff2442e578ac4",
+  "description": "We are seeking an engineer who has personally built, modified, or maintained a Claude subscription-account integration gateway and operated a working solution. You must be able to demonstrate your contribution and results with existing test or operational evidence. General AI application development, API calls, or MCP usage alone is not sufficient.\n\nWe evaluate measured outcomes and practical engineering ability. We welcome different implementation approaches and do not require an identical past technology stack. Your solution must support our customer workflows and be compatible with our platform.\n\n## Engagement Process\n\n### 1. Review your existing experience and evidence\n\nDescribe a comparable system you personally worked on, a real stability issue you resolved, your changes, and the outcome. Provide existing redacted reports, logs, screenshots, or code evidence you are authorized to share. Include the running version, observation period, account/user scale, workload, measured reliability and latency, and known limitations. Clearly distinguish actual usage from simulations. No unpaid development or custom testing is required to apply.\n\n### 2. Prepare a paid pilot in your environment\n\nAfter agreeing the scope and fee, deploy your existing solution in an isolated environment you manage. We provide a domain. Use our base code as agreed, or a mutually approved compatible integration, focusing on Claude integration and account operational stability.\n\nThe pilot must include one-click configuration, one-click installation, and other agreed essentials needed for actual customer use. Adaptation, deployment, and support are paid work. New online-payment development is not required for the pilot; our team will manage test balances through the admin interface.\n\nPreserve existing customer-facing features and business workflows. Any necessary changes require prior agreement on their purpose, impact, compatibility, and regression checks.\n\n### 3. Test with real customers and retain complete data\n\nAfter functional and readiness checks, we organize real customers to use one solution at a time. We cover Claude test-account and subscription costs, plus other direct testing expenses agreed in advance. Engineering fees are agreed separately.\n\nWe will agree on the observation period, workload records, acceptance metrics, and support arrangements before testing. Evaluation includes task completion and quality, reliability, latency, failures, known limitations, and actual costs.\n\nAll project-specific user data, test records, runtime logs, metrics, incident records, and analysis reports generated or lawfully collected during the pilot belong to us, subject to applicable user rights and privacy obligations. Retain them in full and provide client access and export for independent verification. Do not delete, overwrite, alter, or selectively withhold records without our written approval. Necessary corrections must preserve the originals, reasons, and audit trail.\n\n### 4. Decide on code acquisition from the results\n\nWe decide whether to acquire the code only after reviewing complete real-customer test results. Purchase is not guaranteed. Agree the code price, transferable rights, third-party dependencies, temporary pilot-use license, and handover scope before the pilot. Open-source and third-party components remain subject to their licenses.\n\nPayment for agreed pilot work does not depend on our decision to purchase the code or commission a later phase.\n\n### 5. Integrate, deploy, and revalidate on our servers\n\nIf acquisition and the subsequent implementation scope are agreed, integrate the solution with our customized platform and deploy it on our servers. Revalidate existing workflows and stability with comparable workloads and metrics, documenting environment differences. Deliver the agreed source code, change notes, deployment and rollback documentation, and maintenance support.\n\n## Existing Platform\n\nOur team reports a customized platform based on open-source Sub2API v0.2.9, with existing improvements to log analysis, account and network operations, and Claude compatibility and stability. The reported environment is Go 1.27.3, PostgreSQL 18.6, and Redis 8.10.2; actual versions and configuration will be verified at kickoff.\n\nThese are compatibility requirements, not restrictions on your previous technology stack or proposed implementation. Alternative approaches are welcome when their compatibility, impact, and validation method are clear and mutually agreed. The pilot does not authorize unrelated feature changes or changes to our existing payment workflows.\n\n## Terms and Application\n\nEach phase will use a paid Upwork milestone with an agreed scope, schedule, fee, and acceptance criteria. Pre-contract communication and all freelancer payments remain on Upwork. Work must use authorized resources and comply with applicable provider terms.\n\nApply with a relevant project, your personal contribution, existing evidence, availability, and phase pricing. Do not share confidential client material or credentials.\n\n## Screening Questions\n\n1. Which Claude subscription integration gateway did you personally develop, modify, or maintain? Describe the access method, your contribution, and one real operational problem you resolved. Distinguish this from official API-only or MCP experience.\n2. What existing evidence can you share for that solution's results? Include the running version, observation period, workload and scale, measured outcomes, and known limitations. Identify simulated results separately.\n3. Can you provide a paid pilot in your environment with the agreed customer workflows and complete data access for us? State your availability, phase pricing, and principal dependencies. A free implementation plan is not required.",
+  "firstSeenAt": "2026-10-27T06:33:25.934Z",
+  "publishTime": "2026-10-27T06:13:17.763Z",
+  "budgetAmount": 5000,
+  "clientRating": 4.99,
+  "clientCountry": "Malaysia",
+  "enterpriseJob": false,
+  "personsToHire": 10,
+  "budgetCurrency": "USD",
+  "customJobScore": 4,
+  "engagementType": null,
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "1110580482566246400",
+      "name": "API Integration",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1484275089232547840",
+      "name": "Back-End Development",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626714051493888",
+      "name": "API Development",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626732393185280",
+      "name": "Docker",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626741679374336",
+      "name": "Golang",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1110580541408137216",
+      "name": "Database Architecture",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "996364628000108546",
+      "name": "PostgreSQL",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626774218784768",
+      "name": "Redis",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626763590418432",
+      "name": "OAuth",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626733223657472",
+      "name": "DSL Troubleshooting",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "ExpertLevel",
+  "hourlyBudgetMax": null,
+  "hourlyBudgetMin": null,
+  "totalApplicants": 9,
+  "clientTotalSpent": 7346.41,
+  "repostDetectedAt": null,
+  "clientCountryCode": "MYS",
+  "clientReviewCount": 21,
+  "sourcingTimestamp": "2026-10-27T06:11:11.152Z",
+  "engagementDuration": "More than 6 months",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "We are seeking an engineer who has personally built, modified, or maintained a Claude subscription-account integration gateway and operated a working solution. You must be able to demonstrate your contribution and results with existing test or operational evidence. General AI application development, API calls, or MCP usage alone is not sufficient.\n\nWe evaluate measured outcomes and practical engineering ability. We welcome different implementation approaches and do not require an identical past technology stack. Your solution must support our customer workflows and be compatible with our platform.\n\n## Engagement Process\n\n### 1. Review your existing experience and evidence\n\nDescribe a comparable system you personally worked on, a real stability issue you resolved, your changes, and the outcome. Provide existing redacted reports, logs, screenshots, or code evidence you are authorized to share. Include the running version, observation period, account/user scale, workload, measured reliability and latency, and known limitations. Clearly distinguish actual usage from simulations. No unpaid development or custom testing is required to apply.\n\n### 2. Prepare a paid pilot in your environment\n\nAfter agreeing the scope and fee, deploy your existing solution in an isolated environment you manage. We provide a domain. Use our base code as agreed, or a mutually approved compatible integration, focusing on Claude integration and account operational stability.\n\nThe pilot must include one-click configuration, one-click installation, and other agreed essentials needed for actual customer use. Adaptation, deployment, and support are paid work. New online-payment development is not required for the pilot; our team will manage test balances through the admin interface.\n\nPreserve existing customer-facing features and business workflows. Any necessary changes require prior agreement on their purpose, impact, compatibility, and regression checks.\n\n### 3. Test with real customers and retain complete data\n\nAfter functional and readiness checks, we organize real customers to use one solution at a time. We cover Claude test-account and subscription costs, plus other direct testing expenses agreed in advance. Engineering fees are agreed separately.\n\nWe will agree on the observation period, workload records, acceptance metrics, and support arrangements before testing. Evaluation includes task completion and quality, reliability, latency, failures, known limitations, and actual costs.\n\nAll project-specific user data, test records, runtime logs, metrics, incident records, and analysis reports generated or lawfully collected during the pilot belong to us, subject to applicable user rights and privacy obligations. Retain them in full and provide client access and export for independent verification. Do not delete, overwrite, alter, or selectively withhold records without our written approval. Necessary corrections must preserve the originals, reasons, and audit trail.\n\n### 4. Decide on code acquisition from the results\n\nWe decide whether to acquire the code only after reviewing complete real-customer test results. Purchase is not guaranteed. Agree the code price, transferable rights, third-party dependencies, temporary pilot-use license, and handover scope before the pilot. Open-source and third-party components remain subject to their licenses.\n\nPayment for agreed pilot work does not depend on our decision to purchase the code or commission a later phase.\n\n### 5. Integrate, deploy, and revalidate on our servers\n\nIf acquisition and the subsequent implementation scope are agreed, integrate the solution with our customized platform and deploy it on our servers. Revalidate existing workflows and stability with comparable workloads and metrics, documenting environment differences. Deliver the agreed source code, change notes, deployment and rollback documentation, and maintenance support.\n\n## Existing Platform\n\nOur team reports a customized platform based on open-source Sub2API v0.2.9, with existing improvements to log analysis, account and network operations, and Claude compatibility and stability. The reported environment is Go 1.27.3, PostgreSQL 18.6, and Redis 8.10.2; actual versions and configuration will be verified at kickoff.\n\nThese are compatibility requirements, not restrictions on your previous technology stack or proposed implementation. Alternative approaches are welcome when their compatibility, impact, and validation method are clear and mutually agreed. The pilot does not authorize unrelated feature changes or changes to our existing payment workflows.\n\n## Terms and Application\n\nEach phase will use a paid Upwork milestone with an agreed scope, schedule, fee, and acceptance criteria. Pre-contract communication and all freelancer payments remain on Upwork. Work must use authorized resources and comply with applicable provider terms.\n\nApply with a relevant project, your personal contribution, existing evidence, availability, and phase pricing. Do not share confidential client material or credentials.\n\n## Screening Questions\n\n1. Which Claude subscription integration gateway did you personally develop, modify, or maintain? Describe the access method, your contribution, and one real operational problem you resolved. Distinguish this from official API-only or MCP experience.\n2. What existing evidence can you share for that solution's results? Include the running version, observation period, workload and scale, measured outcomes, and known limitations. Identify simulated results separately.\n3. Can you provide a paid pilot in your environment with the agreed customer workflows and complete data access for us? State your availability, phase pricing, and principal dependencies. A free implementation plan is not required.",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": true,
+  "engagementDurationWeeks": 52,
+  "clientHasFinancialPrivacy": false
+}

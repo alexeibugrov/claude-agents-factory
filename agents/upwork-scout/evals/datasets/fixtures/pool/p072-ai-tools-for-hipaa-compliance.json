@@ -1,0 +1,80 @@
+{
+  "url": "https://www.upwork.com/jobs/~022114447281805213994",
+  "jobId": "2114447281805213994",
+  "title": "AI Tools for HIPAA Compliance",
+  "skills": [
+    "Adobe Illustrator",
+    "Graphic Design",
+    "Illustration",
+    "Adobe Photoshop"
+  ],
+  "source": "upwork.com",
+  "jobType": "HOURLY",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022114447281805213994",
+  "salaryMax": 60,
+  "salaryMin": 20,
+  "scrapedAt": "2026-10-25T20:22:04.312Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-25T20:01:31.573Z",
+  "lastSeenAt": "2026-10-25T20:22:04.312Z",
+  "repostOfId": null,
+  "salaryType": "HOURLY",
+  "contentHash": "3f1bcf1648d996480e3b28c5dbd95b5ce613d0e08d6795e7cd160e69f2c7b6ca",
+  "description": "We are a healthcare organization seeking an experienced consultant to help us evaluate and select powerful AI tools for our team, with security, data protection, and HIPAA compliance as essential requirements.\n\nWe need practical guidance on **which tools we can deploy, which employees should have access, what information they can use, and what restrictions and safeguards are required**.\n\nThe engagement should include:\n\n1. **Compare leading AI platforms and enterprise offerings**, including ChatGPT/OpenAI, Claude/Anthropic, Google Gemini, and Microsoft Copilot, plus relevant cloud-hosted alternatives. We need enterprise solutions \n2. **Evaluate each offering’s suitability for handling PHI**, including BAA availability and scope, contractual restrictions, data retention, model training practices, access controls, audit capabilities, integrations, and third-party dependencies.\n3. **Assess our intended workflows and identify risks.** Clearly distinguish general productivity use from workflows involving PHI, connected organizational data, and custom AI agents or automations.\n4. **Recommend an appropriate platform and deployment approach**, balancing capability, usability, security, administrative control, and cost.\n5. **Define the required safeguards and usage restrictions**, including role-based access, permitted and prohibited uses, configuration requirements, employee guidance, and any policies we need to develop or update.\n\n**Expected deliverables**\n\n- A comparison matrix showing capabilities, costs, HIPAA-related requirements, restrictions, and limitations.\n- A documented recommendation supported by current vendor documentation and contractual terms.\n- A workflow risk assessment and prioritized remediation plan.\n- A practical implementation roadmap identifying required configurations, policies, and ongoing oversight.\n\n**Ideal qualifications**\n\n- Demonstrated experience evaluating and deploying enterprise AI in healthcare.\n- Strong knowledge of HIPAA, BAAs, vendor risk assessments, and enterprise security controls.\n- Hands-on familiarity with leading AI platforms and their enterprise administration features.\n- Ability to translate technical and regulatory requirements into clear operational guidance.\n\nWe can get answers to this using AI. What we're looking for you is to validate this and go much deeper with what area we should be concerned about.\n\n\nAfter this short engagement, we may have deeper questions.",
+  "firstSeenAt": "2026-10-25T20:22:04.312Z",
+  "publishTime": "2026-10-25T20:01:43.528Z",
+  "budgetAmount": null,
+  "clientRating": 5,
+  "clientCountry": "United States",
+  "enterpriseJob": false,
+  "personsToHire": 1,
+  "budgetCurrency": null,
+  "customJobScore": 3.45,
+  "engagementType": "PART_TIME",
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "1052162208864981006",
+      "name": "Adobe Illustrator",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626742929276928",
+      "name": "Graphic Design",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626747312324608",
+      "name": "Illustration",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1052162208852398098",
+      "name": "Adobe Photoshop",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "ExpertLevel",
+  "hourlyBudgetMax": 60,
+  "hourlyBudgetMin": 20,
+  "totalApplicants": 10,
+  "clientTotalSpent": 7380.85,
+  "repostDetectedAt": null,
+  "clientCountryCode": "USA",
+  "clientReviewCount": 4,
+  "sourcingTimestamp": null,
+  "engagementDuration": "1 to 3 months",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "We are a healthcare organization seeking an experienced consultant to help us evaluate and select powerful AI tools for our team, with security, data protection, and HIPAA compliance as essential requirements.\n\nWe need practical guidance on **which tools we can deploy, which employees should have access, what information they can use, and what restrictions and safeguards are required**.\n\nThe engagement should include:\n\n1. **Compare leading AI platforms and enterprise offerings**, including ChatGPT/OpenAI, Claude/Anthropic, Google Gemini, and Microsoft Copilot, plus relevant cloud-hosted alternatives. We need enterprise solutions \n2. **Evaluate each offering’s suitability for handling PHI**, including BAA availability and scope, contractual restrictions, data retention, model training practices, access controls, audit capabilities, integrations, and third-party dependencies.\n3. **Assess our intended workflows and identify risks.** Clearly distinguish general productivity use from workflows involving PHI, connected organizational data, and custom AI agents or automations.\n4. **Recommend an appropriate platform and deployment approach**, balancing capability, usability, security, administrative control, and cost.\n5. **Define the required safeguards and usage restrictions**, including role-based access, permitted and prohibited uses, configuration requirements, employee guidance, and any policies we need to develop or update.\n\n**Expected deliverables**\n\n- A comparison matrix showing capabilities, costs, HIPAA-related requirements, restrictions, and limitations.\n- A documented recommendation supported by current vendor documentation and contractual terms.\n- A workflow risk assessment and prioritized remediation plan.\n- A practical implementation roadmap identifying required configurations, policies, and ongoing oversight.\n\n**Ideal qualifications**\n\n- Demonstrated experience evaluating and deploying enterprise AI in healthcare.\n- Strong knowledge of HIPAA, BAAs, vendor risk assessments, and enterprise security controls.\n- Hands-on familiarity with leading AI platforms and their enterprise administration features.\n- Ability to translate technical and regulatory requirements into clear operational guidance.\n\nWe can get answers to this using AI. What we're looking for you is to validate this and go much deeper with what area we should be concerned about.\n\n\nAfter this short engagement, we may have deeper questions.",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": true,
+  "engagementDurationWeeks": 9,
+  "clientHasFinancialPrivacy": false
+}

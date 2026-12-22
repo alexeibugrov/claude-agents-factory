@@ -1,0 +1,87 @@
+{
+  "url": "https://www.upwork.com/jobs/~022115308636519469364",
+  "jobId": "2115308636519469364",
+  "title": "LLM Gateway Engineer — Existing Solution & Proven Risk Management",
+  "skills": [
+    "API Integration",
+    "Back-End Development",
+    "Docker",
+    "Software Debugging",
+    "Large Language Model"
+  ],
+  "source": "upwork.com",
+  "jobType": "FIXED",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022115308636519469364",
+  "salaryMax": 6000,
+  "salaryMin": 6000,
+  "scrapedAt": "2026-10-28T05:33:02.817Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-28T05:04:14.614Z",
+  "lastSeenAt": "2026-10-28T05:33:02.817Z",
+  "repostOfId": null,
+  "salaryType": "FIXED",
+  "contentHash": "b604bd0f8d85e3ee936576faf56a5c3da102f423baf15f471e9e6448a31536f2",
+  "description": "We are looking for an engineer who has personally built, modified, maintained or operated a working Claude integration or LLM gateway. We value a clear explanation of what your implementation does, what you personally contributed, and what results you actually observed.\n\nOur priorities are practical risk management and demonstrated results. General AI application development, basic API calls or MCP familiarity alone do not establish the experience required for this role.\n\nOur business is based in mainland China. The current proposed engagement is limited to offline technical review of software and existing evidence, and assessment of solutions that could lawfully serve our business and intended users. It does not include obtaining or operating Claude access for us, routing live requests for us through a contractor, or starting a customer trial. Please account for provider restrictions on regions, entities, ownership/control, end users, authentication and billing when describing any future option.\n\n**The experience we want you to explain**\n\n1. **Risk management in your existing implementation.** Describe one real incident or a preventive change you actually evaluated. What signal did you observe, what action did the system take, and what was recorded or reported? Distinguish authentication expiry or revocation, ordinary usage limits, interrupted responses and account/organization restrictions. Explain confirmed causes, hypotheses, your own changes and remaining limitations. Relevant measures may include stopping inappropriate retries, preserving diagnostic evidence, controlling authorized usage and identifying unsupported configurations. A past suspension is not required, and we do not expect a guarantee against restrictions.\n2. **Results already achieved.** Explain the existing outcome using available evidence: observation period, workload, completed tasks, failure or recurrence rates, latency, usage or cost. Distinguish measured results, approximate recollection, simulated tests and expected benefits. If no before/after comparison exists, state that clearly. A period without suspension alone does not prove a preventive effect.\n\n**Existing solution and personal responsibility**\n\nWe prefer an existing implementation with clearly identified capabilities, limitations and rights to use or license it. Identify the version and separate your contribution from upstream features, configuration changes and planned development.\n\nEngineers whose relevant work belongs to a previous client may still apply using specific, non-confidential explanations. We assess experience separately from immediate availability of a deployable solution. Identify the engineer who actually performed the core work; that person should participate in the technical discussion and take responsibility for their explanation.\n\n**Proposed paid deliverables after selection**\n\n- A technical review tailored to our requirements, identifying implemented capabilities, gaps and the engineer's attributable contribution.\n- A risk and incident analysis based on material we are authorized to review, public implementation evidence and, if specifically contracted, local synthetic/mock tests. Record evidence, confidence, unresolved questions and bounded recommendations. No live Claude service access is part of this scope.\n- An assessment of existing solutions and provider-permitted options for our actual business and users, citing applicable official requirements and stating when no eligible option has been established. Any recommendation must include dependencies and expected costs; a different provider or access model requires our separate decision.\n- An agreed handoff of the review, relevant configurations or code we are entitled to receive, and reproducible evidence within the contracted scope.\n\nTechnical screening uses existing experience and materials you may share. We do not request unpaid development, new custom tests, confidential client code, customer data or credentials. Any new work requires an agreed paid Upwork contract and milestones.\n\n**Possible later phase**\n\nOur preferred next step, only if technical suitability and actual provider eligibility are established, is a separately approved 30-day evaluation of an existing solution. We would agree the permitted service, isolated hosting, customer workflow, usable start date, milestones, monitoring, support and data export before work begins. Setup time would be separate from the 30-day observation period. Further integration, extensions or source-code ownership acquisition would be separate decisions; third-party and open-source rights must be identified.\n\nFor this application, quote the proposed current deliverables separately from any optional later phase. Itemize engineering, setup, hosting, usage, support and licensing costs, including limits and assumptions. Do not purchase anything or start preparation on our behalf.\n\nWe do not request account supply, subscription resale, shared personal credentials, identity or location misrepresentation, or bypassing provider controls. Keep all pre-contract discussions on Upwork, and all contracts and payments on Upwork.",
+  "firstSeenAt": "2026-10-28T05:33:02.817Z",
+  "publishTime": "2026-10-28T05:05:53.331Z",
+  "budgetAmount": 6000,
+  "clientRating": 4.99,
+  "clientCountry": "Malaysia",
+  "enterpriseJob": false,
+  "personsToHire": 1,
+  "budgetCurrency": "USD",
+  "customJobScore": 4,
+  "engagementType": null,
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "1110580482566246400",
+      "name": "API Integration",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1484275089232547840",
+      "name": "Back-End Development",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626732393185280",
+      "name": "Docker",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626781403627520",
+      "name": "Software Debugging",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1631308909744410624",
+      "name": "Large Language Model",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "ExpertLevel",
+  "hourlyBudgetMax": null,
+  "hourlyBudgetMin": null,
+  "totalApplicants": 17,
+  "clientTotalSpent": 7346.41,
+  "repostDetectedAt": null,
+  "clientCountryCode": "MYS",
+  "clientReviewCount": 21,
+  "sourcingTimestamp": null,
+  "engagementDuration": "3 to 6 months",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "We are looking for an engineer who has personally built, modified, maintained or operated a working Claude integration or LLM gateway. We value a clear explanation of what your implementation does, what you personally contributed, and what results you actually observed.\n\nOur priorities are practical risk management and demonstrated results. General AI application development, basic API calls or MCP familiarity alone do not establish the experience required for this role.\n\nOur business is based in mainland China. The current proposed engagement is limited to offline technical review of software and existing evidence, and assessment of solutions that could lawfully serve our business and intended users. It does not include obtaining or operating Claude access for us, routing live requests for us through a contractor, or starting a customer trial. Please account for provider restrictions on regions, entities, ownership/control, end users, authentication and billing when describing any future option.\n\n**The experience we want you to explain**\n\n1. **Risk management in your existing implementation.** Describe one real incident or a preventive change you actually evaluated. What signal did you observe, what action did the system take, and what was recorded or reported? Distinguish authentication expiry or revocation, ordinary usage limits, interrupted responses and account/organization restrictions. Explain confirmed causes, hypotheses, your own changes and remaining limitations. Relevant measures may include stopping inappropriate retries, preserving diagnostic evidence, controlling authorized usage and identifying unsupported configurations. A past suspension is not required, and we do not expect a guarantee against restrictions.\n2. **Results already achieved.** Explain the existing outcome using available evidence: observation period, workload, completed tasks, failure or recurrence rates, latency, usage or cost. Distinguish measured results, approximate recollection, simulated tests and expected benefits. If no before/after comparison exists, state that clearly. A period without suspension alone does not prove a preventive effect.\n\n**Existing solution and personal responsibility**\n\nWe prefer an existing implementation with clearly identified capabilities, limitations and rights to use or license it. Identify the version and separate your contribution from upstream features, configuration changes and planned development.\n\nEngineers whose relevant work belongs to a previous client may still apply using specific, non-confidential explanations. We assess experience separately from immediate availability of a deployable solution. Identify the engineer who actually performed the core work; that person should participate in the technical discussion and take responsibility for their explanation.\n\n**Proposed paid deliverables after selection**\n\n- A technical review tailored to our requirements, identifying implemented capabilities, gaps and the engineer's attributable contribution.\n- A risk and incident analysis based on material we are authorized to review, public implementation evidence and, if specifically contracted, local synthetic/mock tests. Record evidence, confidence, unresolved questions and bounded recommendations. No live Claude service access is part of this scope.\n- An assessment of existing solutions and provider-permitted options for our actual business and users, citing applicable official requirements and stating when no eligible option has been established. Any recommendation must include dependencies and expected costs; a different provider or access model requires our separate decision.\n- An agreed handoff of the review, relevant configurations or code we are entitled to receive, and reproducible evidence within the contracted scope.\n\nTechnical screening uses existing experience and materials you may share. We do not request unpaid development, new custom tests, confidential client code, customer data or credentials. Any new work requires an agreed paid Upwork contract and milestones.\n\n**Possible later phase**\n\nOur preferred next step, only if technical suitability and actual provider eligibility are established, is a separately approved 30-day evaluation of an existing solution. We would agree the permitted service, isolated hosting, customer workflow, usable start date, milestones, monitoring, support and data export before work begins. Setup time would be separate from the 30-day observation period. Further integration, extensions or source-code ownership acquisition would be separate decisions; third-party and open-source rights must be identified.\n\nFor this application, quote the proposed current deliverables separately from any optional later phase. Itemize engineering, setup, hosting, usage, support and licensing costs, including limits and assumptions. Do not purchase anything or start preparation on our behalf.\n\nWe do not request account supply, subscription resale, shared personal credentials, identity or location misrepresentation, or bypassing provider controls. Keep all pre-contract discussions on Upwork, and all contracts and payments on Upwork.",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": true,
+  "engagementDurationWeeks": 18,
+  "clientHasFinancialPrivacy": false
+}

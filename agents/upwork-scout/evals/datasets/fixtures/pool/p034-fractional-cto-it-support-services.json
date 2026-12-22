@@ -1,0 +1,80 @@
+{
+  "url": "https://www.upwork.com/jobs/~022114651882111849213",
+  "jobId": "2114651882111849213",
+  "title": "Fractional CTO & IT Support Services",
+  "skills": [
+    "IT Support",
+    "IT Infrastructure",
+    "IT Helpdesk Services",
+    "Assistive Technology"
+  ],
+  "source": "upwork.com",
+  "jobType": "HOURLY",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022114651882111849213",
+  "salaryMax": 75,
+  "salaryMin": 10,
+  "scrapedAt": "2026-10-26T09:52:28.540Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-26T09:34:32.060Z",
+  "lastSeenAt": "2026-10-26T09:52:28.540Z",
+  "repostOfId": null,
+  "salaryType": "HOURLY",
+  "contentHash": "4a420b851540a2376f9f52d3fa67db6156816f51f519ab184e299b155f25226e",
+  "description": "We require assistance with the following:\n- Email IDs management\n- Email Signatures\n- Review of existing IT infrastructure\n- Maximising Microsoft subscription\n- Hardware assistance - Looking at my laptop and advising if any additions/changes need to be made. It is new but it has been giving me some problems.\n- Reviewing and amending SharePoint structure (if needed)\n- Cybersecurity (SharePoint, Outlook etc) - sensitive client data will be sent between clients and us we have to ensure adequate safeguards.\n- Data back up plan\n- Advise on anything software or systems related (e.g., CRM like hubspot on advising on systems/software that we could benefit from that sync within our tech and operational ecosystem)\n- Assistance during downtime\n- Future creation of new Microsoft ID for new staff or updates to apps\n- Any other tech related matters to the business - someone who can view our business blueprint and advise from a tech perspective which systems speak to each other & whether we should incorporate any into the business.\n- Dashboard creation (one for the future but not critical)\n\nOrovia is less than a year old and we have 2 directors (only 1 active) who make up the staff strength of our company. We have been licensed as a CSP (Corp Svc Provider) in Singapore since the end of May and are currently in the process of setting up the business. We have a subscription to Microsoft Business Premium and I have done some basic configurations such that outlook, teams, sharepoint and some other office products are up & running. I am also using my personal Adobe license to edit and view pdf documents. We are in the process of creating our website with an existing vendor.",
+  "firstSeenAt": "2026-10-26T09:52:28.540Z",
+  "publishTime": "2026-10-26T09:35:40.520Z",
+  "budgetAmount": null,
+  "clientRating": 0,
+  "clientCountry": "Singapore",
+  "enterpriseJob": false,
+  "personsToHire": 1,
+  "budgetCurrency": null,
+  "customJobScore": 1,
+  "engagementType": "PART_TIME",
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "1559203831020384256",
+      "name": "IT Support",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1484275315934679040",
+      "name": "IT Infrastructure",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1313512544936964096",
+      "name": "IT Helpdesk Services",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1559203543354044416",
+      "name": "Assistive Technology",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "ExpertLevel",
+  "hourlyBudgetMax": 75,
+  "hourlyBudgetMin": 10,
+  "totalApplicants": 9,
+  "clientTotalSpent": 0,
+  "repostDetectedAt": null,
+  "clientCountryCode": "SGP",
+  "clientReviewCount": 0,
+  "sourcingTimestamp": null,
+  "engagementDuration": "1 to 3 months",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "We require assistance with the following:\n- Email IDs management\n- Email Signatures\n- Review of existing IT infrastructure\n- Maximising Microsoft subscription\n- Hardware assistance - Looking at my laptop and advising if any additions/changes need to be made. It is new but it has been giving me some problems.\n- Reviewing and amending SharePoint structure (if needed)\n- Cybersecurity (SharePoint, Outlook etc) - sensitive client data will be sent between clients and us we have to ensure adequate safeguards.\n- Data back up plan\n- Advise on anything software or systems related (e.g., CRM like hubspot on advising on systems/software that we could benefit from that sync within our tech and operational ecosystem)\n- Assistance during downtime\n- Future creation of new Microsoft ID for new staff or updates to apps\n- Any other tech related matters to the business - someone who can view our business blueprint and advise from a tech perspective which systems speak to each other & whether we should incorporate any into the business.\n- Dashboard creation (one for the future but not critical)\n\nOrovia is less than a year old and we have 2 directors (only 1 active) who make up the staff strength of our company. We have been licensed as a CSP (Corp Svc Provider) in Singapore since the end of May and are currently in the process of setting up the business. We have a subscription to Microsoft Business Premium and I have done some basic configurations such that outlook, teams, sharepoint and some other office products are up & running. I am also using my personal Adobe license to edit and view pdf documents. We are in the process of creating our website with an existing vendor.",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": true,
+  "engagementDurationWeeks": 9,
+  "clientHasFinancialPrivacy": false
+}

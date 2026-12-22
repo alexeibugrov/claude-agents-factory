@@ -1,0 +1,94 @@
+{
+  "url": "https://www.upwork.com/jobs/~022115478582771306112",
+  "jobId": "2115478582771306112",
+  "title": "Senior C++ Developer, Software Architect, or Technical Instructor",
+  "skills": [
+    "Microsoft Visual C++",
+    "C++/CLI",
+    "Windows App Development",
+    "Embedded C",
+    "Visual Programming Language",
+    "Desktop Software Dev Tools"
+  ],
+  "source": "upwork.com",
+  "jobType": "HOURLY",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022115478582771306112",
+  "salaryMax": 100,
+  "salaryMin": 50,
+  "scrapedAt": "2026-10-28T16:33:13.944Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-28T16:19:32.893Z",
+  "lastSeenAt": "2026-10-28T16:33:13.944Z",
+  "repostOfId": null,
+  "salaryType": "HOURLY",
+  "contentHash": "aad320d2865f92cc6a4814038b0a102c0f41b0baf8b3aed77b39d2e3a7d4c935",
+  "description": "We are seeking an experienced Senior C++ Developer, Software Architect, or Technical Instructor to deliver a 5-day instructor-led corporate training program for professional software developers.\n\nThe training will focus on modern C++ development, software architecture, secure coding practices, and GitLab-based DevSecOps workflows.\n\nKey Topics:\n•    Modern C++ development, best practices, and advanced concepts\n•    Software architecture, design principles, and maintainable code\n•    Secure software development and common C++ vulnerabilities\n•    GitLab source control, CI/CD pipelines, and DevSecOps practices\n•    Practical exercises, demonstrations, and real-world applications\nIdeal Candidate:\n•    Strong hands-on experience in professional C++ development\n•    Experience with software architecture and secure coding practices\n•    Familiarity with GitLab CI/CD and DevSecOps workflows\n•    Ability to explain complex technical concepts clearly\n•    Prior corporate training, mentoring, or technical workshop experience preferred\nEngagement Details:\n•    Duration: 5 days\n•    Format: Instructor-led corporate training\n•    Audience: Professional software developers\n•    Training materials and curriculum can be discussed with shortlisted candidates\n\nImportant: We welcome applications from experienced C++ engineers and software architects who have strong communication skills, even if they have not previously worked as full-time trainers.\n\nWhen Applying, Please Share:\n1.    Your professional experience with C++ and software architecture\n2.    Your experience with secure development and GitLab DevSecOps\n3.    Any previous technical training, mentoring, or workshop delivery experience\n4.    Your availability for a 5-day training engagement",
+  "firstSeenAt": "2026-10-28T16:33:13.944Z",
+  "publishTime": "2026-10-28T16:21:32.003Z",
+  "budgetAmount": null,
+  "clientRating": 4.99,
+  "clientCountry": "United States",
+  "enterpriseJob": false,
+  "personsToHire": 1,
+  "budgetCurrency": null,
+  "customJobScore": 4.75,
+  "engagementType": "NOT_SURE",
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "1031626759492583424",
+      "name": "Microsoft Visual C++",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626728211464192",
+      "name": "C++/CLI",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626795949473792",
+      "name": "Windows App Development",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626734842658816",
+      "name": "Embedded C",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1484275244753145856",
+      "name": "Visual Programming Language",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1225465937681158144",
+      "name": "Desktop Software Dev Tools",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "ExpertLevel",
+  "hourlyBudgetMax": 100,
+  "hourlyBudgetMin": 50,
+  "totalApplicants": 2,
+  "clientTotalSpent": 279073.2,
+  "repostDetectedAt": null,
+  "clientCountryCode": "USA",
+  "clientReviewCount": 58,
+  "sourcingTimestamp": null,
+  "engagementDuration": "1 to 3 months",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "We are seeking an experienced Senior C++ Developer, Software Architect, or Technical Instructor to deliver a 5-day instructor-led corporate training program for professional software developers.\n\nThe training will focus on modern C++ development, software architecture, secure coding practices, and GitLab-based DevSecOps workflows.\n\nKey Topics:\n•    Modern C++ development, best practices, and advanced concepts\n•    Software architecture, design principles, and maintainable code\n•    Secure software development and common C++ vulnerabilities\n•    GitLab source control, CI/CD pipelines, and DevSecOps practices\n•    Practical exercises, demonstrations, and real-world applications\nIdeal Candidate:\n•    Strong hands-on experience in professional C++ development\n•    Experience with software architecture and secure coding practices\n•    Familiarity with GitLab CI/CD and DevSecOps workflows\n•    Ability to explain complex technical concepts clearly\n•    Prior corporate training, mentoring, or technical workshop experience preferred\nEngagement Details:\n•    Duration: 5 days\n•    Format: Instructor-led corporate training\n•    Audience: Professional software developers\n•    Training materials and curriculum can be discussed with shortlisted candidates\n\nImportant: We welcome applications from experienced C++ engineers and software architects who have strong communication skills, even if they have not previously worked as full-time trainers.\n\nWhen Applying, Please Share:\n1.    Your professional experience with C++ and software architecture\n2.    Your experience with secure development and GitLab DevSecOps\n3.    Any previous technical training, mentoring, or workshop delivery experience\n4.    Your availability for a 5-day training engagement",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": true,
+  "engagementDurationWeeks": 9,
+  "clientHasFinancialPrivacy": false
+}

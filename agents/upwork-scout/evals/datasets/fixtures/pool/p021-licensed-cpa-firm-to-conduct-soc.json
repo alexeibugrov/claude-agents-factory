@@ -1,0 +1,94 @@
+{
+  "url": "https://www.upwork.com/jobs/~022115427810549895476",
+  "jobId": "2115427810549895476",
+  "title": "Licensed CPA Firm to conduct SOC 2 Type 1 Examination and Issue Signed Attestation Report.",
+  "skills": [
+    "Compliance Consultation",
+    "IT Compliance Audit",
+    "SOC 2 Report",
+    "SaaS",
+    "PaaS",
+    "CPA"
+  ],
+  "source": "upwork.com",
+  "jobType": "HOURLY",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022115427810549895476",
+  "salaryMax": 60,
+  "salaryMin": 8,
+  "scrapedAt": "2026-10-28T13:03:21.211Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-28T12:57:47.866Z",
+  "lastSeenAt": "2026-10-28T13:03:21.211Z",
+  "repostOfId": null,
+  "salaryType": "HOURLY",
+  "contentHash": "84bb1e1582bd6c12b436a8ece45ada34f469ffa2df14f8bb8a3e09319ce95e9b",
+  "description": "We are a bootstrapped SaaS startup looking for an AICPA-licensed CPA or a registered boutique CPA firm to conduct a SOC 2 Type 1 evaluation and issue a final signed attestation report.\nOur application is highly streamlined with a very small architectural footprint. We are a serverless WordPress deployment platform hosted entirely on modern cloud infrastructure. Because we are an early-stage, single-founder operation, our internal controls, access management, and policy structures are clean, simple, and ready to review.\nScope of Work:\n• Review our existing security policies and infrastructure mappings.\n• Evaluate the design suitability of our controls (Security/Trust Services Criteria) for a single point in time.\n• Perform standard fieldwork/evidence collection remotely.\n• Issue a final, official, signed SOC 2 Type 1 Attestation Report.\nFirm Requirements (Non-Negotiable):\n• Must be a Licensed CPA / Registered CPA Firm in good standing with active AICPA registration.\n• Must be legally authorized to sign and issue official SOC 2 reports.\n• Willingness to work with a solo founder on a fixed-budget basis.\n• Note: Please do not apply if you only offer readiness consulting or gap assessments. We strictly need the final signed audit report.\nBudget & Structure:\n• Project Type: Fixed Price\n• Estimated Budget: Please submit your competitive fixed-price bid for the entire engagement. We are actively prioritizing boutique firms that offer streamlined, automated compliance audits for early-stage tech startups.\nTo Apply, Please Answer:\n1. What is the official name of the registered CPA firm that will issue and sign the report?\n2. Are you comfortable auditing a modern, cloud-native serverless architecture?\n3. What is your standard turnaround time to issue the Type 1 report once evidence is submitted?",
+  "firstSeenAt": "2026-10-28T13:03:21.211Z",
+  "publishTime": "2026-10-28T12:58:09.169Z",
+  "budgetAmount": null,
+  "clientRating": 1,
+  "clientCountry": "India",
+  "enterpriseJob": false,
+  "personsToHire": 0,
+  "budgetCurrency": null,
+  "customJobScore": 1.51,
+  "engagementType": "NOT_SURE",
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "1270387309610778624",
+      "name": "Compliance Consultation",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626750147674112",
+      "name": "IT Compliance Audit",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1270387397468864512",
+      "name": "SOC 2 Report",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626776085250048",
+      "name": "SaaS",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1270387378695159808",
+      "name": "PaaS",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626723488677888",
+      "name": "CPA",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "ExpertLevel",
+  "hourlyBudgetMax": 60,
+  "hourlyBudgetMin": 8,
+  "totalApplicants": 0,
+  "clientTotalSpent": 61.79,
+  "repostDetectedAt": null,
+  "clientCountryCode": "IND",
+  "clientReviewCount": 1,
+  "sourcingTimestamp": null,
+  "engagementDuration": "1 to 3 months",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "We are a bootstrapped SaaS startup looking for an AICPA-licensed CPA or a registered boutique CPA firm to conduct a SOC 2 Type 1 evaluation and issue a final signed attestation report.\nOur application is highly streamlined with a very small architectural footprint. We are a serverless WordPress deployment platform hosted entirely on modern cloud infrastructure. Because we are an early-stage, single-founder operation, our internal controls, access management, and policy structures are clean, simple, and ready to review.\nScope of Work:\n• Review our existing security policies and infrastructure mappings.\n• Evaluate the design suitability of our controls (Security/Trust Services Criteria) for a single point in time.\n• Perform standard fieldwork/evidence collection remotely.\n• Issue a final, official, signed SOC 2 Type 1 Attestation Report.\nFirm Requirements (Non-Negotiable):\n• Must be a Licensed CPA / Registered CPA Firm in good standing with active AICPA registration.\n• Must be legally authorized to sign and issue official SOC 2 reports.\n• Willingness to work with a solo founder on a fixed-budget basis.\n• Note: Please do not apply if you only offer readiness consulting or gap assessments. We strictly need the final signed audit report.\nBudget & Structure:\n• Project Type: Fixed Price\n• Estimated Budget: Please submit your competitive fixed-price bid for the entire engagement. We are actively prioritizing boutique firms that offer streamlined, automated compliance audits for early-stage tech startups.\nTo Apply, Please Answer:\n1. What is the official name of the registered CPA firm that will issue and sign the report?\n2. Are you comfortable auditing a modern, cloud-native serverless architecture?\n3. What is your standard turnaround time to issue the Type 1 report once evidence is submitted?",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": true,
+  "engagementDurationWeeks": 9,
+  "clientHasFinancialPrivacy": false
+}

@@ -1,0 +1,73 @@
+{
+  "url": "https://www.upwork.com/jobs/~022115047931610527983",
+  "jobId": "2115047931610527983",
+  "title": "QA / Agent Evals Engineer — Prototype to Production",
+  "skills": [
+    "Python",
+    "Functional Testing",
+    "Software QA"
+  ],
+  "source": "upwork.com",
+  "jobType": "HOURLY",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022115047931610527983",
+  "salaryMax": 10,
+  "salaryMin": 5,
+  "scrapedAt": "2026-10-27T12:02:33.728Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-27T11:48:17.682Z",
+  "lastSeenAt": "2026-10-27T12:02:33.728Z",
+  "repostOfId": null,
+  "salaryType": "HOURLY",
+  "contentHash": "94ae4f181abffd4ffed1938bbe5f99cd2417e50ccda122ef9f0837fced11d160",
+  "description": "We are building a personal AI agent that seamlessly switches between Assistance Mode and Delegation Mode, bringing actionable intelligence directly into how people use their computers. Unlike traditional cloud-based agents, our product operates locally within the user's browser and desktop environment, enabling seamless authentication, instant takeover, and real-time assistance. We're looking for a QA/Evals Engineer with experience in evals and bringing prototypes to scalable, production-ready code.\n\nKey Responsibilities\n• Agent Evaluations: Build automated end-to-end evaluations for real-world agent workflows, including browser automation, computer use, authentication, messaging, and multi-step tasks.\n• QA & Regression Testing: Develop repeatable test suites to identify bugs, edge cases, and regressions across Assistance Mode, Delegation Mode, and transitions between them.\n• Reliability & Debugging: Identify root causes of agent failures and improve task completion, error handling, recovery, and execution consistency.\n• Performance Optimization: Improve agent speed, accuracy, token efficiency, and execution costs.\n• Production Monitoring: Implement logging, tracing, and observability to monitor agent behavior and diagnose failures in production.\n\nTechnical Stack\n• Native macOS: Swift, SwiftUI, AppKit\n• AI Agents: LLM APIs, tool calling, agent orchestration, evaluation frameworks\n• Testing & Infrastructure: Python, TypeScript, GitHub Actions, XCTest/XCUITest\n• Backend: REST APIs, agent execution services\n\nRequirements\n• Strong software engineering experience in Python, TypeScript, and/or Swift.\n• Experience building, testing, or evaluating agents.\n• Familiarity with browser automation, computer use, and automated testing frameworks.\n• Experience debugging complex issues across frontend, backend, and third-party integrations.\n• Understanding of agent evaluation methodologies, including task success metrics, regression testing, and LLM-based grading.\n• Ability to independently identify problems, implement fixes, and improve system reliability.\n\nWhat Success Looks Like\n• Establish a comprehensive automated evaluation framework for the product's core workflows.\n• Significantly improve end-to-end task completion rates and reduce failures in production.\n• Build reliable regression testing and production monitoring infrastructure.",
+  "firstSeenAt": "2026-10-27T12:02:33.728Z",
+  "publishTime": "2026-10-27T11:48:21.326Z",
+  "budgetAmount": null,
+  "clientRating": 0,
+  "clientCountry": "Morocco",
+  "enterpriseJob": false,
+  "personsToHire": 1,
+  "budgetCurrency": null,
+  "customJobScore": 0,
+  "engagementType": "FULL_TIME",
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "996364628025274386",
+      "name": "Python",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626740182007808",
+      "name": "Functional Testing",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626781474930688",
+      "name": "Software QA",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "IntermediateLevel",
+  "hourlyBudgetMax": 10,
+  "hourlyBudgetMin": 5,
+  "totalApplicants": 1,
+  "clientTotalSpent": 0,
+  "repostDetectedAt": null,
+  "clientCountryCode": "MAR",
+  "clientReviewCount": 0,
+  "sourcingTimestamp": null,
+  "engagementDuration": "3 to 6 months",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "We are building a personal AI agent that seamlessly switches between Assistance Mode and Delegation Mode, bringing actionable intelligence directly into how people use their computers. Unlike traditional cloud-based agents, our product operates locally within the user's browser and desktop environment, enabling seamless authentication, instant takeover, and real-time assistance. We're looking for a QA/Evals Engineer with experience in evals and bringing prototypes to scalable, production-ready code.\n\nKey Responsibilities\n• Agent Evaluations: Build automated end-to-end evaluations for real-world agent workflows, including browser automation, computer use, authentication, messaging, and multi-step tasks.\n• QA & Regression Testing: Develop repeatable test suites to identify bugs, edge cases, and regressions across Assistance Mode, Delegation Mode, and transitions between them.\n• Reliability & Debugging: Identify root causes of agent failures and improve task completion, error handling, recovery, and execution consistency.\n• Performance Optimization: Improve agent speed, accuracy, token efficiency, and execution costs.\n• Production Monitoring: Implement logging, tracing, and observability to monitor agent behavior and diagnose failures in production.\n\nTechnical Stack\n• Native macOS: Swift, SwiftUI, AppKit\n• AI Agents: LLM APIs, tool calling, agent orchestration, evaluation frameworks\n• Testing & Infrastructure: Python, TypeScript, GitHub Actions, XCTest/XCUITest\n• Backend: REST APIs, agent execution services\n\nRequirements\n• Strong software engineering experience in Python, TypeScript, and/or Swift.\n• Experience building, testing, or evaluating agents.\n• Familiarity with browser automation, computer use, and automated testing frameworks.\n• Experience debugging complex issues across frontend, backend, and third-party integrations.\n• Understanding of agent evaluation methodologies, including task success metrics, regression testing, and LLM-based grading.\n• Ability to independently identify problems, implement fixes, and improve system reliability.\n\nWhat Success Looks Like\n• Establish a comprehensive automated evaluation framework for the product's core workflows.\n• Significantly improve end-to-end task completion rates and reduce failures in production.\n• Build reliable regression testing and production monitoring infrastructure.",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": null,
+  "engagementDurationWeeks": 18,
+  "clientHasFinancialPrivacy": false
+}

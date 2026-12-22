@@ -1,0 +1,108 @@
+{
+  "url": "https://www.upwork.com/jobs/~022114879195691553076",
+  "jobId": "2114879195691553076",
+  "title": "Senior Azure Cloud Engineer – FHIR Experience Mandatory (Terraform/Python/AHDS) - 6 months contract",
+  "skills": [
+    "Microsoft Azure",
+    "Terraform",
+    "Python",
+    "FHIR",
+    "Azure DevOps",
+    "Cloud Architecture",
+    "Healthcare IT",
+    "API Integration"
+  ],
+  "source": "upwork.com",
+  "jobType": "HOURLY",
+  "premium": true,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022114879195691553076",
+  "salaryMax": 60,
+  "salaryMin": 50,
+  "scrapedAt": "2026-10-27T01:03:02.873Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-27T00:37:47.767Z",
+  "lastSeenAt": "2026-10-27T01:03:02.873Z",
+  "repostOfId": null,
+  "salaryType": "HOURLY",
+  "contentHash": "7e38b25f7250b5e899b6c71704d528f7469af45dfbf50e42014a8bca68521082",
+  "description": "*** YOU MUST SUBMIT YOUR RESUME IN MS WORD FORMAT TO BE CONSIDERED***\n\nSchedule: Monday–Friday, 8 hours/day, 5 days/week  \nWeekly Hours: 40 hours (Full-Time effort)  \n\nOVERVIEW\nWe are seeking a hands-on Senior Azure Cloud Engineer with strong, practical HL7 FHIR experience (mandatory) to build and support an Azure Health Data Services (AHDS) platform.\n\nThe role focuses on Azure infrastructure, Terraform automation, Python development, FHIR integrations, and event-driven architecture. The engineer will help build scalable, secure, and repeatable deployments across multiple environments and partners.\n\nKEY RESPONSIBILITIES\n- Deploy and configure Azure Health Data Services (AHDS) FHIR services.\n- Develop Terraform modules for automated Azure infrastructure deployments.\n- Build Python-based Azure Functions for FHIR subscription processing.\n- Integrate Azure Event Grid, Service Bus, Storage Queues, and API Management (APIM).\n- Implement FHIR APIs, bulk data imports, and healthcare data integration workflows.\n- Develop CI/CD pipelines, monitoring, logging, and alerting.\n- Ensure scalability, security, reliability, and performance.\n\nREQUIREMENTS\n- Hands-on HL7 FHIR R4 experience is REQUIRED – including FHIR APIs, resources, search, Bundles, and integration workflows.\n- Strong Azure cloud engineering experience, preferably with Azure Health Data Services (AHDS) FHIR service.\n- Strong Terraform experience, including reusable modules and automated deployments.\n- Strong Python development experience, particularly Azure Functions.\n- Hands-on experience with Azure Event Grid, Service Bus, Storage Queues, and APIM.\n- Experience with event-driven architecture, CI/CD, and production monitoring.\n- Strong communication and problem-solving skills.\n\nPREFERRED SKILLS\n- Experience with AHDS bulk `$import`\n- Knowledge of healthcare data security, HIPAA, and PHI.\n- Databricks integration experience.\n- Azure certifications.\n\n*** YOU MUST SUBMIT YOUR RESUME IN MS WORD FORMAT TO BE CONSIDERED***",
+  "firstSeenAt": "2026-10-27T01:03:02.873Z",
+  "publishTime": "2026-10-27T00:37:51.791Z",
+  "budgetAmount": null,
+  "clientRating": 5,
+  "clientCountry": "United States",
+  "enterpriseJob": false,
+  "personsToHire": 1,
+  "budgetCurrency": null,
+  "customJobScore": 3.75,
+  "engagementType": "FULL_TIME",
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "1031626795962056704",
+      "name": "Microsoft Azure",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626785824423936",
+      "name": "Terraform",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "996364628025274386",
+      "name": "Python",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626737942249472",
+      "name": "FHIR",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1204836445183918080",
+      "name": "Azure DevOps",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1270387306804789248",
+      "name": "Cloud Architecture",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626744061739008",
+      "name": "Healthcare IT",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1110580482566246400",
+      "name": "API Integration",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "ExpertLevel",
+  "hourlyBudgetMax": 60,
+  "hourlyBudgetMin": 50,
+  "totalApplicants": 2,
+  "clientTotalSpent": 1642.6,
+  "repostDetectedAt": null,
+  "clientCountryCode": "USA",
+  "clientReviewCount": 5,
+  "sourcingTimestamp": "2026-10-27T00:38:35.438Z",
+  "engagementDuration": "More than 6 months",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "*** YOU MUST SUBMIT YOUR RESUME IN MS WORD FORMAT TO BE CONSIDERED***\n\nSchedule: Monday–Friday, 8 hours/day, 5 days/week  \nWeekly Hours: 40 hours (Full-Time effort)  \n\nOVERVIEW\nWe are seeking a hands-on Senior Azure Cloud Engineer with strong, practical HL7 FHIR experience (mandatory) to build and support an Azure Health Data Services (AHDS) platform.\n\nThe role focuses on Azure infrastructure, Terraform automation, Python development, FHIR integrations, and event-driven architecture. The engineer will help build scalable, secure, and repeatable deployments across multiple environments and partners.\n\nKEY RESPONSIBILITIES\n- Deploy and configure Azure Health Data Services (AHDS) FHIR services.\n- Develop Terraform modules for automated Azure infrastructure deployments.\n- Build Python-based Azure Functions for FHIR subscription processing.\n- Integrate Azure Event Grid, Service Bus, Storage Queues, and API Management (APIM).\n- Implement FHIR APIs, bulk data imports, and healthcare data integration workflows.\n- Develop CI/CD pipelines, monitoring, logging, and alerting.\n- Ensure scalability, security, reliability, and performance.\n\nREQUIREMENTS\n- Hands-on HL7 FHIR R4 experience is REQUIRED – including FHIR APIs, resources, search, Bundles, and integration workflows.\n- Strong Azure cloud engineering experience, preferably with Azure Health Data Services (AHDS) FHIR service.\n- Strong Terraform experience, including reusable modules and automated deployments.\n- Strong Python development experience, particularly Azure Functions.\n- Hands-on experience with Azure Event Grid, Service Bus, Storage Queues, and APIM.\n- Experience with event-driven architecture, CI/CD, and production monitoring.\n- Strong communication and problem-solving skills.\n\nPREFERRED SKILLS\n- Experience with AHDS bulk `$import`\n- Knowledge of healthcare data security, HIPAA, and PHI.\n- Databricks integration experience.\n- Azure certifications.\n\n*** YOU MUST SUBMIT YOUR RESUME IN MS WORD FORMAT TO BE CONSIDERED***",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": true,
+  "engagementDurationWeeks": 52,
+  "clientHasFinancialPrivacy": false
+}

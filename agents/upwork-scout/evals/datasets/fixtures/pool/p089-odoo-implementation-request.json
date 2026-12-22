@@ -1,0 +1,192 @@
+{
+  "url": "https://www.upwork.com/jobs/~022114172075702794360",
+  "jobId": "2114172075702794360",
+  "title": "Odoo Implementation Request",
+  "skills": [
+    "Odoo",
+    "Odoo Development",
+    "Odoo Administration",
+    "Implementation",
+    "ERP Software",
+    "CRM Development",
+    "CRM Automation",
+    "Manufacturing & Construction",
+    "Inventory Management",
+    "Point of Sale & Payment Systems",
+    "Data Migration",
+    "API Integration",
+    "Python",
+    "Docker",
+    "PostgreSQL",
+    "JavaScript",
+    "NGINX",
+    "Business Process Automation",
+    "Automation",
+    "Website"
+  ],
+  "source": "upwork.com",
+  "jobType": "HOURLY",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022114172075702794360",
+  "salaryMax": null,
+  "salaryMin": null,
+  "scrapedAt": "2026-10-25T01:52:20.487Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-25T01:47:57.264Z",
+  "lastSeenAt": "2026-10-25T01:52:20.487Z",
+  "repostOfId": null,
+  "salaryType": "HOURLY",
+  "contentHash": "e0b5c70518bef06fac35dfb6ca9c9f188f5634b4150548945b620bf8aabb129a",
+  "description": "Please see the attached client blueprint. Please provide an estimated time to achieve this solution",
+  "firstSeenAt": "2026-10-25T01:52:20.487Z",
+  "publishTime": "2026-10-25T01:48:01.980Z",
+  "budgetAmount": null,
+  "clientRating": 0,
+  "clientCountry": "Trinidad and Tobago",
+  "enterpriseJob": false,
+  "personsToHire": 0,
+  "budgetCurrency": null,
+  "customJobScore": 0,
+  "engagementType": "PART_TIME",
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "1031626763938545664",
+      "name": "Odoo",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626764634800128",
+      "name": "Odoo Development",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626764626411520",
+      "name": "Odoo Administration",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1270387343454617600",
+      "name": "Implementation",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1110580561855369216",
+      "name": "ERP Software",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1484275088561459200",
+      "name": "CRM Development",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1549040408135077888",
+      "name": "CRM Automation",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1110580624707014656",
+      "name": "Manufacturing & Construction",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626749396893696",
+      "name": "Inventory Management",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626769739268096",
+      "name": "Point of Sale & Payment Systems",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626730275061760",
+      "name": "Data Migration",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1110580482566246400",
+      "name": "API Integration",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "996364628025274386",
+      "name": "Python",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626732393185280",
+      "name": "Docker",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "996364628000108546",
+      "name": "PostgreSQL",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "996364628025274383",
+      "name": "JavaScript",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626762785112064",
+      "name": "NGINX",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1192876963991666688",
+      "name": "Business Process Automation",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626717876699136",
+      "name": "Automation",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1052162208978227201",
+      "name": "Website",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "IntermediateLevel",
+  "hourlyBudgetMax": null,
+  "hourlyBudgetMin": null,
+  "totalApplicants": 0,
+  "clientTotalSpent": 0,
+  "repostDetectedAt": null,
+  "clientCountryCode": "TTO",
+  "clientReviewCount": 0,
+  "sourcingTimestamp": null,
+  "engagementDuration": "Less than 1 month",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "Please see the attached client blueprint. Please provide an estimated time to achieve this solution",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": null,
+  "engagementDurationWeeks": 3,
+  "clientHasFinancialPrivacy": false
+}

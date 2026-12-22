@@ -1,0 +1,101 @@
+{
+  "url": "https://www.upwork.com/jobs/~022113859967040014421",
+  "jobId": "2113859967040014421",
+  "title": "Full Stack Cross Platform App Developer",
+  "skills": [
+    "Kotlin",
+    "AI Bot",
+    "React Native",
+    "Node.js",
+    "API Integration",
+    "Mobile App Development",
+    "Flutter Stack"
+  ],
+  "source": "upwork.com",
+  "jobType": "FIXED",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022113859967040014421",
+  "salaryMax": 830000,
+  "salaryMin": 830000,
+  "scrapedAt": "2026-10-24T06:42:09.649Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-24T05:07:44.890Z",
+  "lastSeenAt": "2026-10-24T06:42:09.649Z",
+  "repostOfId": null,
+  "salaryType": "FIXED",
+  "contentHash": "e3daf0ac2207afd744bc0c69fd169d2d1af4466302d325716b862f8c7be88d39",
+  "description": "I need an expert full stack developer who can help build a real estate auction platform with AI integration and all advanced features",
+  "firstSeenAt": "2026-10-24T06:42:09.649Z",
+  "publishTime": "2026-10-24T05:07:50.014Z",
+  "budgetAmount": 830000,
+  "clientRating": 0,
+  "clientCountry": "India",
+  "enterpriseJob": false,
+  "personsToHire": 1,
+  "budgetCurrency": "USD",
+  "customJobScore": 1,
+  "engagementType": null,
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "996364628025274384",
+      "name": "Kotlin",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1691099314170376192",
+      "name": "AI Bot",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "996364628012691466",
+      "name": "React Native",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626762999021568",
+      "name": "Node.js",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1110580482566246400",
+      "name": "API Integration",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626760125923328",
+      "name": "Mobile App Development",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1484275080978157568",
+      "name": "Flutter Stack",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "ExpertLevel",
+  "hourlyBudgetMax": null,
+  "hourlyBudgetMin": null,
+  "totalApplicants": 14,
+  "clientTotalSpent": 0,
+  "repostDetectedAt": null,
+  "clientCountryCode": "IND",
+  "clientReviewCount": 0,
+  "sourcingTimestamp": null,
+  "engagementDuration": "3 to 6 months",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "I need an expert full stack developer who can help build a real estate auction platform with AI integration and all advanced features",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": true,
+  "engagementDurationWeeks": 18,
+  "clientHasFinancialPrivacy": false
+}

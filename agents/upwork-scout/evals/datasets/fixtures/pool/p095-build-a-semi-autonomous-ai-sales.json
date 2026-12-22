@@ -1,0 +1,73 @@
+{
+  "url": "https://www.upwork.com/jobs/~022114366496356934763",
+  "jobId": "2114366496356934763",
+  "title": "Build a semi-autonomous AI sales agent with Claude Code",
+  "skills": [
+    "Artificial Intelligence",
+    "Machine Learning",
+    "Lead Generation"
+  ],
+  "source": "upwork.com",
+  "jobType": "HOURLY",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022114366496356934763",
+  "salaryMax": 35,
+  "salaryMin": 19,
+  "scrapedAt": "2026-10-25T14:52:04.038Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-25T14:40:30.705Z",
+  "lastSeenAt": "2026-10-25T14:52:04.038Z",
+  "repostOfId": null,
+  "salaryType": "HOURLY",
+  "contentHash": "f85f500d6dd83ba7bde95072ef03056a67032d8ea8da9616bd158568677c76f5",
+  "description": "ABOUT US\nGlenso is a young Dutch company that places engineers and technicians from South Africa\nwith technical companies in the Netherlands (energy infrastructure, installation,\nmachine building, shipbuilding). We also run a remote drafting team in Cape Town. We sell\nB2B, mostly to Dutch companies, and we need a steady flow of qualified sales conversations.\n\nWHAT WE WANT\nAn AI sales agent built on Anthropic's Claude (Claude Code / Claude Agent SDK) that does\nthe sales legwork every working day:\n- finds companies that need our people (open vacancies, new projects, our own lists)\n- identifies the decision-makers and their verified business contact details\n- researches what the person and the company published online (LinkedIn posts, articles,\n  interviews, talks, company news, projects) and turns it into personalisation hooks\n- writes short, personal emails and follow-up sequences in Dutch and English\n- sends approved emails from our Microsoft 365 / Outlook mailbox\n- follows up, reads and sorts replies, drafts answers and proposes meeting times\n- logs everything in a CRM and sends me a daily briefing and a weekly report\n\nSEMI-AUTONOMOUS\nThe agent runs on a schedule and does all research and writing on its own. In version 1\nI approve every first email with one click before it goes out. Autonomy must be adjustable\nper step, so we can later let it send follow-ups and handle simple replies by itself.\n\nREFERENCE\nThis video shows the kind of Claude Code setup we like as a starting point: a set of\nClaude Code skills for company research, decision-maker mapping and cold outreach.\nhttps://www.youtube.com/watch?v=JqXkPlX_4gQ\nWe want that idea production-ready: connected to our mailbox and CRM, running on a\nschedule, with an approval step, Dutch-language output, and compliant with Dutch and EU\nrules (GDPR and the Dutch rules on commercial email).\n\nMUST-HAVE SKILLS\n- Agents built with Claude: Claude Code (skills, subagents, headless mode), Agent SDK,\n  Anthropic API, tool use and MCP servers. Please show us something you built.\n- Microsoft Graph API: Outlook mail and calendar, Entra app registration, OAuth.\n- Web research and scraping pipelines (Playwright, Firecrawl or similar) and data\n  enrichment APIs (Apollo, Hunter, Lusha, Kaspr or similar).\n- Python or TypeScript, scheduled jobs, simple cloud hosting in the EU, logging.\n- Email deliverability: SPF, DKIM, DMARC, warm-up, sending limits.\n- Working knowledge of GDPR for B2B outreach. Dutch is a plus, not a must.\n\nDELIVERABLES\n- A working agent running in our own accounts (Anthropic, Microsoft 365, CRM, hosting)\n- Source code in our GitHub repository; we own all code and prompts\n- Setup and operating documentation, a 1-hour handover call, 30 days of bug fixes\nThe attached project brief has the full requirements, milestones and acceptance criteria.\n\nBUDGET AND TIMELINE\nFixed price per milestone. Budget: [your range]. Desired first version live: [date].\n\nHOW TO APPLY\nStart your proposal with the words \"Glenso agent\" so we know you read this. Then tell us:\n1. A Claude-based agent you built: what it did, with a link, repo or short screen recording.\n2. How you would architect this: which parts are Claude Code skills/subagents and which\n   are regular code.\n3. Which data sources you would use to find Dutch decision-makers and verified emails,\n   and what they cost per month.\n4. How you would stop the agent from inventing facts in a personalised email.\n5. Your price per milestone and your earliest start date.",
+  "firstSeenAt": "2026-10-25T14:52:04.038Z",
+  "publishTime": "2026-10-25T14:41:49.384Z",
+  "budgetAmount": null,
+  "clientRating": 5,
+  "clientCountry": "Netherlands",
+  "enterpriseJob": false,
+  "personsToHire": 1,
+  "budgetCurrency": null,
+  "customJobScore": 2.05,
+  "engagementType": "PART_TIME",
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "1031626716094119936",
+      "name": "Artificial Intelligence",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626755474440192",
+      "name": "Machine Learning",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626753582809088",
+      "name": "Lead Generation",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "IntermediateLevel",
+  "hourlyBudgetMax": 35,
+  "hourlyBudgetMin": 19,
+  "totalApplicants": 18,
+  "clientTotalSpent": 700,
+  "repostDetectedAt": null,
+  "clientCountryCode": "NLD",
+  "clientReviewCount": 1,
+  "sourcingTimestamp": null,
+  "engagementDuration": "1 to 3 months",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "ABOUT US\nGlenso is a young Dutch company that places engineers and technicians from South Africa\nwith technical companies in the Netherlands (energy infrastructure, installation,\nmachine building, shipbuilding). We also run a remote drafting team in Cape Town. We sell\nB2B, mostly to Dutch companies, and we need a steady flow of qualified sales conversations.\n\nWHAT WE WANT\nAn AI sales agent built on Anthropic's Claude (Claude Code / Claude Agent SDK) that does\nthe sales legwork every working day:\n- finds companies that need our people (open vacancies, new projects, our own lists)\n- identifies the decision-makers and their verified business contact details\n- researches what the person and the company published online (LinkedIn posts, articles,\n  interviews, talks, company news, projects) and turns it into personalisation hooks\n- writes short, personal emails and follow-up sequences in Dutch and English\n- sends approved emails from our Microsoft 365 / Outlook mailbox\n- follows up, reads and sorts replies, drafts answers and proposes meeting times\n- logs everything in a CRM and sends me a daily briefing and a weekly report\n\nSEMI-AUTONOMOUS\nThe agent runs on a schedule and does all research and writing on its own. In version 1\nI approve every first email with one click before it goes out. Autonomy must be adjustable\nper step, so we can later let it send follow-ups and handle simple replies by itself.\n\nREFERENCE\nThis video shows the kind of Claude Code setup we like as a starting point: a set of\nClaude Code skills for company research, decision-maker mapping and cold outreach.\nhttps://www.youtube.com/watch?v=JqXkPlX_4gQ\nWe want that idea production-ready: connected to our mailbox and CRM, running on a\nschedule, with an approval step, Dutch-language output, and compliant with Dutch and EU\nrules (GDPR and the Dutch rules on commercial email).\n\nMUST-HAVE SKILLS\n- Agents built with Claude: Claude Code (skills, subagents, headless mode), Agent SDK,\n  Anthropic API, tool use and MCP servers. Please show us something you built.\n- Microsoft Graph API: Outlook mail and calendar, Entra app registration, OAuth.\n- Web research and scraping pipelines (Playwright, Firecrawl or similar) and data\n  enrichment APIs (Apollo, Hunter, Lusha, Kaspr or similar).\n- Python or TypeScript, scheduled jobs, simple cloud hosting in the EU, logging.\n- Email deliverability: SPF, DKIM, DMARC, warm-up, sending limits.\n- Working knowledge of GDPR for B2B outreach. Dutch is a plus, not a must.\n\nDELIVERABLES\n- A working agent running in our own accounts (Anthropic, Microsoft 365, CRM, hosting)\n- Source code in our GitHub repository; we own all code and prompts\n- Setup and operating documentation, a 1-hour handover call, 30 days of bug fixes\nThe attached project brief has the full requirements, milestones and acceptance criteria.\n\nBUDGET AND TIMELINE\nFixed price per milestone. Budget: [your range]. Desired first version live: [date].\n\nHOW TO APPLY\nStart your proposal with the words \"Glenso agent\" so we know you read this. Then tell us:\n1. A Claude-based agent you built: what it did, with a link, repo or short screen recording.\n2. How you would architect this: which parts are Claude Code skills/subagents and which\n   are regular code.\n3. Which data sources you would use to find Dutch decision-makers and verified emails,\n   and what they cost per month.\n4. How you would stop the agent from inventing facts in a personalised email.\n5. Your price per milestone and your earliest start date.",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": true,
+  "engagementDurationWeeks": 9,
+  "clientHasFinancialPrivacy": false
+}

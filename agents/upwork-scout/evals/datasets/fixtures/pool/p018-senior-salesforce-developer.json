@@ -1,0 +1,108 @@
+{
+  "url": "https://www.upwork.com/jobs/~022115156648007696069",
+  "jobId": "2115156648007696069",
+  "title": "Senior Salesforce Developer",
+  "skills": [
+    "Salesforce App Development",
+    "Apex",
+    "Salesforce Lightning",
+    "Salesforce CRM",
+    "Customer Relationship Management",
+    "Visualforce",
+    "Salesforce Sales Cloud",
+    "Salesforce Service Cloud"
+  ],
+  "source": "upwork.com",
+  "jobType": "FIXED",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022115156648007696069",
+  "salaryMax": 180000,
+  "salaryMin": 180000,
+  "scrapedAt": "2026-10-27T22:32:16.134Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-27T19:00:17.753Z",
+  "lastSeenAt": "2026-10-27T22:32:16.134Z",
+  "repostOfId": null,
+  "salaryType": "FIXED",
+  "contentHash": "c8dbf79bffadcc505eba5929cd61397a912d3fae3e8edd96864c616e0ceaf2fa",
+  "description": "We're seeking an experienced Senior Salesforce Developer with 10+ years of hands-on Salesforce development experience to support a new government-sector project. \n\nThe ideal candidate brings deep technical expertise in Salesforce development, particularly Sales Cloud and Service Cloud, along with experience designing, implementing, and maintaining scalable enterprise-level solutions. \n\nThis is a highly technical, client-facing position requiring someone who can lead solution design, translate complex business requirements into effective Salesforce solutions, and collaborate directly with U.S.-based stakeholders. \n\nThe position is full-time and fully remote, with required availability during Eastern Time working hours and occasional travel to client locations for meetings, workshops, demonstrations, or implementations. \n\nKey Responsibilities \n\nDesign, develop, customize, and maintain enterprise-level Salesforce applications using Apex, Lightning Web Components (LWC), Visualforce, and Aura Components. \n\nDevelop and support solutions within Salesforce Sales Cloud and Service Cloud. \n\nLead technical solution design and translate complex business requirements into scalable, secure Salesforce solutions. \n\nDevelop, maintain, and optimize Salesforce integrations using REST APIs, SOAP APIs, web services, and middleware platforms. \n\nConfigure and optimize Salesforce Flows, validation rules, approval processes, security settings, and other platform features. \n\nLead technical discussions, requirement-gathering sessions, client meetings, and solution demonstrations. \n\nCollaborate with business stakeholders, project managers, architects, and distributed development teams. \n\nManage deployments and releases using Salesforce DX, Git, CI/CD pipelines, and relevant DevOps tools. \n\nEnsure code quality, platform performance, security, scalability, and adherence to Salesforce development best practices. \n\nTroubleshoot complex technical issues, perform root cause analysis, and implement sustainable solutions. \n\nMentor developers, conduct code reviews, and provide technical guidance when required. \n\nTravel to client locations across the United States when needed for project activities. \n\nRequired Skills \n\n10+ years of hands-on Salesforce development experience, including customization, implementation, and enterprise-level solution delivery. \n\nStrong practical experience with Sales Cloud and Service Cloud. \n\nAdvanced proficiency in Apex, Lightning Web Components (LWC), Visualforce, and Salesforce platform architecture. \n\nExtensive experience with Salesforce integrations, REST/SOAP APIs, asynchronous Apex, SOQL, SOSL, and governor limits. \n\nStrong understanding of Salesforce security, data modeling, performance optimization, and scalable solution design. \n\nHands-on experience with Salesforce automation, including Flows, validation rules, and approval processes. \n\nExperience with Salesforce DX, Git, version control, deployment strategies, and CI/CD tools. \n\nDemonstrated ability to manage complex technical requirements and deliver enterprise-grade Salesforce solutions. \n\nStrong communication and stakeholder-management skills, including direct interaction with U.S.-based clients. \n\nAbility to lead technical meetings, gather requirements, explain technical solutions, and conduct client demonstrations. \n\nStrong analytical, troubleshooting, and problem-solving abilities. \n\nMust currently reside in the United States. \n\nMust be a U.S. citizen or Green Card holder. \n\nMust be available to work Eastern Time hours. \n\nMust be willing to travel to client locations within the United States when required.",
+  "firstSeenAt": "2026-10-27T22:32:16.134Z",
+  "publishTime": "2026-10-27T22:01:50.981Z",
+  "budgetAmount": 180000,
+  "clientRating": 0,
+  "clientCountry": "Colombia",
+  "enterpriseJob": false,
+  "personsToHire": 1,
+  "budgetCurrency": "USD",
+  "customJobScore": 1,
+  "engagementType": null,
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "1031626776546623488",
+      "name": "Salesforce App Development",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626776534040576",
+      "name": "Apex",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626776563400704",
+      "name": "Salesforce Lightning",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626776555012096",
+      "name": "Salesforce CRM",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626728555397120",
+      "name": "Customer Relationship Management",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626793768435712",
+      "name": "Visualforce",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626776588566528",
+      "name": "Salesforce Sales Cloud",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626776596955136",
+      "name": "Salesforce Service Cloud",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "ExpertLevel",
+  "hourlyBudgetMax": null,
+  "hourlyBudgetMin": null,
+  "totalApplicants": 2,
+  "clientTotalSpent": 0,
+  "repostDetectedAt": null,
+  "clientCountryCode": "COL",
+  "clientReviewCount": 0,
+  "sourcingTimestamp": null,
+  "engagementDuration": "More than 6 months",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "We're seeking an experienced Senior Salesforce Developer with 10+ years of hands-on Salesforce development experience to support a new government-sector project. \n\nThe ideal candidate brings deep technical expertise in Salesforce development, particularly Sales Cloud and Service Cloud, along with experience designing, implementing, and maintaining scalable enterprise-level solutions. \n\nThis is a highly technical, client-facing position requiring someone who can lead solution design, translate complex business requirements into effective Salesforce solutions, and collaborate directly with U.S.-based stakeholders. \n\nThe position is full-time and fully remote, with required availability during Eastern Time working hours and occasional travel to client locations for meetings, workshops, demonstrations, or implementations. \n\nKey Responsibilities \n\nDesign, develop, customize, and maintain enterprise-level Salesforce applications using Apex, Lightning Web Components (LWC), Visualforce, and Aura Components. \n\nDevelop and support solutions within Salesforce Sales Cloud and Service Cloud. \n\nLead technical solution design and translate complex business requirements into scalable, secure Salesforce solutions. \n\nDevelop, maintain, and optimize Salesforce integrations using REST APIs, SOAP APIs, web services, and middleware platforms. \n\nConfigure and optimize Salesforce Flows, validation rules, approval processes, security settings, and other platform features. \n\nLead technical discussions, requirement-gathering sessions, client meetings, and solution demonstrations. \n\nCollaborate with business stakeholders, project managers, architects, and distributed development teams. \n\nManage deployments and releases using Salesforce DX, Git, CI/CD pipelines, and relevant DevOps tools. \n\nEnsure code quality, platform performance, security, scalability, and adherence to Salesforce development best practices. \n\nTroubleshoot complex technical issues, perform root cause analysis, and implement sustainable solutions. \n\nMentor developers, conduct code reviews, and provide technical guidance when required. \n\nTravel to client locations across the United States when needed for project activities. \n\nRequired Skills \n\n10+ years of hands-on Salesforce development experience, including customization, implementation, and enterprise-level solution delivery. \n\nStrong practical experience with Sales Cloud and Service Cloud. \n\nAdvanced proficiency in Apex, Lightning Web Components (LWC), Visualforce, and Salesforce platform architecture. \n\nExtensive experience with Salesforce integrations, REST/SOAP APIs, asynchronous Apex, SOQL, SOSL, and governor limits. \n\nStrong understanding of Salesforce security, data modeling, performance optimization, and scalable solution design. \n\nHands-on experience with Salesforce automation, including Flows, validation rules, and approval processes. \n\nExperience with Salesforce DX, Git, version control, deployment strategies, and CI/CD tools. \n\nDemonstrated ability to manage complex technical requirements and deliver enterprise-grade Salesforce solutions. \n\nStrong communication and stakeholder-management skills, including direct interaction with U.S.-based clients. \n\nAbility to lead technical meetings, gather requirements, explain technical solutions, and conduct client demonstrations. \n\nStrong analytical, troubleshooting, and problem-solving abilities. \n\nMust currently reside in the United States. \n\nMust be a U.S. citizen or Green Card holder. \n\nMust be available to work Eastern Time hours. \n\nMust be willing to travel to client locations within the United States when required.",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": true,
+  "engagementDurationWeeks": 52,
+  "clientHasFinancialPrivacy": false
+}

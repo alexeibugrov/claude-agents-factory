@@ -1,0 +1,87 @@
+{
+  "url": "https://www.upwork.com/jobs/~022115016827180425053",
+  "jobId": "2115016827180425053",
+  "title": "Claude Subscription Gateway Engineer — Existing Solution Required",
+  "skills": [
+    "API Integration",
+    "API Development",
+    "Docker",
+    "Software Debugging",
+    "Linux System Administration"
+  ],
+  "source": "upwork.com",
+  "jobType": "FIXED",
+  "premium": true,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022115016827180425053",
+  "salaryMax": 5000,
+  "salaryMin": 5000,
+  "scrapedAt": "2026-10-27T10:02:59.129Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-27T09:44:41.845Z",
+  "lastSeenAt": "2026-10-27T10:02:59.129Z",
+  "repostOfId": null,
+  "salaryType": "FIXED",
+  "contentHash": "69c2627120bdeff547266de18ad370cd3abc09c82b542d1ee9d98dc6dfddf6b1",
+  "description": "We are looking for an engineer who has personally developed, modified or maintained a Claude subscription-account gateway and already has a working solution available for evaluation. You must be able to demonstrate your own contribution and relevant operating experience through existing evidence you are authorized to share.\n\nOur initial engagement is a paid, preferably one-month customer trial of your existing solution. We will verify technical suitability before approving any trial. Results will determine whether we continue testing and whether we purchase ownership of the relevant code.\n\n## Required Experience and Existing Solution\n\n- Direct implementation or maintenance of a gateway connecting Claude subscription accounts, with a clear explanation of the access method and supported user/account arrangement. General official-API, MCP, chatbot or AI-agent experience alone is insufficient.\n- An existing runnable version that you are entitled to host and support, with clear ownership and licensing of its components. Phase one does not commission a new gateway or a recreation of a previous client's proprietary system.\n- Evidence attributable to the actual engineer doing the work: relevant commits, authorized code review, existing technical records or non-confidential operating evidence. Agency applicants must identify the responsible engineer and distinguish that person's contribution from the wider team's work.\n- A representative operational issue you personally handled, the evidence, your change and the observed outcome. State the version, observation period, account/user scale, workload, measured results and known limitations where available. Identify unknowns and distinguish real usage from simulations.\n\nDifferent implementation approaches and technology stacks are welcome. Prior account-suspension experience is not mandatory. We do not request confidential client material, credentials, unpaid development or new custom tests as part of an application.\n\n## Review Before Any Customer Trial\n\nWe first verify your relevant experience, existing implementation, required customer workflows, operating evidence, limitations, support capability and code rights. This includes checking one-click configuration and installation and the other essentials needed for our customers to use the system.\n\nExplain what already works and disclose missing capabilities or dependencies. A proposal, demonstration or willingness to test does not by itself qualify a candidate. Technical fit and the agreed requirements must be established before we approve paid customer testing.\n\nThe actual account/user arrangement must use authorized resources and comply with applicable provider terms. Client-provided test resources will be considered individually after qualification; they are not automatically supplied to every applicant.\n\n## Preferred One-Month Paid Trial\n\n- You deploy your existing solution on your own isolated server. We provide a domain and organize real customers. We evaluate one candidate solution at a time.\n- We agree on readiness checks, the actual customer-testing start date, the one-month period, workload records and evaluation criteria before starting.\n- You monitor the deployment and address issues throughout the agreed support coverage. Specify support hours, time zone, incident contacts, acknowledgement and recovery targets, and escalation arrangements.\n- We assess task completion and output quality, reliability, latency, failures, confirmed limitations and total cost, with version, workload, user/account scale and observation time recorded for comparison.\n- We review the evidence during the month and at its end to decide whether further testing is useful. Any extension requires a separate agreement; there is no automatic renewal.\n\n## Pricing and Milestones\n\nQuote a fixed service fee for the one-month trial and propose an Upwork milestone breakdown. For each milestone, identify the amount, deliverables, timing and acceptance evidence. Clearly state what deployment, monitoring, incident handling, fixes and reporting are included.\n\nList ALL additional testing expenses separately, including hosting/infrastructure, usage charges and other direct costs. State quantities or pricing assumptions, what is already included, exclusions, spending caps and any costs requiring further approval. We cover direct testing expenses agreed in advance; the engineering/service fee is separate. Do not include the same cost in multiple items.\n\nAll freelancer payments will use Upwork. Agreed trial work is paid independently of whether we later purchase the code. Please quote optional code ownership acquisition and later integration separately from the trial service.\n\n## Test Records and Code Ownership\n\nAll project-specific test records, runtime logs, metrics, incident records, reports and user data generated or lawfully collected for this trial belong to us, subject to privacy obligations and applicable user rights. We need complete retention and independent access/export. Records must not be selectively withheld or deleted, overwritten or altered without our written approval. Necessary corrections must preserve the originals, reasons and audit trail.\n\nAfter the one-month trial, we decide whether to purchase ownership of code you have the right to transfer. Purchase is not guaranteed. Before a trial begins, clarify the temporary trial-use rights, proposed acquisition price and scope, transferable ownership, any retained reuse rights, and open-source or third-party exclusions. Providing source code or a usage license is not the same as transferring ownership.\n\nIf acquisition and a subsequent phase are agreed, integration into our customized Sub2API platform and deployment to our servers will be scoped separately, preserving existing customer workflows and payment features. Trial success does not guarantee identical results after migration or freedom from provider restrictions.",
+  "firstSeenAt": "2026-10-27T10:02:59.129Z",
+  "publishTime": "2026-10-27T09:47:06.472Z",
+  "budgetAmount": 5000,
+  "clientRating": 4.99,
+  "clientCountry": "Malaysia",
+  "enterpriseJob": false,
+  "personsToHire": 1,
+  "budgetCurrency": "USD",
+  "customJobScore": 4,
+  "engagementType": null,
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "1110580482566246400",
+      "name": "API Integration",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626714051493888",
+      "name": "API Development",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626732393185280",
+      "name": "Docker",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626781403627520",
+      "name": "Software Debugging",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626754589442048",
+      "name": "Linux System Administration",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "ExpertLevel",
+  "hourlyBudgetMax": null,
+  "hourlyBudgetMin": null,
+  "totalApplicants": 4,
+  "clientTotalSpent": 7346.41,
+  "repostDetectedAt": null,
+  "clientCountryCode": "MYS",
+  "clientReviewCount": 21,
+  "sourcingTimestamp": "2026-10-27T09:44:58.508Z",
+  "engagementDuration": "More than 6 months",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "We are looking for an engineer who has personally developed, modified or maintained a Claude subscription-account gateway and already has a working solution available for evaluation. You must be able to demonstrate your own contribution and relevant operating experience through existing evidence you are authorized to share.\n\nOur initial engagement is a paid, preferably one-month customer trial of your existing solution. We will verify technical suitability before approving any trial. Results will determine whether we continue testing and whether we purchase ownership of the relevant code.\n\n## Required Experience and Existing Solution\n\n- Direct implementation or maintenance of a gateway connecting Claude subscription accounts, with a clear explanation of the access method and supported user/account arrangement. General official-API, MCP, chatbot or AI-agent experience alone is insufficient.\n- An existing runnable version that you are entitled to host and support, with clear ownership and licensing of its components. Phase one does not commission a new gateway or a recreation of a previous client's proprietary system.\n- Evidence attributable to the actual engineer doing the work: relevant commits, authorized code review, existing technical records or non-confidential operating evidence. Agency applicants must identify the responsible engineer and distinguish that person's contribution from the wider team's work.\n- A representative operational issue you personally handled, the evidence, your change and the observed outcome. State the version, observation period, account/user scale, workload, measured results and known limitations where available. Identify unknowns and distinguish real usage from simulations.\n\nDifferent implementation approaches and technology stacks are welcome. Prior account-suspension experience is not mandatory. We do not request confidential client material, credentials, unpaid development or new custom tests as part of an application.\n\n## Review Before Any Customer Trial\n\nWe first verify your relevant experience, existing implementation, required customer workflows, operating evidence, limitations, support capability and code rights. This includes checking one-click configuration and installation and the other essentials needed for our customers to use the system.\n\nExplain what already works and disclose missing capabilities or dependencies. A proposal, demonstration or willingness to test does not by itself qualify a candidate. Technical fit and the agreed requirements must be established before we approve paid customer testing.\n\nThe actual account/user arrangement must use authorized resources and comply with applicable provider terms. Client-provided test resources will be considered individually after qualification; they are not automatically supplied to every applicant.\n\n## Preferred One-Month Paid Trial\n\n- You deploy your existing solution on your own isolated server. We provide a domain and organize real customers. We evaluate one candidate solution at a time.\n- We agree on readiness checks, the actual customer-testing start date, the one-month period, workload records and evaluation criteria before starting.\n- You monitor the deployment and address issues throughout the agreed support coverage. Specify support hours, time zone, incident contacts, acknowledgement and recovery targets, and escalation arrangements.\n- We assess task completion and output quality, reliability, latency, failures, confirmed limitations and total cost, with version, workload, user/account scale and observation time recorded for comparison.\n- We review the evidence during the month and at its end to decide whether further testing is useful. Any extension requires a separate agreement; there is no automatic renewal.\n\n## Pricing and Milestones\n\nQuote a fixed service fee for the one-month trial and propose an Upwork milestone breakdown. For each milestone, identify the amount, deliverables, timing and acceptance evidence. Clearly state what deployment, monitoring, incident handling, fixes and reporting are included.\n\nList ALL additional testing expenses separately, including hosting/infrastructure, usage charges and other direct costs. State quantities or pricing assumptions, what is already included, exclusions, spending caps and any costs requiring further approval. We cover direct testing expenses agreed in advance; the engineering/service fee is separate. Do not include the same cost in multiple items.\n\nAll freelancer payments will use Upwork. Agreed trial work is paid independently of whether we later purchase the code. Please quote optional code ownership acquisition and later integration separately from the trial service.\n\n## Test Records and Code Ownership\n\nAll project-specific test records, runtime logs, metrics, incident records, reports and user data generated or lawfully collected for this trial belong to us, subject to privacy obligations and applicable user rights. We need complete retention and independent access/export. Records must not be selectively withheld or deleted, overwritten or altered without our written approval. Necessary corrections must preserve the originals, reasons and audit trail.\n\nAfter the one-month trial, we decide whether to purchase ownership of code you have the right to transfer. Purchase is not guaranteed. Before a trial begins, clarify the temporary trial-use rights, proposed acquisition price and scope, transferable ownership, any retained reuse rights, and open-source or third-party exclusions. Providing source code or a usage license is not the same as transferring ownership.\n\nIf acquisition and a subsequent phase are agreed, integration into our customized Sub2API platform and deployment to our servers will be scoped separately, preserving existing customer workflows and payment features. Trial success does not guarantee identical results after migration or freedom from provider restrictions.",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": true,
+  "engagementDurationWeeks": 52,
+  "clientHasFinancialPrivacy": false
+}

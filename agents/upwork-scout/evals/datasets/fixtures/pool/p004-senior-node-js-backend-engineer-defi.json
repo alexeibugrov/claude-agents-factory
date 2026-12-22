@@ -1,0 +1,87 @@
+{
+  "url": "https://www.upwork.com/jobs/~022115373962513101563",
+  "jobId": "2115373962513101563",
+  "title": "Senior Node.js Backend Engineer – DeFi Indexers, APIs & Liquidation Bots",
+  "skills": [
+    "TypeScript",
+    "PostgreSQL",
+    "Redis",
+    "Node.js",
+    "Ethers.js"
+  ],
+  "source": "upwork.com",
+  "jobType": "HOURLY",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022115373962513101563",
+  "salaryMax": 80,
+  "salaryMin": 60,
+  "scrapedAt": "2026-10-28T09:32:29.936Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-28T09:23:49.532Z",
+  "lastSeenAt": "2026-10-28T09:32:29.936Z",
+  "repostOfId": null,
+  "salaryType": "HOURLY",
+  "contentHash": "16014a40f052d9848f18a7bd83ad6164737ab642b18c986ea9697dd88ee22785",
+  "description": "Aether Protocol is a collateralized money market. Users supply assets,\nborrow against them and pay interest; unhealthy positions are liquidated to\nkeep the protocol solvent. AETH is the protocol's incentive token.\n\nOur EVM version runs on zkSync, and we are building the Solana version now.\nYou would join a small team of protocol, smart contract and backend\nengineers.\n\n\nWhat you'll do\n\nYou will own the off-chain backend that the protocol, its users and its\noperators depend on.\n\n    - Indexing: build services that ingest on-chain events from zkSync and\n      Solana, handle reorgs and missed blocks or slots, and keep a reliable\n      database of markets, positions and interest rates.\n    - APIs: design and run the REST/GraphQL and WebSocket APIs behind our\n      app, analytics and partner integrations.\n    - Keepers and liquidations: build bots that monitor account health,\n      trigger liquidations and refresh on-chain state, with safe\n      transaction submission, retries, nonce/fee handling and key\n      management.\n    - Risk monitoring: track oracle prices, staleness, utilization and\n      borrow caps, and alert the team before problems reach users.\n    - Reliability: own observability, on-call runbooks and incident\n      response for backend services.\n    - Collaboration: work with smart contract and Solana engineers on\n      events, account layouts and admin tooling; review code and raise the\n      team's engineering bar.\n\n\nWhat we're looking for\n\n    - 5+ years building production backend services, with at least 3 in\n      Node.js and TypeScript.\n    - Strong experience designing APIs and data models, with PostgreSQL or\n      a similar relational database.\n    - Hands-on blockchain backend work: reading contracts and events with\n      viem, ethers.js or @solana/web3.js, and sending transactions\n      reliably.\n    - Experience with event-driven systems: queues, idempotent processing,\n      retries and backfills.\n    - You run what you build: logging, metrics, alerting, and debugging\n      production incidents.\n    - Good judgement about security: secrets and key handling, input\n      validation, rate limiting.\n    - Clear written communication in English, including design docs and\n      code reviews.\n\n\nNice to have\n\n    - Experience with DeFi lending or trading systems: liquidations, health\n      factors, interest-rate models.\n    - Solana backend experience: account subscriptions, priority fees,\n      Geyser or Yellowstone streams.\n    - Oracle integrations such as Chainlink, Pyth or Switchboard.\n    - Running MEV-aware or latency-sensitive bots.\n    - Reading Solidity or Rust well enough to review contract events and\n      account layouts.\n    - Infrastructure as code (Terraform), Kubernetes, and cloud cost\n      management.",
+  "firstSeenAt": "2026-10-28T09:32:29.936Z",
+  "publishTime": "2026-10-28T09:26:02.313Z",
+  "budgetAmount": null,
+  "clientRating": 0,
+  "clientCountry": "United States",
+  "enterpriseJob": false,
+  "personsToHire": 1,
+  "budgetCurrency": null,
+  "customJobScore": 1,
+  "engagementType": "FULL_TIME",
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "996364628025274389",
+      "name": "TypeScript",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "996364628000108546",
+      "name": "PostgreSQL",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626774218784768",
+      "name": "Redis",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626762999021568",
+      "name": "Node.js",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1691099315340587008",
+      "name": "Ethers.js",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "ExpertLevel",
+  "hourlyBudgetMax": 80,
+  "hourlyBudgetMin": 60,
+  "totalApplicants": 4,
+  "clientTotalSpent": 0,
+  "repostDetectedAt": null,
+  "clientCountryCode": "USA",
+  "clientReviewCount": 0,
+  "sourcingTimestamp": null,
+  "engagementDuration": "3 to 6 months",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "Aether Protocol is a collateralized money market. Users supply assets,\nborrow against them and pay interest; unhealthy positions are liquidated to\nkeep the protocol solvent. AETH is the protocol's incentive token.\n\nOur EVM version runs on zkSync, and we are building the Solana version now.\nYou would join a small team of protocol, smart contract and backend\nengineers.\n\n\nWhat you'll do\n\nYou will own the off-chain backend that the protocol, its users and its\noperators depend on.\n\n    - Indexing: build services that ingest on-chain events from zkSync and\n      Solana, handle reorgs and missed blocks or slots, and keep a reliable\n      database of markets, positions and interest rates.\n    - APIs: design and run the REST/GraphQL and WebSocket APIs behind our\n      app, analytics and partner integrations.\n    - Keepers and liquidations: build bots that monitor account health,\n      trigger liquidations and refresh on-chain state, with safe\n      transaction submission, retries, nonce/fee handling and key\n      management.\n    - Risk monitoring: track oracle prices, staleness, utilization and\n      borrow caps, and alert the team before problems reach users.\n    - Reliability: own observability, on-call runbooks and incident\n      response for backend services.\n    - Collaboration: work with smart contract and Solana engineers on\n      events, account layouts and admin tooling; review code and raise the\n      team's engineering bar.\n\n\nWhat we're looking for\n\n    - 5+ years building production backend services, with at least 3 in\n      Node.js and TypeScript.\n    - Strong experience designing APIs and data models, with PostgreSQL or\n      a similar relational database.\n    - Hands-on blockchain backend work: reading contracts and events with\n      viem, ethers.js or @solana/web3.js, and sending transactions\n      reliably.\n    - Experience with event-driven systems: queues, idempotent processing,\n      retries and backfills.\n    - You run what you build: logging, metrics, alerting, and debugging\n      production incidents.\n    - Good judgement about security: secrets and key handling, input\n      validation, rate limiting.\n    - Clear written communication in English, including design docs and\n      code reviews.\n\n\nNice to have\n\n    - Experience with DeFi lending or trading systems: liquidations, health\n      factors, interest-rate models.\n    - Solana backend experience: account subscriptions, priority fees,\n      Geyser or Yellowstone streams.\n    - Oracle integrations such as Chainlink, Pyth or Switchboard.\n    - Running MEV-aware or latency-sensitive bots.\n    - Reading Solidity or Rust well enough to review contract events and\n      account layouts.\n    - Infrastructure as code (Terraform), Kubernetes, and cloud cost\n      management.",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": true,
+  "engagementDurationWeeks": 18,
+  "clientHasFinancialPrivacy": false
+}

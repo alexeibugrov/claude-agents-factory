@@ -1,0 +1,94 @@
+{
+  "url": "https://www.upwork.com/jobs/~022115380478901236475",
+  "jobId": "2115380478901236475",
+  "title": "Senior Data Engineer with Big Data and Azure Cloud Expertise",
+  "skills": [
+    "Apache Hadoop",
+    "Microsoft Azure",
+    "SQL Server Integration Services",
+    "ETL Pipeline",
+    "Python",
+    "Big Data"
+  ],
+  "source": "upwork.com",
+  "jobType": "HOURLY",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022115380478901236475",
+  "salaryMax": 100,
+  "salaryMin": 30,
+  "scrapedAt": "2026-10-28T10:02:30.953Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-28T09:49:43.147Z",
+  "lastSeenAt": "2026-10-28T10:02:30.953Z",
+  "repostOfId": null,
+  "salaryType": "HOURLY",
+  "contentHash": "87a42a1f5527d4af2d29ee68b18e06ffd3a65dc400a66ce41eea91803932203a",
+  "description": "We are seeking a senior data engineer to design, build, and optimize data pipelines for a growing business. You will work on large-scale data processing, support data integration, and help improve data quality and reliability. The role involves collaborating with cross-functional teams to deliver scalable solutions, troubleshoot performance issues, and ensure efficient data workflows. Experience with cloud-based data platforms and complex data environments is essential for this long-term opportunity.",
+  "firstSeenAt": "2026-10-28T10:02:30.953Z",
+  "publishTime": "2026-10-28T09:50:01.331Z",
+  "budgetAmount": null,
+  "clientRating": 5,
+  "clientCountry": "United States",
+  "enterpriseJob": false,
+  "personsToHire": 1,
+  "budgetCurrency": null,
+  "customJobScore": 4.5,
+  "engagementType": "FULL_TIME",
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "1031626743562616832",
+      "name": "Apache Hadoop",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626795962056704",
+      "name": "Microsoft Azure",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626782544478208",
+      "name": "SQL Server Integration Services",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1110580563717640192",
+      "name": "ETL Pipeline",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "996364628025274386",
+      "name": "Python",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626719432785920",
+      "name": "Big Data",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "ExpertLevel",
+  "hourlyBudgetMax": 100,
+  "hourlyBudgetMin": 30,
+  "totalApplicants": 20,
+  "clientTotalSpent": 6796.67,
+  "repostDetectedAt": null,
+  "clientCountryCode": "USA",
+  "clientReviewCount": 143,
+  "sourcingTimestamp": null,
+  "engagementDuration": "More than 6 months",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "We are seeking a senior data engineer to design, build, and optimize data pipelines for a growing business. You will work on large-scale data processing, support data integration, and help improve data quality and reliability. The role involves collaborating with cross-functional teams to deliver scalable solutions, troubleshoot performance issues, and ensure efficient data workflows. Experience with cloud-based data platforms and complex data environments is essential for this long-term opportunity.",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": true,
+  "engagementDurationWeeks": 52,
+  "clientHasFinancialPrivacy": false
+}

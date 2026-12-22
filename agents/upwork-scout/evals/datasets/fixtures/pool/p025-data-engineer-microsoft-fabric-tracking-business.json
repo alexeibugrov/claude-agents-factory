@@ -1,0 +1,115 @@
+{
+  "url": "https://www.upwork.com/jobs/~022115512663300443741",
+  "jobId": "2115512663300443741",
+  "title": "Data Engineer (Microsoft Fabric, Tracking, Business Central), remote, deutschsprachig bevorzugt",
+  "skills": [
+    "Data Engineering",
+    "ETL Pipeline",
+    "Python",
+    "Microsoft Azure",
+    "API",
+    "SQL",
+    "Fabric",
+    "Piwik PRO",
+    "Google Analytics 4"
+  ],
+  "source": "upwork.com",
+  "jobType": "HOURLY",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022115512663300443741",
+  "salaryMax": 100,
+  "salaryMin": 85,
+  "scrapedAt": "2026-10-28T19:02:51.966Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-28T18:34:58.329Z",
+  "lastSeenAt": "2026-10-28T19:02:51.966Z",
+  "repostOfId": null,
+  "salaryType": "HOURLY",
+  "contentHash": "c142e8b6b5d31565a5778981dcc74a21c2b0f535b0ccd1470ceca0f51bc80aa2",
+  "description": "ENGLISH VERSION BELOW:\n\nWir sind eine Data- und KI-Beratung aus Nürnberg und suchen einen freiberuflichen Data Engineer für Projekte im deutschen Mittelstand, mit Aussicht auf eine längerfristige Zusammenarbeit.\n\nAufgaben\n\nAudits und Setups im Web-Tracking (Google Tag Manager, GA4, Piwik Pro), inkl. CMS-Integration und Reporting\nDatenpipelines und Lakehouse in Microsoft Fabric, Anbindung von Business Central\nDatenaufbereitung für KI-Anwendungen in Azure AI Foundry\nDatenmanagement für Dokumente aus SharePoint/OneDrive (Struktur, Metadaten, Berechtigungen)\nSparring zur Datenarchitektur und gegenseitige Vertretung\n\nDas bringst du mit\n\nProjekterfahrung mit Microsoft Fabric und mit Tag-Management/Web-Analytics\nSicheres SQL und Python, Erfahrung mit Microsoft Graph von Vorteil\nDeutsch fließend (bevorzugt) oder sehr gutes Englisch\nAntwort innerhalb von 24 Stunden und verbindlich zugesagte Tage\n\nRahmen: remote, zunächst wenige Tage pro Monat, NDA erforderlich.\n\nBitte nenn in deiner Bewerbung ein Fabric- und ein Tracking-Projekt, die du selbst umgesetzt hast, und deinen Tagessatz.\n\nENGLISH: \nWe are a data and AI consultancy based in Nuremberg and are looking for a freelance data engineer for projects in the German SME sector, with the prospect of a long-term collaboration.\n\nResponsibilities\n\nAudits and setups in web tracking (Google Tag Manager, GA4, Piwik Pro), including CMS integration and reporting\nData pipelines and Lakehouse in Microsoft Fabric, connecting to Business Central\nData preparation for AI applications in Azure AI Foundry\nData management for documents from SharePoint/OneDrive (structure, metadata, permissions)\nSparring on data architecture and mutual support\n\nWhat you bring to the table\n\nProject experience with Microsoft Fabric and tag management/web analytics\nSophisticated knowledge of SQL and Python, experience with Microsoft Graph is a plus\nFluent German (preferred) or very good English\nResponse within 24 hours and a firm commitment to specific days\n\nContext: remote, initially a few days per month, NDA required.\n\n\nYour qualifications: Please include in your application one Fabric and one Tracking project that you have personally implemented, and your daily rate.",
+  "firstSeenAt": "2026-10-28T19:02:51.966Z",
+  "publishTime": "2026-10-28T18:36:06.923Z",
+  "budgetAmount": null,
+  "clientRating": 5,
+  "clientCountry": "Germany",
+  "enterpriseJob": false,
+  "personsToHire": 1,
+  "budgetCurrency": null,
+  "customJobScore": 4.5,
+  "engagementType": "AS_NEEDED",
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "1559203830655479808",
+      "name": "Data Engineering",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1110580563717640192",
+      "name": "ETL Pipeline",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "996364628025274386",
+      "name": "Python",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626795962056704",
+      "name": "Microsoft Azure",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1110580482322976768",
+      "name": "API",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626782364123136",
+      "name": "SQL",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1045317631974866944",
+      "name": "Fabric",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626769206591488",
+      "name": "Piwik PRO",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1691099313801277440",
+      "name": "Google Analytics 4",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "ExpertLevel",
+  "hourlyBudgetMax": 100,
+  "hourlyBudgetMin": 85,
+  "totalApplicants": 11,
+  "clientTotalSpent": 50662.96,
+  "repostDetectedAt": null,
+  "clientCountryCode": "DEU",
+  "clientReviewCount": 25,
+  "sourcingTimestamp": null,
+  "engagementDuration": "3 to 6 months",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "ENGLISH VERSION BELOW:\n\nWir sind eine Data- und KI-Beratung aus Nürnberg und suchen einen freiberuflichen Data Engineer für Projekte im deutschen Mittelstand, mit Aussicht auf eine längerfristige Zusammenarbeit.\n\nAufgaben\n\nAudits und Setups im Web-Tracking (Google Tag Manager, GA4, Piwik Pro), inkl. CMS-Integration und Reporting\nDatenpipelines und Lakehouse in Microsoft Fabric, Anbindung von Business Central\nDatenaufbereitung für KI-Anwendungen in Azure AI Foundry\nDatenmanagement für Dokumente aus SharePoint/OneDrive (Struktur, Metadaten, Berechtigungen)\nSparring zur Datenarchitektur und gegenseitige Vertretung\n\nDas bringst du mit\n\nProjekterfahrung mit Microsoft Fabric und mit Tag-Management/Web-Analytics\nSicheres SQL und Python, Erfahrung mit Microsoft Graph von Vorteil\nDeutsch fließend (bevorzugt) oder sehr gutes Englisch\nAntwort innerhalb von 24 Stunden und verbindlich zugesagte Tage\n\nRahmen: remote, zunächst wenige Tage pro Monat, NDA erforderlich.\n\nBitte nenn in deiner Bewerbung ein Fabric- und ein Tracking-Projekt, die du selbst umgesetzt hast, und deinen Tagessatz.\n\nENGLISH: \nWe are a data and AI consultancy based in Nuremberg and are looking for a freelance data engineer for projects in the German SME sector, with the prospect of a long-term collaboration.\n\nResponsibilities\n\nAudits and setups in web tracking (Google Tag Manager, GA4, Piwik Pro), including CMS integration and reporting\nData pipelines and Lakehouse in Microsoft Fabric, connecting to Business Central\nData preparation for AI applications in Azure AI Foundry\nData management for documents from SharePoint/OneDrive (structure, metadata, permissions)\nSparring on data architecture and mutual support\n\nWhat you bring to the table\n\nProject experience with Microsoft Fabric and tag management/web analytics\nSophisticated knowledge of SQL and Python, experience with Microsoft Graph is a plus\nFluent German (preferred) or very good English\nResponse within 24 hours and a firm commitment to specific days\n\nContext: remote, initially a few days per month, NDA required.\n\n\nYour qualifications: Please include in your application one Fabric and one Tracking project that you have personally implemented, and your daily rate.",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": true,
+  "engagementDurationWeeks": 18,
+  "clientHasFinancialPrivacy": false
+}
