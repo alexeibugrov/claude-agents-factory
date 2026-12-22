@@ -667,8 +667,9 @@ Restore: `docker compose exec -T db pg_restore -U upwork_scout -d <scratch_db> <
 - An outage longer than `maxAgeMinutes` permanently misses the jobs published during it.
 - Offers accumulate while `allow_writes` is false. Turning it on posts the backlog, up to
   `max_offers_per_cycle` per cycle. To start clean, mark old `pending` rows `skipped_stale` first.
-- In evaluation mode every screened job is posted. Filtering mode is ready but off until the
-  historical labels and a few weeks of `sent` data justify a threshold.
+- Filtering mode is on at `min_publish_score: 3` (operator's choice, 2026-12-22; v5 missed none of
+  the operator's 3+ jobs on the historical labels). Jobs below it are only in Postgres as
+  `below_threshold`; re-check the threshold against `sent` data after a few weeks.
 - The extra client attributes (hires, hire rate, invites, interviewing, last activity) need
   `enrichDetails` and the operator's Upwork session token; not enabled (see [Apify data](#apify-data)).
 - Unresolved: whether a job's `totalApplicants` at first sight (used for the `applicants_below`

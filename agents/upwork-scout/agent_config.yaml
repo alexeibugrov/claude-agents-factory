@@ -84,7 +84,7 @@ settings:
     screening_enabled: true            # on: rate every job past the hard filters before offering it; off: offer unrated
     # evaluation (default): every screened job is posted, whatever its score, to calibrate the screener.
     # filtering: only a score >= min_publish_score is posted; the rest stay in Postgres as below_threshold.
-    screening_mode: evaluation
+    screening_mode: filtering
     min_publish_score: 3
     max_screen_per_cycle: 20
     max_offers_per_cycle: 50           # one Telegram message each; the rest wait for the next cycle
