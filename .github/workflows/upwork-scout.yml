@@ -6,6 +6,7 @@ on:
   push:
     branches:
       - main
+      - feat/upwork-scout-screener   # test deploy before merge; remove before merging
     tags:
       - 'v*'
     # Path-filtered to this agent's own inputs, so an unrelated agent's change never rebuilds it.
