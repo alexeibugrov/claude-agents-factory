@@ -10,3 +10,7 @@ deploy/
 telegram-session/
 *.session
 .env*
+# Case-study material for people only; the writer reads case.md and index.yaml.
+case-studies/**/*.png
+case-studies/**/*.svg
+case-studies/_references/

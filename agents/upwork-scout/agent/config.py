@@ -12,7 +12,9 @@ so the template's single top-level ``system_prompt`` is replaced by one per role
 only while ``settings.pipeline.screening_enabled`` is true; its section is always required.
 
 ``about_me_file`` names one document about the operator, written for no particular role, that is
-appended to every role's prompt.
+appended to every role's prompt; a role's own ``about_me_file`` replaces it for that role.
+``case_studies_index`` names the portfolio's routing table (agent/cases.py): the writer gets the
+case studies for the job's screened specialization.
 """
 
 from __future__ import annotations
@@ -26,6 +28,9 @@ from typing import Any
 from urllib.parse import parse_qs, urlsplit
 
 import yaml
+
+from agent.cases import CaseStudies, CaseStudyError
+from agent.cases import load as load_case_studies
 
 # The compose file bind-mounts the config here; AGENT_CONFIG overrides it so one image can serve
 # several stacks (e.g. a dev and a prod variant that differ only by config).
@@ -201,6 +206,8 @@ class AgentConfig:
     signals: dict[str, Any] = field(default_factory=dict)
     telegram: TelegramConfig = field(default_factory=TelegramConfig)
     db: DbConfig = field(default_factory=DbConfig)
+    case_studies: CaseStudies = field(default_factory=CaseStudies)
+    case_studies_index: str | None = None
 
     @classmethod
     def load(cls, path: str | os.PathLike[str] | None = None) -> "AgentConfig":
@@ -240,6 +247,8 @@ class AgentConfig:
 
         about_me_file = raw.get("about_me_file")
         about_me = _read_prompt_file("about_me_file", about_me_file, source, base_dir) if about_me_file else None
+        index = raw.get("case_studies_index")
+        case_studies = _case_studies(index, source, base_dir) if index else CaseStudies()
         return cls(
             screener=_role("screener", raw.get("screener"), source, base_dir, about_me, about_me_file),
             writer=_role("writer", raw.get("writer"), source, base_dir, about_me, about_me_file),
@@ -251,6 +260,8 @@ class AgentConfig:
             signals=signals,
             telegram=telegram,
             db=DbConfig(**(settings.get("db") or {})),
+            case_studies=case_studies,
+            case_studies_index=index,
         )
 
 
@@ -273,6 +284,10 @@ def _role(
     prompt = _prompt_text(name, raw, source, base_dir)
     if not prompt:
         raise AgentConfigError(f"{name}.system_prompt is required in {source}")
+    if raw.get("about_me_file"):
+        own_file = str(raw["about_me_file"])
+        about_me_file = own_file
+        about_me = _read_prompt_file(f"{name}.about_me_file", own_file, source, base_dir)
     return RoleConfig(
         name=name,
         model=model,
@@ -308,6 +323,16 @@ def _read_prompt_file(key: str, file: str, source: str, base_dir: Path | None) -
     if not path.is_file():
         raise AgentConfigError(f"{key} not found: {path} ({source})")
     return path.read_text(encoding="utf-8").strip()
+
+
+def _case_studies(index: str, source: str, base_dir: Path | None) -> CaseStudies:
+    path = Path(index)
+    if not path.is_absolute():
+        path = (base_dir or Path.cwd()) / path
+    try:
+        return load_case_studies(path)
+    except CaseStudyError as exc:
+        raise AgentConfigError(f"case_studies_index: {exc} ({source})") from exc
 
 
 def search_query(run_input: dict[str, Any]) -> str:

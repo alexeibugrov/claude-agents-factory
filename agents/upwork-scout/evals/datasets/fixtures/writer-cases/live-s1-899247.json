@@ -1,0 +1,122 @@
+{
+  "url": "https://www.upwork.com/jobs/~022135731146817899247",
+  "jobId": "2135731146817899247",
+  "title": "Fractional CTO / AWS & Security Advisor – Ongoing Monthly Retainer (India Preferred)",
+  "skills": [
+    "Configuration Management",
+    "Cybersecurity Management",
+    "Information Security",
+    "Penetration Testing",
+    "Information Security Consultation",
+    "Security Assessment & Testing",
+    "Malware Removal",
+    "AI Security",
+    "AWS Systems Manager",
+    "AWS Application"
+  ],
+  "source": "upwork.com",
+  "jobType": "HOURLY",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022135731146817899247",
+  "salaryMax": 62,
+  "salaryMin": 35,
+  "scrapedAt": "2026-12-23T13:39:02.378Z",
+  "changeType": "NEW",
+  "createTime": "2026-12-23T13:36:00.562Z",
+  "lastSeenAt": "2026-12-23T13:39:02.378Z",
+  "repostOfId": null,
+  "salaryType": "HOURLY",
+  "contentHash": "b0a125729655d0f87fd1d93010397d26a351eeead8bb385f574bff7343b4f5ff",
+  "description": "Optivate Agency is a U.S.-based digital marketing and technology agency specializing in custom web applications, consumer promotions, gamification, and AI-powered marketing solutions for major consumer brands.\n\nWe are seeking an experienced, highly reliable fractional CTO to support our growing technology infrastructure and internal development team on an ongoing, as-needed basis.\n\nWe have achieved SOC 2 Type I compliance and are continuing to invest in our technology, security, and AI capabilities.\n\nPrimary Responsibilities:\n\nProvide technical guidance and strategic recommendations to our leadership and development teams.\n\nOversee and advise on our AWS infrastructure, architecture, security, and scalability.\n\nSupport ongoing SOC 2 compliance and security best practices.\n\nAssist with technical troubleshooting and infrastructure-related issues.\n\nReview proposed technical solutions, integrations, and development decisions.\n\nIdentify opportunities to optimize infrastructure costs and performance.\n\nProvide guidance on AI integrations and emerging technologies when needed.\n\nIdeal Candidate:\n\nPrevious experience as a CTO, fractional CTO, or senior technology architect.\n\nExtensive hands-on experience with AWS.\n\nFamiliarity with SOC 2 compliance and cybersecurity best practices.\n\nExperience supporting SaaS platforms and custom web applications.\n\nStrong English communication skills.\n\nAbility to communicate complex technical concepts to non-technical stakeholders.\n\nExceptional reliability, responsiveness, and accountability.\n\nIndia-based candidates preferred.\n\nEngagement Structure:\n\nWe anticipate establishing a modest monthly retainer to ensure ongoing availability, with additional compensation for larger projects or more extensive technical support as needed.\n\nThis is not a full-time development position. We already have an established development team and are looking for a trusted, long-term technical partner who can provide senior-level oversight and hands-on assistance when necessary.\n\nTo Apply, Please Include:\n\nA summary of your relevant leadership and technical experience.\n\nYour experience with AWS and SOC 2 compliance.\n\nYour typical response times and availability during U.S. Eastern business hours.\n\nYour proposed monthly retainer and hourly rate for additional work.\n\nExamples of businesses you have supported in a similar capacity.",
+  "firstSeenAt": "2026-12-23T13:39:02.378Z",
+  "publishTime": "2026-12-23T13:36:19.739Z",
+  "budgetAmount": null,
+  "clientRating": 5,
+  "clientCountry": "United States",
+  "enterpriseJob": null,
+  "personsToHire": 1,
+  "budgetCurrency": null,
+  "customJobScore": 3.75,
+  "engagementType": "PART_TIME",
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "1270387310437056512",
+      "name": "Configuration Management",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626729180348416",
+      "name": "Cybersecurity Management",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626747945664512",
+      "name": "Information Security",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626768158015488",
+      "name": "Penetration Testing",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1270387344813572096",
+      "name": "Information Security Consultation",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1270387291734654976",
+      "name": "Security Assessment & Testing",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1270387357711056896",
+      "name": "Malware Removal",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1691099315495776256",
+      "name": "AI Security",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626718514233344",
+      "name": "AWS Systems Manager",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626718187077632",
+      "name": "AWS Application",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": "Optivate Agency is a U.S.-based digital marketing and technology agency specializing in custom web applications, consumer promotions, gamification, and AI-powered marketing solutions for major consumer brands.\n\nWe are seeking an experienced, highly reliable fractional CTO to support our growing technology infrastructure and internal development team on an ongoing, as-needed basis.\n\nWe have achieved SOC 2 Type I compliance and are continuing to invest in our technology, security, and AI capabilities.\n\nPrimary Responsibilities:\n\nProvide technical guidance and strategic recommendations to our leadership and development teams.\n\nOversee and advise on our AWS infrastructure, architecture, security, and scalability.\n\nSupport ongoing SOC 2 compliance and security best practices.\n\nAssist with technical troubleshooting and infrastructure-related issues.\n\nReview proposed technical solutions, integrations, and development decisions.\n\nIdentify opportunities to optimize infrastructure costs and performance.\n\nProvide guidance on AI integrations and emerging technologies when needed.\n\nIdeal Candidate:\n\nPrevious experience as a CTO, fractional CTO, or senior technology architect.\n\nExtensive hands-on experience with AWS.\n\nFamiliarity with SOC 2 compliance and cybersecurity best practices.\n\nExperience supporting SaaS platforms and custom web applications.\n\nStrong English communication skills.\n\nAbility to communicate complex technical concepts to non-technical stakeholders.\n\nExceptional reliability, responsiveness, and accountability.\n\nIndia-based candidates preferred.\n\nEngagement Structure:\n\nWe anticipate establishing a modest monthly retainer to ensure ongoing availability, with additional compensation for larger projects or more extensive technical support as needed.\n\nThis is not a full-time development position. We already have an established development team and are looking for a trusted, long-term technical partner who can provide senior-level oversight and hands-on assistance when necessary.\n\nTo Apply, Please Include:\n\nA summary of your relevant leadership and technical experience.\n\nYour experience with AWS and SOC 2 compliance.\n\nYour typical response times and availability during U.S. Eastern business hours.\n\nYour proposed monthly retainer and hourly rate for additional work.\n\nExamples of businesses you have supported in a similar capacity.",
+  "experienceLevel": "IntermediateLevel",
+  "hourlyBudgetMax": 62,
+  "hourlyBudgetMin": 35,
+  "totalApplicants": 0,
+  "clientTotalSpent": 7700.31,
+  "repostDetectedAt": null,
+  "clientCountryCode": "USA",
+  "clientReviewCount": 6,
+  "sourcingTimestamp": null,
+  "engagementDuration": "3 to 6 months",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "Optivate Agency is a U.S.-based digital marketing and technology agency specializing in custom web applications, consumer promotions, gamification, and AI-powered marketing solutions for major consumer brands.\n\nWe are seeking an experienced, highly reliable fractional CTO to support our growing technology infrastructure and internal development team on an ongoing, as-needed basis.\n\nWe have achieved SOC 2 Type I compliance and are continuing to invest in our technology, security, and AI capabilities.\n\nPrimary Responsibilities:\n\nProvide technical guidance and strategic recommendations to our leadership and development teams.\n\nOversee and advise on our AWS infrastructure, architecture, security, and scalability.\n\nSupport ongoing SOC 2 compliance and security best practices.\n\nAssist with technical troubleshooting and infrastructure-related issues.\n\nReview proposed technical solutions, integrations, and development decisions.\n\nIdentify opportunities to optimize infrastructure costs and performance.\n\nProvide guidance on AI integrations and emerging technologies when needed.\n\nIdeal Candidate:\n\nPrevious experience as a CTO, fractional CTO, or senior technology architect.\n\nExtensive hands-on experience with AWS.\n\nFamiliarity with SOC 2 compliance and cybersecurity best practices.\n\nExperience supporting SaaS platforms and custom web applications.\n\nStrong English communication skills.\n\nAbility to communicate complex technical concepts to non-technical stakeholders.\n\nExceptional reliability, responsiveness, and accountability.\n\nIndia-based candidates preferred.\n\nEngagement Structure:\n\nWe anticipate establishing a modest monthly retainer to ensure ongoing availability, with additional compensation for larger projects or more extensive technical support as needed.\n\nThis is not a full-time development position. We already have an established development team and are looking for a trusted, long-term technical partner who can provide senior-level oversight and hands-on assistance when necessary.\n\nTo Apply, Please Include:\n\nA summary of your relevant leadership and technical experience.\n\nYour experience with AWS and SOC 2 compliance.\n\nYour typical response times and availability during U.S. Eastern business hours.\n\nYour proposed monthly retainer and hourly rate for additional work.\n\nExamples of businesses you have supported in a similar capacity.",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": true,
+  "engagementDurationWeeks": 18,
+  "clientHasFinancialPrivacy": null
+}

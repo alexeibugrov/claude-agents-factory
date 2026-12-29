@@ -1,0 +1,73 @@
+{
+  "url": "https://www.upwork.com/jobs/~022136164912266055160",
+  "jobId": "2136164912266055160",
+  "title": "Start Up / Part-time - Senior Python & AWS Technical Lead – Architecture and Code Review",
+  "skills": [
+    "Python",
+    "Amazon Web Services",
+    "Software Architecture & Design"
+  ],
+  "source": "upwork.com",
+  "jobType": "HOURLY",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022136164912266055160",
+  "salaryMax": null,
+  "salaryMin": null,
+  "scrapedAt": "2026-12-24T18:24:02.559Z",
+  "changeType": "NEW",
+  "createTime": "2026-12-24T18:19:38.174Z",
+  "lastSeenAt": "2026-12-24T18:24:02.559Z",
+  "repostOfId": null,
+  "salaryType": "HOURLY",
+  "contentHash": "8d8cf40464f36d6ff4f9dd2b35b4603c9ed6be7ee510d9dd3a1a7c5494c96901",
+  "description": "Review Python code, application architecture and technical design.\nReview GitHub repositories, pull requests and coding practices.\nIdentify architectural weaknesses, security vulnerabilities, performance issues and technical debt.\nReview AWS infrastructure, configurations, deployments and cloud costs.\nEnsure proper implementation of authentication, authorization, tenant isolation and credential management.\nReview API integrations, OAuth implementations and third-party dependencies.\n\nOversee CI/CD practices and DEV, QA and future PROD environments.\nEnsure proper error handling, logging, monitoring and recovery mechanisms.\nGuide development teams on technical best practices.\nSupport SOC 2 readiness from a technical and infrastructure perspective.\nProvide hands-on technical assistance when necessary.\nProvide independent technical assessments and recommendations directly to management.\n\nExpectations\n----------------\nThis is primarily a technical oversight and advisory role, not a full-time development assignment.\nThe candidate must be capable of independently evaluating development work, identifying issues proactively and recommending practical solutions.\nClear communication, technical accountability and the ability to work collaboratively with existing development and QA teams are essential.\n\n\nEngagement Details\n------------------------\nFlexible, part-time hourly engagement.\nLong-term opportunity across multiple products.\nHours based on development activities and technical review requirements.\nNDA and intellectual property assignment agreements required.",
+  "firstSeenAt": "2026-12-24T18:24:02.559Z",
+  "publishTime": "2026-12-24T18:19:44.604Z",
+  "budgetAmount": null,
+  "clientRating": 0,
+  "clientCountry": "United States",
+  "enterpriseJob": null,
+  "personsToHire": 1,
+  "budgetCurrency": null,
+  "customJobScore": 1.5,
+  "engagementType": "FULL_TIME",
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "996364628025274386",
+      "name": "Python",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "996364628012691471",
+      "name": "Amazon Web Services",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626781382656000",
+      "name": "Software Architecture & Design",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": "Review Python code, application architecture and technical design.\nReview GitHub repositories, pull requests and coding practices.\nIdentify architectural weaknesses, security vulnerabilities, performance issues and technical debt.\nReview AWS infrastructure, configurations, deployments and cloud costs.\nEnsure proper implementation of authentication, authorization, tenant isolation and credential management.\nReview API integrations, OAuth implementations and third-party dependencies.\n\nOversee CI/CD practices and DEV, QA and future PROD environments.\nEnsure proper error handling, logging, monitoring and recovery mechanisms.\nGuide development teams on technical best practices.\nSupport SOC 2 readiness from a technical and infrastructure perspective.\nProvide hands-on technical assistance when necessary.\nProvide independent technical assessments and recommendations directly to management.\n\nExpectations\n----------------\nThis is primarily a technical oversight and advisory role, not a full-time development assignment.\nThe candidate must be capable of independently evaluating development work, identifying issues proactively and recommending practical solutions.\nClear communication, technical accountability and the ability to work collaboratively with existing development and QA teams are essential.\n\n\nEngagement Details\n------------------------\nFlexible, part-time hourly engagement.\nLong-term opportunity across multiple products.\nHours based on development activities and technical review requirements.\nNDA and intellectual property assignment agreements required.",
+  "experienceLevel": "ExpertLevel",
+  "hourlyBudgetMax": null,
+  "hourlyBudgetMin": null,
+  "totalApplicants": 0,
+  "clientTotalSpent": 315,
+  "repostDetectedAt": null,
+  "clientCountryCode": "USA",
+  "clientReviewCount": 0,
+  "sourcingTimestamp": null,
+  "engagementDuration": "More than 6 months",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "Review Python code, application architecture and technical design.\nReview GitHub repositories, pull requests and coding practices.\nIdentify architectural weaknesses, security vulnerabilities, performance issues and technical debt.\nReview AWS infrastructure, configurations, deployments and cloud costs.\nEnsure proper implementation of authentication, authorization, tenant isolation and credential management.\nReview API integrations, OAuth implementations and third-party dependencies.\n\nOversee CI/CD practices and DEV, QA and future PROD environments.\nEnsure proper error handling, logging, monitoring and recovery mechanisms.\nGuide development teams on technical best practices.\nSupport SOC 2 readiness from a technical and infrastructure perspective.\nProvide hands-on technical assistance when necessary.\nProvide independent technical assessments and recommendations directly to management.\n\nExpectations\n----------------\nThis is primarily a technical oversight and advisory role, not a full-time development assignment.\nThe candidate must be capable of independently evaluating development work, identifying issues proactively and recommending practical solutions.\nClear communication, technical accountability and the ability to work collaboratively with existing development and QA teams are essential.\n\n\nEngagement Details\n------------------------\nFlexible, part-time hourly engagement.\nLong-term opportunity across multiple products.\nHours based on development activities and technical review requirements.\nNDA and intellectual property assignment agreements required.",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": true,
+  "engagementDurationWeeks": 52,
+  "clientHasFinancialPrivacy": null
+}

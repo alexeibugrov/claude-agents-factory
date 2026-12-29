@@ -1,0 +1,94 @@
+{
+  "url": "https://www.upwork.com/jobs/~022135344927113439149",
+  "jobId": "2135344927113439149",
+  "title": "AWS Container Engineer (Contract)",
+  "skills": [
+    "Docker",
+    "DevOps",
+    "Amazon Web Services",
+    "AWS Lambda",
+    "CI/CD",
+    "Deployment Automation"
+  ],
+  "source": "upwork.com",
+  "jobType": "HOURLY",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022135344927113439149",
+  "salaryMax": null,
+  "salaryMin": null,
+  "scrapedAt": "2026-12-22T12:09:03.149Z",
+  "changeType": "NEW",
+  "createTime": "2026-12-22T12:01:18.451Z",
+  "lastSeenAt": "2026-12-22T12:09:03.149Z",
+  "repostOfId": null,
+  "salaryType": "HOURLY",
+  "contentHash": "b5636127bb2bb93b573e356f1bd842256c447f74b7fc01e546736b3f455ff733",
+  "description": "About the Project\nWe’re moving a web application from a Windows server to containers on AWS. The application has been rewritten as a React front end with a .NET 10 API on the back end, so it no longer needs Windows. We’re looking for an experienced AWS person to help us get it running on Linux containers, cleanly and securely.\n\nWhat You’ll Do\nContainerize our .NET 10 API with a Dockerfile and build the image.\nPush the image to Amazon ECR.\nSet up and run the container on AWS, using ECS with Fargate.\nConfigure an Application Load Balancer and a fixed public IP so the service has a stable address.\nSet up the networking, security groups and IAM permissions the service needs.\nConnect the container securely to our existing SQL database, which currently runs on a Windows server in AWS.\nHelp us size the container, starting small and adjusting based on real usage.\nSet up container health monitoring: load balancer health checks, automatic restarts, CloudWatch logs and metrics, and alarms that notify our team by email when something goes wrong.\n\nAbout Our Environment\nFront end: React.\nBack end: .NET 10 API.\nCurrent hosting: Windows server on AWS.\nDatabase: Currently on a Windows server in AWS. The container must be able to reach it for now. We plan to move the database later, so a clean, flexible setup is a plus.\n\nWhat We’re Looking For\nHands-on experience with AWS containers, especially ECS and Fargate.\nComfortable with Docker and Linux-based images.\nExperience with ECR, load balancers, VPC networking, security groups and IAM.\nFamiliarity with .NET applications in containers is a strong plus.\nExperience connecting containers to databases on existing servers.\nExperience with CloudWatch monitoring, health checks and alerting for containers.\nClear communication and the ability to document what you build.\n\nNice to Have\nExperience with CI/CD pipelines for container deployments.\nExperience with AWS database migrations.\nKnowledge of cost optimization on Fargate, including ARM and Graviton.\n\nHow to Apply\nSend us a short note about your AWS container experience and a rough estimate of how long this would take you.",
+  "firstSeenAt": "2026-12-22T12:09:03.149Z",
+  "publishTime": "2026-12-22T12:01:20.487Z",
+  "budgetAmount": null,
+  "clientRating": 4.91,
+  "clientCountry": "United States",
+  "enterpriseJob": null,
+  "personsToHire": 1,
+  "budgetCurrency": null,
+  "customJobScore": 3.97,
+  "engagementType": "FULL_TIME",
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "1031626732393185280",
+      "name": "Docker",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626731499798528",
+      "name": "DevOps",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "996364628012691471",
+      "name": "Amazon Web Services",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626718476484608",
+      "name": "AWS Lambda",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1110580518297522176",
+      "name": "CI/CD",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1110580494289326080",
+      "name": "Deployment Automation",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": "About the Project\nWe’re moving a web application from a Windows server to containers on AWS. The application has been rewritten as a React front end with a .NET 10 API on the back end, so it no longer needs Windows. We’re looking for an experienced AWS person to help us get it running on Linux containers, cleanly and securely.\n\nWhat You’ll Do\nContainerize our .NET 10 API with a Dockerfile and build the image.\nPush the image to Amazon ECR.\nSet up and run the container on AWS, using ECS with Fargate.\nConfigure an Application Load Balancer and a fixed public IP so the service has a stable address.\nSet up the networking, security groups and IAM permissions the service needs.\nConnect the container securely to our existing SQL database, which currently runs on a Windows server in AWS.\nHelp us size the container, starting small and adjusting based on real usage.\nSet up container health monitoring: load balancer health checks, automatic restarts, CloudWatch logs and metrics, and alarms that notify our team by email when something goes wrong.\n\nAbout Our Environment\nFront end: React.\nBack end: .NET 10 API.\nCurrent hosting: Windows server on AWS.\nDatabase: Currently on a Windows server in AWS. The container must be able to reach it for now. We plan to move the database later, so a clean, flexible setup is a plus.\n\nWhat We’re Looking For\nHands-on experience with AWS containers, especially ECS and Fargate.\nComfortable with Docker and Linux-based images.\nExperience with ECR, load balancers, VPC networking, security groups and IAM.\nFamiliarity with .NET applications in containers is a strong plus.\nExperience connecting containers to databases on existing servers.\nExperience with CloudWatch monitoring, health checks and alerting for containers.\nClear communication and the ability to document what you build.\n\nNice to Have\nExperience with CI/CD pipelines for container deployments.\nExperience with AWS database migrations.\nKnowledge of cost optimization on Fargate, including ARM and Graviton.\n\nHow to Apply\nSend us a short note about your AWS container experience and a rough estimate of how long this would take you.",
+  "experienceLevel": "IntermediateLevel",
+  "hourlyBudgetMax": null,
+  "hourlyBudgetMin": null,
+  "totalApplicants": 8,
+  "clientTotalSpent": 4236,
+  "repostDetectedAt": null,
+  "clientCountryCode": "USA",
+  "clientReviewCount": 43,
+  "sourcingTimestamp": null,
+  "engagementDuration": "More than 6 months",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "About the Project\nWe’re moving a web application from a Windows server to containers on AWS. The application has been rewritten as a React front end with a .NET 10 API on the back end, so it no longer needs Windows. We’re looking for an experienced AWS person to help us get it running on Linux containers, cleanly and securely.\n\nWhat You’ll Do\nContainerize our .NET 10 API with a Dockerfile and build the image.\nPush the image to Amazon ECR.\nSet up and run the container on AWS, using ECS with Fargate.\nConfigure an Application Load Balancer and a fixed public IP so the service has a stable address.\nSet up the networking, security groups and IAM permissions the service needs.\nConnect the container securely to our existing SQL database, which currently runs on a Windows server in AWS.\nHelp us size the container, starting small and adjusting based on real usage.\nSet up container health monitoring: load balancer health checks, automatic restarts, CloudWatch logs and metrics, and alarms that notify our team by email when something goes wrong.\n\nAbout Our Environment\nFront end: React.\nBack end: .NET 10 API.\nCurrent hosting: Windows server on AWS.\nDatabase: Currently on a Windows server in AWS. The container must be able to reach it for now. We plan to move the database later, so a clean, flexible setup is a plus.\n\nWhat We’re Looking For\nHands-on experience with AWS containers, especially ECS and Fargate.\nComfortable with Docker and Linux-based images.\nExperience with ECR, load balancers, VPC networking, security groups and IAM.\nFamiliarity with .NET applications in containers is a strong plus.\nExperience connecting containers to databases on existing servers.\nExperience with CloudWatch monitoring, health checks and alerting for containers.\nClear communication and the ability to document what you build.\n\nNice to Have\nExperience with CI/CD pipelines for container deployments.\nExperience with AWS database migrations.\nKnowledge of cost optimization on Fargate, including ARM and Graviton.\n\nHow to Apply\nSend us a short note about your AWS container experience and a rough estimate of how long this would take you.",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": true,
+  "engagementDurationWeeks": 52,
+  "clientHasFinancialPrivacy": null
+}

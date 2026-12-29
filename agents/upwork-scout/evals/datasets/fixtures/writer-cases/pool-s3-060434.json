@@ -1,0 +1,79 @@
+{
+  "url": "https://www.upwork.com/jobs/~022114033362478060434",
+  "jobId": "2114033362478060434",
+  "title": "AI Agent Developer for Technical Products",
+  "skills": [
+    "English",
+    "PHP",
+    "WordPress",
+    "Graphic Design"
+  ],
+  "source": "upwork.com",
+  "jobType": "HOURLY",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022114033362478060434",
+  "salaryMax": 40,
+  "salaryMin": 19,
+  "scrapedAt": "2026-10-24T16:51:48.074Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-24T16:36:45.575Z",
+  "lastSeenAt": "2026-10-24T16:51:48.074Z",
+  "repostOfId": null,
+  "salaryType": "HOURLY",
+  "contentHash": "e9c3ae048f842c8ca16da192bbdc906e0e5633339d2ab9d34592854c437a0196",
+  "description": "We need an AI Agent Developer to build a complex AI Agent built on Gemini that functions as a technical products Application Engineer. The agent will be trained using data sheets, manuals, tech notes and drawings stored on Cloudflare and integrated with QuickBooks, WooCommerce, Copper CRM, and the company Wordpress website. The solution should provide customer-facing outputs through a service desk avatar named Tim or Tina, delivering accurate responses based on prompts. The ideal freelancer should be able to design, develop, and implement this system, ensuring it supports efficient customer support and technical product assistance.",
+  "firstSeenAt": "2026-10-24T16:51:48.074Z",
+  "publishTime": "2026-10-24T16:37:39.719Z",
+  "budgetAmount": null,
+  "clientRating": 5,
+  "clientCountry": "United States",
+  "enterpriseJob": false,
+  "personsToHire": 1,
+  "budgetCurrency": null,
+  "customJobScore": 1.05,
+  "engagementType": "AS_NEEDED",
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "1031626735228534784",
+      "name": "English",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "996364628025274385",
+      "name": "PHP",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1052162208999198724",
+      "name": "WordPress",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626742929276928",
+      "name": "Graphic Design",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "experienceLevel": "IntermediateLevel",
+  "hourlyBudgetMax": 40,
+  "hourlyBudgetMin": 19,
+  "totalApplicants": 21,
+  "clientTotalSpent": 950,
+  "repostDetectedAt": null,
+  "clientCountryCode": "USA",
+  "clientReviewCount": 1,
+  "sourcingTimestamp": null,
+  "engagementDuration": "1 to 3 months",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "We need an AI Agent Developer to build a complex AI Agent built on Gemini that functions as a technical products Application Engineer. The agent will be trained using data sheets, manuals, tech notes and drawings stored on Cloudflare and integrated with QuickBooks, WooCommerce, Copper CRM, and the company Wordpress website. The solution should provide customer-facing outputs through a service desk avatar named Tim or Tina, delivering accurate responses based on prompts. The ideal freelancer should be able to design, develop, and implement this system, ensuring it supports efficient customer support and technical product assistance.",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": null,
+  "engagementDurationWeeks": 9,
+  "clientHasFinancialPrivacy": false
+}

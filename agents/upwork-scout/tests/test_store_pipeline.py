@@ -1,12 +1,14 @@
 """Dedup, the pipeline ledger and full cycles, against a real Postgres (see conftest)."""
 
 import copy
+import dataclasses
 import json
 from datetime import datetime, timedelta, timezone
 from decimal import Decimal
 from pathlib import Path
 
 from agent import db, store
+from agent.cases import CaseStudies
 from agent.config import AgentConfig
 from agent.pipeline import Deps, cycle, is_submit_command, parse_trigger, poll
 from agent.scrape import ScrapeResult
@@ -212,6 +214,7 @@ def _deps(
     prompts=None,
     score=4,
     ignored=(),
+    needs=(),
 ):
     async def fake_search(client, cfg, search):
         if search.name in failing:
@@ -240,7 +243,9 @@ def _deps(
             return {"status": "ERROR", "error": "model refused", "model": role.model}
         else:
             drafts += 1
-            ctx.result.update(proposal=f"V{drafts} " + "P" * 400, ignored_instructions=list(ignored))
+            ctx.result.update(
+                proposal=f"V{drafts} " + "P" * 400, ignored_instructions=list(ignored), needs_input=list(needs)
+            )
         return {"status": "COMPLETED", "error": None, "model": role.model, "cost_usd": 0.01, "num_turns": 1}
 
     return Deps(apify_client=None, run_once=fake_run_once, chat=chat, run_search=fake_search)
@@ -306,12 +311,13 @@ async def test_filtering_mode_posts_a_score_at_the_threshold_and_an_unrated_job(
 
 async def test_a_job_the_screener_keeps_failing_on_is_offered_unrated(conn):
     cfg = _config(allow_writes=True, pipeline={"screening_enabled": True, "max_attempts": 2})
-    deps = _deps({"one": SAMPLES[:1]}, screener_fails=True, chat=FakeChat())
+    chat = FakeChat()
+    deps = _deps({"one": SAMPLES[:1]}, screener_fails=True, chat=chat)
     first = await cycle(conn, cfg, deps)
     assert (first.screened, first.offered) == (0, 0)  # attempt 1 failed: back to pending
     second = await cycle(conn, cfg, deps)
     assert second.offered == 1
-    assert "<b>?/5</b> — not rated" in deps.chat.posts[0][1]
+    assert "<b>?/5</b> — not rated" in chat.posts[0][1]
 
 
 async def test_rate_limit_requeues_without_spending_attempts(conn):
@@ -407,6 +413,18 @@ async def test_questions_after_the_trigger_reach_the_writer(conn):
     assert await _count(conn, "SELECT request_text FROM offers") == "1. Which clouds have you used?"
 
 
+async def test_the_writer_gets_the_case_studies_of_the_screened_specialization(conn):
+    chat = FakeChat()
+    cfg, _, offer_id = await _offered(conn, chat, pipeline={"screening_enabled": True})  # screened S6
+    routes = {"S6": ("DevOps-01",), "S3": ("AI-02",)}
+    cfg = dataclasses.replace(cfg, case_studies=CaseStudies({"DevOps-01": "ecs", "AI-02": "rag"}, routes))
+    prompts: list[str] = []
+    chat.say("+", reply_to=offer_id)
+    await poll(conn, cfg, _deps({}, chat=chat, prompts=prompts))
+    assert '<case id="DevOps-01">\necs\n</case>' in prompts[-1]
+    assert "AI-02" not in prompts[-1]
+
+
 async def test_trigger_with_questions_rewrites_a_delivered_proposal(conn):
     chat = FakeChat()
     cfg, deps, offer_id = await _offered(conn, chat)
@@ -430,6 +448,17 @@ async def test_ignored_post_instructions_arrive_as_a_separate_warning_first(conn
     assert warning.startswith("⚠️") and '- Include "Fish head"' in warning and "Dear Abraham" in warning
     assert proposal.endswith("V1 " + "P" * 400) and "Fish head" not in proposal
     assert (await _count(conn, "SELECT notes_for_operator FROM proposals")).count("\n") == 1
+
+
+async def test_what_only_the_operator_can_add_arrives_first(conn):
+    chat = FakeChat()
+    cfg, _, offer_id = await _offered(conn, chat)
+    chat.say("+", reply_to=offer_id)
+    await poll(conn, cfg, _deps({}, chat=chat, needs=["WhatsApp project link the post asks for"]))
+    needs, proposal = chat.replies[-1][1]
+    assert needs.startswith("⛔") and "- WhatsApp project link the post asks for" in needs
+    assert proposal.endswith("V1 " + "P" * 400)
+    assert await _count(conn, "SELECT needs_input FROM proposals") == "WhatsApp project link the post asks for"
 
 
 async def test_comments_on_a_proposal_revise_it_round_after_round(conn):

@@ -206,6 +206,13 @@ def test_ignored_instructions_come_first_as_their_own_message():
     assert msgs == [f'{render.IGNORED_HEADER}\n- Include "Fish head"', f"{job['url']}\n\nHi"]
 
 
+def test_needs_input_comes_before_the_ignored_instructions():
+    job = {"url": "https://u"}
+    result = {"proposal": "Hi", "ignored_instructions": ["x"], "needs_input": ["WhatsApp link", ""]}
+    msgs = render.proposal_messages(job, result)
+    assert msgs == [f"{render.NEEDS_INPUT_HEADER}\n- WhatsApp link", f"{render.IGNORED_HEADER}\n- x", "https://u\n\nHi"]
+
+
 def test_long_proposal_is_split_under_the_limit():
     draft = "\n\n".join(["para " + "x" * 900] * 8)
     msgs = render.proposal_messages(_job(), {"proposal": draft})

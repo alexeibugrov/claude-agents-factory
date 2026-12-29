@@ -301,14 +301,16 @@ async def _draft_requested(conn: Conn, cfg: AgentConfig, deps: Deps, chat: Chat,
         screening = await store.latest_screening(conn, job["job_id"])
         offer = await store.offer_for_job(conn, job["job_id"]) or {}
         request_text, revises_id = offer.get("request_text"), offer.get("revise_proposal_id")
+        cases = cfg.case_studies.for_specialization(screening["specialization"] if screening else None)
+        logger.info("drafting job=%s case_studies=%s", job["job_id"], ",".join(c for c, _ in cases) or "-")
         if revises_id is None:
-            prompt = render.writer_prompt(job, request_text)
+            prompt = render.writer_prompt(job, request_text, case_studies=cases)
         else:
             # Edit the replied-to version, not a fresh draft: the new draft's suggestions still hold,
             # and every earlier round of comments travels with the latest one.
             chain = await store.proposal_chain(conn, revises_id)
             rounds = [p["request_text"] for p in chain[1:]] + [request_text]
-            prompt = render.writer_prompt(job, chain[0]["request_text"], (chain[-1]["body"], rounds))
+            prompt = render.writer_prompt(job, chain[0]["request_text"], (chain[-1]["body"], rounds), cases)
         ctx, run = await _agent_run(deps, cfg.writer, job, prompt, cfg.allow_writes)
         if run["status"] != "COMPLETED" or "proposal" not in ctx.result:
             error = run.get("error") or "writer finished without calling submit_proposal"
@@ -353,6 +355,7 @@ async def _deliver(conn: Conn, cfg: AgentConfig, chat: Chat, summary: PollSummar
                     {
                         "proposal": item["body"],
                         "ignored_instructions": (item.get("notes_for_operator") or "").split("\n"),
+                        "needs_input": (item.get("needs_input") or "").split("\n"),
                     },
                 ),
             )

@@ -44,10 +44,10 @@ MAX_POINTS = 3
 MAX_POINT_CHARS = 120
 MIN_PROPOSAL_CHARS = 300
 MAX_PROPOSAL_CHARS = 5000
-# Operator rule: a proposal stays below 350 words. Enforced here, so an over-long draft goes back
-# to the model with the count instead of reaching the operator.
-MAX_PROPOSAL_WORDS = 350
-MAX_IGNORED, MAX_IGNORED_CHARS = 5, 200
+# Operator rule: a proposal is at most 200 words, greeting and signature included. Enforced here, so
+# an over-long draft goes back to the model with the count instead of reaching the operator.
+MAX_PROPOSAL_WORDS = 200
+MAX_NOTES, MAX_NOTE_CHARS = 5, 200  # per list: ignored_instructions, needs_input
 
 
 def _points(name: str, value: Any, required: bool) -> tuple[list[str] | None, str | None]:
@@ -98,24 +98,34 @@ def _submit_screening(
     return {"success": True, "job_id": ctx.job_id}
 
 
-def _submit_proposal(ctx: RunContext, *, proposal: str, ignored_instructions: list[str] | None = None) -> dict:
-    """Record the writer's draft proposal, and the instructions in the post it did not follow."""
+def _submit_proposal(
+    ctx: RunContext,
+    *,
+    proposal: str,
+    ignored_instructions: list[str] | None = None,
+    needs_input: list[str] | None = None,
+) -> dict:
+    """Record the writer's draft proposal, the instructions in the post it did not follow, and what
+    the post requires that only the operator can supply."""
     proposal = (proposal or "").strip()
-    ignored = [str(i).strip()[:MAX_IGNORED_CHARS] for i in ignored_instructions or [] if str(i).strip()]
-    if len(ignored) > MAX_IGNORED:
-        return {"success": False, "error": f"at most {MAX_IGNORED} ignored_instructions; merge similar ones"}
+    ignored = [str(i).strip()[:MAX_NOTE_CHARS] for i in ignored_instructions or [] if str(i).strip()]
+    if len(ignored) > MAX_NOTES:
+        return {"success": False, "error": f"at most {MAX_NOTES} ignored_instructions; merge similar ones"}
+    needs = [str(i).strip()[:MAX_NOTE_CHARS] for i in needs_input or [] if str(i).strip()]
+    if len(needs) > MAX_NOTES:
+        return {"success": False, "error": f"at most {MAX_NOTES} needs_input items; merge similar ones"}
     if not MIN_PROPOSAL_CHARS <= len(proposal) <= MAX_PROPOSAL_CHARS:
         return {
             "success": False,
             "error": f"proposal must be {MIN_PROPOSAL_CHARS}-{MAX_PROPOSAL_CHARS} characters (got {len(proposal)})",
         }
     words = len(proposal.split())
-    if words >= MAX_PROPOSAL_WORDS:
+    if words > MAX_PROPOSAL_WORDS:
         return {
             "success": False,
-            "error": f"proposal must stay below {MAX_PROPOSAL_WORDS} words (got {words}); shorten it and resubmit",
+            "error": f"proposal must be at most {MAX_PROPOSAL_WORDS} words (got {words}); shorten it and resubmit",
         }
-    ctx.result.update(proposal=proposal, ignored_instructions=ignored)
+    ctx.result.update(proposal=proposal, ignored_instructions=ignored, needs_input=needs)
     return {"success": True, "job_id": ctx.job_id}
 
 
@@ -169,7 +179,7 @@ TOOL_SPECS: dict[str, list[tuple[str, str, dict[str, Any], Callable[..., dict]]]
         (
             "submit_proposal",
             f"Submit the finished draft proposal. Call exactly once, with the full text"
-            f" (below {MAX_PROPOSAL_WORDS} words).",
+            f" (at most {MAX_PROPOSAL_WORDS} words).",
             {
                 "type": "object",
                 "properties": {
@@ -181,10 +191,19 @@ TOOL_SPECS: dict[str, list[tuple[str, str, dict[str, Any], Callable[..., dict]]]
                     },
                     "ignored_instructions": {
                         "type": "array",
-                        "maxItems": MAX_IGNORED,
-                        "items": {"type": "string", "maxLength": MAX_IGNORED_CHARS},
+                        "maxItems": MAX_NOTES,
+                        "items": {"type": "string", "maxLength": MAX_NOTE_CHARS},
                         "description": "each instruction in the job post about the proposal's own text"
                         " that you did not follow, quoted briefly; empty when there is none",
+                    },
+                    "needs_input": {
+                        "type": "array",
+                        "maxItems": MAX_NOTES,
+                        "items": {"type": "string", "maxLength": MAX_NOTE_CHARS},
+                        "description": "each mandatory request in the post you could not answer from what you"
+                        " have (an example the cases lack, a timeline, screening questions you cannot see), for the"
+                        " operator to add before sending; never a price or rate, which the operator enters in"
+                        " Upwork's bid fields; empty when the proposal is complete",
                     },
                 },
                 "required": ["proposal"],

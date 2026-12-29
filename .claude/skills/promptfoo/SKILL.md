@@ -68,3 +68,21 @@ None. Promptfoo has no linter here; validate a generated config with `promptfoo 
 4. **`promptfoo export eval <id>` reads the database**, so it returns the latest saved ratings and
    comments. Put run provenance in the config's `metadata`; it comes back in every export.
 5. **The viewer holds port 15500.** Stop any instance you started before handing back to the operator.
+
+## A model judge beside human review
+
+1. **Use a `python` assertion, not `llm-rubric`, when the judge must run on subscription auth.**
+   Promptfoo's model-graded asserts default to an API-key provider; a `file://judge.py` assertion
+   whose async `get_assert(output, context)` calls the Agent SDK runs on the subscription.
+   `context["metadata"]` carries the provider's metadata (the raw output, ids), `context["vars"]`
+   the test vars, and the assertion's `config` comes through as `context["config"]`.
+2. **`weight: 0` makes it metrics-only.** Promptfoo forces a weight-0 assertion to pass, so it never
+   overrides the pending-review marker or a human verdict, but its returned `namedScores` still
+   land as per-eval averages in the viewer. Return the key as `namedScores` (camelCase).
+3. **The `reason` is stored when the eval runs.** Changing its format changes only later evals; an
+   existing eval keeps the text it was graded with.
+4. **Name per-draft files by the provider's run id, not the case id.** With `--repeat`, several
+   drafts of one case are graded concurrently and a case-named file is overwritten.
+5. **No assertion timeout applies to Python assertions,** so the judge needs its own
+   (`asyncio.timeout`), and a failed SDK session (`ClaudeSDKError`) must be caught and retried, or
+   the whole test row turns into an ERROR.

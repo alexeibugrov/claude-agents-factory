@@ -1,0 +1,219 @@
+# The writer with case studies: 15 live jobs scored 4-5 and 15 screened jobs across S1-S7.
+# metadata.specialization is the screener's verdict, on which the provider routes the case studies.
+dataset:
+  id: writer-cases
+  version: 1
+  split: tuning
+  description: Live top jobs and screened AI jobs, for the writer with portfolio case studies.
+cases:
+- id: live-s3-876778
+  job_file: fixtures/writer-cases/live-s3-876778.json
+  metadata:
+    title: AWS Bedrock Integrations Specialist
+    specialization: S3
+    score: 4
+    source: live
+- id: live-s6-439149
+  job_file: fixtures/writer-cases/live-s6-439149.json
+  metadata:
+    title: AWS Container Engineer (Contract)
+    specialization: S6
+    score: 5
+    source: live
+- id: live-s6-222526
+  job_file: fixtures/writer-cases/live-s6-222526.json
+  metadata:
+    title: Azure Architect for Cloud Services
+    specialization: S6
+    score: 4
+    source: live
+- id: live-s6-804304
+  job_file: fixtures/writer-cases/live-s6-804304.json
+  metadata:
+    title: Senior DevOps Engineer – AWS Infrastructure Audit & Cost Optimization
+    specialization: S6
+    score: 5
+    source: live
+- id: live-s1-099068
+  job_file: fixtures/writer-cases/live-s1-099068.json
+  metadata:
+    title: Principal Microsoft Azure Architect for Cloud and .NET Architecture
+    specialization: S1
+    score: 4
+    source: live
+- id: live-s1-832124
+  job_file: fixtures/writer-cases/live-s1-832124.json
+  metadata:
+    title: Principal Software Engineer for an Independent Portal Launch Review
+    specialization: S1
+    score: 4
+    source: live
+- id: live-s1-870405
+  job_file: fixtures/writer-cases/live-s1-870405.json
+  metadata:
+    title: Lead AI Solution Architect for Enterprise Claude and OpenAI Projects
+    specialization: S1
+    score: 4
+    source: live
+- id: live-s3-392709
+  job_file: fixtures/writer-cases/live-s3-392709.json
+  metadata:
+    title: Consultation / Tech Lead - Knowledge Wiki / Graph RAG
+    specialization: S3
+    score: 4
+    source: live
+- id: live-s1-899247
+  job_file: fixtures/writer-cases/live-s1-899247.json
+  metadata:
+    title: Fractional CTO / AWS & Security Advisor – Ongoing Monthly Retainer (India Preferred)
+    specialization: S1
+    score: 4
+    source: live
+- id: live-s6-233605
+  job_file: fixtures/writer-cases/live-s6-233605.json
+  metadata:
+    title: GCP SaaS Saudi Arabia
+    specialization: S6
+    score: 4
+    source: live
+- id: live-s1-055160
+  job_file: fixtures/writer-cases/live-s1-055160.json
+  metadata:
+    title: Start Up / Part-time - Senior Python & AWS Technical Lead – Architecture and Code Review
+    specialization: S1
+    score: 4
+    source: live
+- id: live-s1-918057
+  job_file: fixtures/writer-cases/live-s1-918057.json
+  metadata:
+    title: Senior Linux & Cloud Security Administrator
+    specialization: S1
+    score: 4
+    source: live
+- id: live-s3-128764
+  job_file: fixtures/writer-cases/live-s3-128764.json
+  metadata:
+    title: AWS AI Integration Specialist Needed
+    specialization: S3
+    score: 4
+    source: live
+- id: live-s1-485923
+  job_file: fixtures/writer-cases/live-s1-485923.json
+  metadata:
+    title: Senior AI Platform Architect | Vendor-Independent Multi-LLM Orchestration & Security
+    specialization: S1
+    score: 4
+    source: live
+- id: live-s1-801541
+  job_file: fixtures/writer-cases/live-s1-801541.json
+  metadata:
+    title: DevOps Consultancy – Infrastructure Planning & Setup
+    specialization: S1
+    score: 4
+    source: live
+- id: pool-s1-135957
+  job_file: fixtures/writer-cases/pool-s1-135957.json
+  metadata:
+    title: AI-based SaaS Platform Cofounder & Fractional CTO
+    specialization: S1
+    score: 4
+    source: pool
+- id: pool-s1-171996
+  job_file: fixtures/writer-cases/pool-s1-171996.json
+  metadata:
+    title: AI Architect required for Multi-Agent Workflow, Tenant Isolation & Cost Optimization
+    specialization: S1
+    score: 4
+    source: pool
+- id: pool-s3-468202
+  job_file: fixtures/writer-cases/pool-s3-468202.json
+  metadata:
+    title: MCP Server Developer to Connect Claude to Our Supabase and Notion Data
+    specialization: S3
+    score: 4
+    source: pool
+- id: pool-s1-418219
+  job_file: fixtures/writer-cases/pool-s1-418219.json
+  metadata:
+    title: Aveline System Future Development
+    specialization: S1
+    score: 4
+    source: pool
+- id: pool-s3-220949
+  job_file: fixtures/writer-cases/pool-s3-220949.json
+  metadata:
+    title: Mid-Level AWS Engineer for Bedrock
+    specialization: S3
+    score: 4
+    source: pool
+- id: pool-s4-846379
+  job_file: fixtures/writer-cases/pool-s4-846379.json
+  metadata:
+    title: AWS Developer Needed for Amazon Bedrock Integration
+    specialization: S4
+    score: 4
+    source: pool
+- id: pool-s3-568564
+  job_file: fixtures/writer-cases/pool-s3-568564.json
+  metadata:
+    title: Claude Architect (freelance, remote, full-time hours)
+    specialization: S3
+    score: 4
+    source: pool
+- id: pool-s2-845881
+  job_file: fixtures/writer-cases/pool-s2-845881.json
+  metadata:
+    title: Ai, Automation & Integration Specialist for Digital Marketing Agency
+    specialization: S2
+    score: 3
+    source: pool
+- id: pool-s2-395666
+  job_file: fixtures/writer-cases/pool-s2-395666.json
+  metadata:
+    title: 'AI & Workflow Automation Specialist: Data Extraction, Automated PDF Schedules & WhatsApp Query
+      Bot'
+    specialization: S2
+    score: 3
+    source: pool
+- id: pool-s4-096555
+  job_file: fixtures/writer-cases/pool-s4-096555.json
+  metadata:
+    title: AI Full-Stack Engineer Needed to Diagnose and Resolve Duplicate AI Job Processing
+    specialization: S4
+    score: 3
+    source: pool
+- id: pool-s3-060434
+  job_file: fixtures/writer-cases/pool-s3-060434.json
+  metadata:
+    title: AI Agent Developer for Technical Products
+    specialization: S3
+    score: 3
+    source: pool
+- id: pool-s2-166428
+  job_file: fixtures/writer-cases/pool-s2-166428.json
+  metadata:
+    title: Build Technical Containers for Email-Native RFP Platform
+    specialization: S2
+    score: 3
+    source: pool
+- id: pool-s7-623851
+  job_file: fixtures/writer-cases/pool-s7-623851.json
+  metadata:
+    title: Python/Flask Developer for AI Platform Security & SaaS Development
+    specialization: S7
+    score: 3
+    source: pool
+- id: pool-s5-091129
+  job_file: fixtures/writer-cases/pool-s5-091129.json
+  metadata:
+    title: Senior TypeScript + AWS Engineer
+    specialization: S5
+    score: 3
+    source: pool
+- id: pool-s2-365525
+  job_file: fixtures/writer-cases/pool-s2-365525.json
+  metadata:
+    title: AI Agent Developer Needed
+    specialization: S2
+    score: 3
+    source: pool

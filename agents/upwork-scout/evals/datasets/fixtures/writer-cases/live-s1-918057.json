@@ -1,0 +1,80 @@
+{
+  "url": "https://www.upwork.com/jobs/~022136478212312918057",
+  "jobId": "2136478212312918057",
+  "title": "Senior Linux & Cloud Security Administrator",
+  "skills": [
+    "CentOS",
+    "Linux System Administration",
+    "Network Security",
+    "Network Administration"
+  ],
+  "source": "upwork.com",
+  "jobType": "HOURLY",
+  "premium": null,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022136478212312918057",
+  "salaryMax": 60,
+  "salaryMin": 28,
+  "scrapedAt": "2026-12-25T15:09:02.875Z",
+  "changeType": "NEW",
+  "createTime": "2026-12-25T15:04:34.714Z",
+  "lastSeenAt": "2026-12-25T15:09:02.875Z",
+  "repostOfId": null,
+  "salaryType": "HOURLY",
+  "contentHash": "5aa78ba694cf6260d1a37b2089ab381b6573ab9ede5bd9d8e1b114491f70bd94",
+  "description": "Seeking an experienced Senior Linux & Cloud Security Administrator for a short remote consultancy to independently assess a secure, offline software-testing environment. The goal is to evaluate whether a Linux environment can block unauthorized external communication, allow only approved local test services, and provide independently verifiable evidence of isolation and safe operation. Phase 1 (3–5 hours) includes comparing managed Linux, an offline host/VM, and disposable AWS Linux, recommending a suitable environment, identifying limitations, proposing security controls and verification procedures, and estimating configuration and testing costs. No production access, application source, credentials, or live testing is required. Please share relevant experience, an anonymized example of comparable work, your approach to verifying isolation and evidence integrity, availability, and proposed fixed fee or capped hourly rate.",
+  "firstSeenAt": "2026-12-25T15:09:02.875Z",
+  "publishTime": "2026-12-25T15:04:36.963Z",
+  "budgetAmount": null,
+  "clientRating": null,
+  "clientCountry": null,
+  "enterpriseJob": null,
+  "personsToHire": null,
+  "budgetCurrency": null,
+  "customJobScore": null,
+  "engagementType": "PART_TIME",
+  "salaryCurrency": null,
+  "skillsDetailed": [
+    {
+      "uid": "1031626723388014592",
+      "name": "CentOS",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626754589442048",
+      "name": "Linux System Administration",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626762466344960",
+      "name": "Network Security",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626762348904448",
+      "name": "Network Administration",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": "Seeking an experienced Senior Linux &amp; Cloud Security Administrator for a short remote consultancy to independently assess a secure, offline software-testing environment. The goal is to evaluate whether a Linux environment can block unauthorized external communication, allow only approved local test services, and provide independently verifiable evidence of isolation and safe operation. Phase 1 (3–5 hours) includes comparing managed Linux, an offline host/VM, and disposable AWS Linux, recommending a suitable environment, identifying limitations, proposing security controls and verification procedures, and estimating configuration and testing costs. No production access, application source, credentials, or live testing is required. Please share relevant experience, an anonymized example of comparable work, your approach to verifying isolation and evidence integrity, availability, and proposed fixed fee or capped hourly rate.",
+  "experienceLevel": "ExpertLevel",
+  "hourlyBudgetMax": 60,
+  "hourlyBudgetMin": 28,
+  "totalApplicants": null,
+  "clientTotalSpent": null,
+  "repostDetectedAt": null,
+  "clientCountryCode": null,
+  "clientReviewCount": null,
+  "sourcingTimestamp": null,
+  "engagementDuration": "Less than 1 month",
+  "clientSpentCurrency": null,
+  "descriptionMarkdown": "Seeking an experienced Senior Linux & Cloud Security Administrator for a short remote consultancy to independently assess a secure, offline software-testing environment. The goal is to evaluate whether a Linux environment can block unauthorized external communication, allow only approved local test services, and provide independently verifiable evidence of isolation and safe operation. Phase 1 (3–5 hours) includes comparing managed Linux, an offline host/VM, and disposable AWS Linux, recommending a suitable environment, identifying limitations, proposing security controls and verification procedures, and estimating configuration and testing costs. No production access, application source, credentials, or live testing is required. Please share relevant experience, an anonymized example of comparable work, your approach to verifying isolation and evidence integrity, availability, and proposed fixed fee or capped hourly rate.",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": null,
+  "engagementDurationWeeks": 3,
+  "clientHasFinancialPrivacy": null
+}

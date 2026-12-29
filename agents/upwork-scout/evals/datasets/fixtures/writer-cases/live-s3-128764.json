@@ -1,0 +1,87 @@
+{
+  "url": "https://www.upwork.com/jobs/~022136550535746128764",
+  "jobId": "2136550535746128764",
+  "title": "AWS AI Integration Specialist Needed",
+  "skills": [
+    "Amazon Web Services",
+    "AWS Lambda",
+    "n8n",
+    "AI Automation",
+    "Claude API"
+  ],
+  "source": "upwork.com",
+  "jobType": "HOURLY",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022136550535746128764",
+  "salaryMax": 122,
+  "salaryMin": 22,
+  "scrapedAt": "2026-12-25T19:54:02.455Z",
+  "changeType": "NEW",
+  "createTime": "2026-12-25T19:51:57.914Z",
+  "lastSeenAt": "2026-12-25T19:54:02.455Z",
+  "repostOfId": null,
+  "salaryType": "HOURLY",
+  "contentHash": "55151e66333144e31d98bfe449b6819ba3c61434527ad47c71a3e4a3ae3150a6",
+  "description": "We need a specialist to integrate Claude Opus 5.6 into our existing AWS environment and automate workflows for a large-scale AI project. The work includes setting up the integration, improving system performance, and ensuring reliable operation across multiple AWS services. You should be able to evaluate current infrastructure, recommend improvements, and implement solutions that support efficient AI-driven workflows. Experience with large-scale AI projects and workflow automation is important for this role.",
+  "firstSeenAt": "2026-12-25T19:54:02.455Z",
+  "publishTime": "2026-12-25T19:52:02.082Z",
+  "budgetAmount": null,
+  "clientRating": null,
+  "clientCountry": "Germany",
+  "enterpriseJob": null,
+  "personsToHire": 1,
+  "budgetCurrency": null,
+  "customJobScore": 0,
+  "engagementType": "PART_TIME",
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "996364628012691471",
+      "name": "Amazon Web Services",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626718476484608",
+      "name": "AWS Lambda",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1733104400597401607",
+      "name": "n8n",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "2098024691122032640",
+      "name": "AI Automation",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "2089297976384741376",
+      "name": "Claude API",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": "We need a specialist to integrate Claude Opus 5.6 into our existing AWS environment and automate workflows for a large-scale AI project. The work includes setting up the integration, improving system performance, and ensuring reliable operation across multiple AWS services. You should be able to evaluate current infrastructure, recommend improvements, and implement solutions that support efficient AI-driven workflows. Experience with large-scale AI projects and workflow automation is important for this role.",
+  "experienceLevel": "IntermediateLevel",
+  "hourlyBudgetMax": 122,
+  "hourlyBudgetMin": 22,
+  "totalApplicants": null,
+  "clientTotalSpent": 0,
+  "repostDetectedAt": null,
+  "clientCountryCode": "DEU",
+  "clientReviewCount": 0,
+  "sourcingTimestamp": null,
+  "engagementDuration": "1 to 3 months",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "We need a specialist to integrate Claude Opus 5.6 into our existing AWS environment and automate workflows for a large-scale AI project. The work includes setting up the integration, improving system performance, and ensuring reliable operation across multiple AWS services. You should be able to evaluate current infrastructure, recommend improvements, and implement solutions that support efficient AI-driven workflows. Experience with large-scale AI projects and workflow automation is important for this role.",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": false,
+  "engagementDurationWeeks": 9,
+  "clientHasFinancialPrivacy": null
+}

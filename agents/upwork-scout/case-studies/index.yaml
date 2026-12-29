@@ -1,0 +1,10 @@
+# The writer's routing table: the case studies (<id>/case.md) added to its prompt for the job's
+# screened specialization. An empty list, or an unscreened job, gets none.
+specializations:
+  S1: [AI-01, DevOps-01, DevOps-02, DevOps-03]           # consulting and advisory
+  S2: [AI-02, AI-03A, AI-03B, AI-03C, AI-04A, AI-04B, AI-04D]  # AI apps, agents, automations
+  S3: [AI-02, AI-02B, AI-03A, AI-04A, AI-05A, AI-05B, AI-05C]  # enterprise AI integration
+  S4: [AI-01, AI-02B, AI-03B, AI-04C, AI-04D]           # production AI engineering
+  S5: []                                                 # AI-native SDLC: no case yet
+  S6: [DevOps-01, DevOps-02, DevOps-03, AI-04C]         # cloud and DevOps
+  S7: [AI-01, AI-02B, DevOps-01]                         # AI security and compliance

@@ -24,7 +24,8 @@ from evals.common import (
     rel,
 )
 from evals.editor import check_submission, user_message
-from evals.experiment import build_config, manifest
+from evals import judge
+from evals.experiment import _judge_manifest, build_config, manifest
 from evals.review import APPROVED, ERROR, REJECTED, UNREVIEWED, case_record, review_of
 
 SMOKE = EVALS_DIR / "datasets" / "smoke.yaml"
@@ -35,7 +36,7 @@ def test_smoke_dataset_loads_and_is_labelled():
     assert ds.split == "smoke"
     assert [c.id for c in ds.cases] == ["smoke-ai-agent-hourly", "smoke-terraform-fixed", "smoke-rag-questions"]
     assert all(c.job["_smoke_fixture"].startswith("SYNTHETIC") for c in ds.cases)
-    assert ds.cases[2].operator_instructions.startswith("1. Which Azure")
+    assert (ds.cases[2].operator_instructions or "").startswith("1. Which Azure")
 
 
 def _write(tmp_path: Path, body: str) -> Path:
@@ -85,7 +86,9 @@ def test_add_records_drops_personal_data(tmp_path):
 @pytest.mark.parametrize("role", ["writer", "screener"])
 def test_prompt_identity_matches_production(role):
     """ABOUT ME is part of the identity: the eval's sha is the one production stores."""
-    text, about_me = live_prompt(role).read_text(), live_about_me().read_text()
+    about_me_path = live_about_me(role)
+    assert about_me_path is not None
+    text, about_me = live_prompt(role).read_text(), about_me_path.read_text()
     assert prompt_sha(text, about_me) == getattr(AgentConfig.load(AGENT_CONFIG), role).prompt_sha
     assert prompt_problems(text) == [] and prompt_problems(about_me) == []
 
@@ -116,7 +119,7 @@ def test_generated_config_runs_the_prompt_verbatim_and_marks_review_pending():
     assert "Awaiting human review" in cfg["defaultTest"]["assert"][0]["value"]
     assert [t["vars"]["case_id"] for t in cfg["tests"]] == [c.id for c in ds.cases]
     assert json.loads(cfg["tests"][0]["metadata"]["job_record"])["jobId"] == "smoke-0001"
-    assert set(cfg["tests"][0]["vars"]) == {"case_id", "job", "operator_instructions"}
+    assert set(cfg["tests"][0]["vars"]) == {"case_id", "job", "operator_instructions", "case_studies"}
 
 
 def _js(expression: str, output: str) -> bool:
@@ -408,3 +411,67 @@ def test_historical_dataset_is_diverse_and_new():
     others = [datasets.load(EVALS_DIR / "datasets" / n) for n in ("tuning.yaml", "validation.yaml", "screener.yaml")]
     assert not {c.job["jobId"] for c in ds.cases} & {c.job["jobId"] for o in others for c in o.cases}
     assert len({c.metadata["outcome"] for c in ds.cases}) >= 3 and len({c.metadata["search"] for c in ds.cases}) >= 3
+
+
+def _judge_replies(opening=3, buyer="SHORTLIST", score=3, req="met", claims=(), fit="plausible", words=4):
+    a = {"case_id": "c1", "mode": "preview", "opening": opening, "decision": judge.PREVIEW_DECISION[opening]}
+    b = {
+        "case_id": "c1",
+        "mode": "full",
+        "buyer_decision": buyer,
+        "scores": {k: {"score": score} for k in judge.WEIGHTS if k != "opening"},
+        "requirements": [{"status": req}],
+        "claim_issues": [{"status": s} for s in claims],
+        "fit": fit,
+        "words": words,
+        "effective_limit": 200,
+        "review_note": None,
+    }
+    return a, b
+
+
+def test_judge_scores_and_audits_like_the_reference_helper():
+    preview, full = judge.inputs("c1", "post", "Hi Ana, one two", None, chars=5, limit=200)
+    assert preview["preview"] == "Hi An" and full["words"] == 4 and full["screening"] is None
+    a, b = _judge_replies(opening=4, score=4)
+    judge.check_preview(a)
+    judge.check_full(b, full)
+    s = judge.score(preview, full, a, b)
+    assert (s["score"], s["audit"], s["strong_candidate"]) == (100, "CLEAR", True)
+    a, b = _judge_replies(score=2, req="missing", claims=("unverified",))
+    s = judge.score(preview, full, a, b)
+    assert s["score"] == 55 and s["audit"] == "BLOCK" and s["blockers"] == ["incomplete_application"]
+    assert s["review"] == ["unverified_claim"] and not s["strong_candidate"]
+
+
+def test_judge_rejects_inconsistent_replies():
+    preview, full = judge.inputs("c1", "post", "one two three four", None, chars=200, limit=200)
+    a, b = _judge_replies()
+    with pytest.raises(judge.JudgeError):
+        judge.check_preview({**a, "decision": "SKIP"})
+    with pytest.raises(judge.JudgeError):
+        judge.check_full({**b, "words": 5}, full)
+
+
+def test_judge_rides_beside_the_human_review_without_deciding_it():
+    ds = datasets.load(SMOKE)
+    text = live_prompt().read_text()
+    m = manifest("r1", live_prompt(), text, ds, cache=False)
+    m["judge"] = None
+    assert len(build_config(m, text, ds, 1)["defaultTest"]["assert"]) == 1
+    m["judge"] = _judge_manifest("r1")
+    review, judged = build_config(m, text, ds, 1)["defaultTest"]["assert"]
+    assert "Awaiting human review" in review["value"]
+    assert (judged["type"], judged["weight"]) == ("python", 0)
+    assert Path(judged["config"]["judge"]["prompt_file"]).is_file()
+
+
+def test_judge_tells_items_handed_to_the_operator_from_skipped_ones():
+    preview, full = judge.inputs("c1", "post", "one two three four", None, 200, 200, ["WhatsApp project link"])
+    assert full["needs_input"] == ["WhatsApp project link"] and "needs_input" not in preview
+    a, b = _judge_replies(req="pending")
+    judge.check_full(b, full)
+    s = judge.score(preview, full, a, b)
+    assert s["audit"] == "REVIEW" and s["review"] == ["operator_input_pending"]
+    a, b = _judge_replies(req="missing")
+    assert judge.score(preview, full, a, b)["blockers"] == ["incomplete_application"]

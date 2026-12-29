@@ -1,0 +1,72 @@
+{
+  "url": "https://www.upwork.com/jobs/~022114041681966166428",
+  "jobId": "2114041681966166428",
+  "title": "Build Technical Containers for Email-Native RFP Platform",
+  "skills": [
+    "Agile Software Development",
+    "Web Development",
+    "JavaScript"
+  ],
+  "source": "upwork.com",
+  "jobType": "HOURLY",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022114041681966166428",
+  "salaryMax": null,
+  "salaryMin": null,
+  "scrapedAt": "2026-10-24T17:22:15.096Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-24T17:09:49.040Z",
+  "lastSeenAt": "2026-10-24T17:22:15.096Z",
+  "repostOfId": null,
+  "salaryType": "HOURLY",
+  "contentHash": "52db53623ec6fb6881e9f714211bbd5cf90b5063e017714b5d71542bbaa2071f",
+  "description": "Build reliable agentic workflows and ai technical containers for an ai agent for supply chain. email-native indirect/MRO RFP ai agent platform. The work includes supporting prompt-driven workflows, approvals in Teams or Slack, Excel import/export, and a secure, scalable architecture. I will provide domain expertise and prompts; you should focus on building the technical foundation. Hard guardrails: no award, commit, or sign. The ideal freelancer can translate requirements into dependable containerized components and help create a stable platform for ongoing development.",
+  "firstSeenAt": "2026-10-24T17:22:15.096Z",
+  "publishTime": "2026-10-24T17:09:54.056Z",
+  "budgetAmount": null,
+  "clientRating": 4.76,
+  "clientCountry": "United States",
+  "enterpriseJob": false,
+  "personsToHire": 1,
+  "budgetCurrency": null,
+  "customJobScore": 3.93,
+  "engagementType": "PART_TIME",
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "1031626711035789312",
+      "name": "Agile Software Development",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626795211276288",
+      "name": "Web Development",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "996364628025274383",
+      "name": "JavaScript",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "experienceLevel": "IntermediateLevel",
+  "hourlyBudgetMax": null,
+  "hourlyBudgetMin": null,
+  "totalApplicants": 40,
+  "clientTotalSpent": 2400.83,
+  "repostDetectedAt": null,
+  "clientCountryCode": "USA",
+  "clientReviewCount": 10,
+  "sourcingTimestamp": null,
+  "engagementDuration": "1 to 3 months",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "Build reliable agentic workflows and ai technical containers for an ai agent for supply chain. email-native indirect/MRO RFP ai agent platform. The work includes supporting prompt-driven workflows, approvals in Teams or Slack, Excel import/export, and a secure, scalable architecture. I will provide domain expertise and prompts; you should focus on building the technical foundation. Hard guardrails: no award, commit, or sign. The ideal freelancer can translate requirements into dependable containerized components and help create a stable platform for ongoing development.",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": true,
+  "engagementDurationWeeks": 9,
+  "clientHasFinancialPrivacy": false
+}

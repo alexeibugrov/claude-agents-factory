@@ -1,0 +1,191 @@
+{
+  "url": "https://www.upwork.com/jobs/~022114410351219418219",
+  "jobId": "2114410351219418219",
+  "title": "Aveline System Future Development",
+  "skills": [
+    "AI Agent Development",
+    "Agentic Workflows",
+    "Solution Architecture",
+    "Generative AI",
+    "Large Language Model",
+    "Retrieval Augmented Generation",
+    "LangChain",
+    "Azure OpenAI Service",
+    "Python",
+    "TypeScript",
+    "Amazon Web Services",
+    "AI Consulting",
+    "AI Voice Agent Development",
+    "OpenAI API",
+    "Claude",
+    "Microsoft Azure",
+    "AI Strategy",
+    "Software Architecture",
+    "LangGraph",
+    "Enterprise Architecture"
+  ],
+  "source": "upwork.com",
+  "jobType": "HOURLY",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022114410351219418219",
+  "salaryMax": null,
+  "salaryMin": null,
+  "scrapedAt": "2026-10-25T17:52:43.035Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-25T17:34:46.651Z",
+  "lastSeenAt": "2026-10-25T17:52:43.035Z",
+  "repostOfId": null,
+  "salaryType": "HOURLY",
+  "contentHash": "49eae75b037d1fe0c7ec8f7995f90cbc6197517c0f88885aa380018b02b88289",
+  "description": "Hello Sarosh,\n\nI am Managing Partner of Sarasota Ventures, a US-based healthcare and life-sciences research consultancy.\n\nOver the past year, we have developed Aveline, an AI-enabled research and analytical capability that is now integrated into much of our work, from research design and evidence synthesis through to strategic reporting and international collaboration.\n\nAveline is already delivering substantial value. Our next challenge is to make the system more scalable, persistent, and collaborative, while reducing the amount of senior management time required to supervise its operations.\n\nWe are also developing relationships with international research agencies, including a prospective partnership that makes secure multi-user collaboration and the protection of each party's intellectual property an immediate priority.\n\nWe are seeking an experienced, independent AI systems architect to help us evaluate our options and develop a practical implementation roadmap.\n\nWe are not necessarily looking to build a new software platform. Indeed, one of our principal questions is how much can be accomplished using existing OpenAI capabilities and connected infrastructure before considering custom development. Are you comfortable engaging on that basis?\n\nPeter Simpson",
+  "firstSeenAt": "2026-10-25T17:52:43.035Z",
+  "publishTime": "2026-10-25T17:35:00.972Z",
+  "budgetAmount": null,
+  "clientRating": 4.85,
+  "clientCountry": "United States",
+  "enterpriseJob": false,
+  "personsToHire": 0,
+  "budgetCurrency": null,
+  "customJobScore": 3.41,
+  "engagementType": "PART_TIME",
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "1691099314245873665",
+      "name": "AI Agent Development",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "2098024707114913792",
+      "name": "Agentic Workflows",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626781638508544",
+      "name": "Solution Architecture",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1631308909400477696",
+      "name": "Generative AI",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1631308909744410624",
+      "name": "Large Language Model",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1733104401058775043",
+      "name": "Retrieval Augmented Generation",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1691099315676131329",
+      "name": "LangChain",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1623716863985192960",
+      "name": "Azure OpenAI Service",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "996364628025274386",
+      "name": "Python",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "996364628025274389",
+      "name": "TypeScript",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "996364628012691471",
+      "name": "Amazon Web Services",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1658529736014049280",
+      "name": "AI Consulting",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "2098024657227862016",
+      "name": "AI Voice Agent Development",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1733104400580624384",
+      "name": "OpenAI API",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1691099315571273728",
+      "name": "Claude",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626795962056704",
+      "name": "Microsoft Azure",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "2098024693743472640",
+      "name": "AI Strategy",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1640760586567528448",
+      "name": "Software Architecture",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "2096951343424835584",
+      "name": "LangGraph",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626735333392384",
+      "name": "Enterprise Architecture",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "experienceLevel": "IntermediateLevel",
+  "hourlyBudgetMax": null,
+  "hourlyBudgetMin": null,
+  "totalApplicants": 23,
+  "clientTotalSpent": 2606.99,
+  "repostDetectedAt": null,
+  "clientCountryCode": "USA",
+  "clientReviewCount": 4,
+  "sourcingTimestamp": null,
+  "engagementDuration": "Less than 1 month",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "Hello Sarosh,\n\nI am Managing Partner of Sarasota Ventures, a US-based healthcare and life-sciences research consultancy.\n\nOver the past year, we have developed Aveline, an AI-enabled research and analytical capability that is now integrated into much of our work, from research design and evidence synthesis through to strategic reporting and international collaboration.\n\nAveline is already delivering substantial value. Our next challenge is to make the system more scalable, persistent, and collaborative, while reducing the amount of senior management time required to supervise its operations.\n\nWe are also developing relationships with international research agencies, including a prospective partnership that makes secure multi-user collaboration and the protection of each party's intellectual property an immediate priority.\n\nWe are seeking an experienced, independent AI systems architect to help us evaluate our options and develop a practical implementation roadmap.\n\nWe are not necessarily looking to build a new software platform. Indeed, one of our principal questions is how much can be accomplished using existing OpenAI capabilities and connected infrastructure before considering custom development. Are you comfortable engaging on that basis?\n\nPeter Simpson",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": true,
+  "engagementDurationWeeks": 3,
+  "clientHasFinancialPrivacy": false
+}
