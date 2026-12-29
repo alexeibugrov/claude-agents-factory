@@ -1,0 +1,108 @@
+{
+  "url": "https://www.upwork.com/jobs/~022115089775157321565",
+  "jobId": "2115089775157321565",
+  "title": "Freelance Cloud FinOps Trainer & Consultant",
+  "skills": [
+    "Google Cloud Platform",
+    "Azure DevOps",
+    "Cloud Management",
+    "Cloud Migration",
+    "Finance & Accounting",
+    "Training",
+    "Cloud Computing",
+    "Amazon Web Services"
+  ],
+  "source": "upwork.com",
+  "jobType": "HOURLY",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022115089775157321565",
+  "salaryMax": null,
+  "salaryMin": null,
+  "scrapedAt": "2026-10-27T18:03:19.856Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-27T14:34:33.980Z",
+  "lastSeenAt": "2026-10-27T18:03:19.856Z",
+  "repostOfId": null,
+  "salaryType": "HOURLY",
+  "contentHash": "37b7d7539bc1314ad83b0eb82283b161baa87af46d37586dd5815c3932402bdf",
+  "description": "Project Overview:\nNobleProg is seeking a Cloud Financial Operations (FinOps) practitioner and corporate trainer for a specialized, short-term contract. You will deliver a bespoke, 1-on-1 training and consulting engagement for a Senior IT Manager at an Ohio state government agency based in Columbus.\nThis is a custom engagement requiring analysis of the client's live cloud environments, creation of a customized presentation deck to address their spend-reporting needs, delivery of a 7-hour intensive onsite workshop, and post-session virtual advisory support.\n\nScope of Work & Deliverables\nPhase 1: Needs Analysis & Curriculum Design (Virtual)\n-Lead a 60-minute virtual diagnostic call to review the client’s infrastructure setup, multi-cloud environment, and cost-reporting bottlenecks.\n-Deliverable: Develop a tailored slide deck and practical exercises aligned with the client’s live environment and legislative reporting requirements.\n\nPhase 2: Executive Onsite Delivery (Columbus, OH)\n-Facilitate an intensive, 7-hour 1-on-1 working session on location at the client's office in Columbus, Ohio.\n\nPhase 3: Post-Training Advisory (Virtual)\n-Conduct two (2) 45-minute virtual check-in sessions (at Day 14 and Day 30 post-delivery) to review the client's generated spend reports and assist with real-world implementation questions.\n\n (please submit a fixed, all-inclusive quote covering all deliverables across the three phases)\n\nRequirements & Qualifications\n-Proven hands-on experience in Cloud Financial Management / FinOps across major cloud providers (AWS, Azure, and/or GCP).\n-Demonstrated ability to build executive-ready slide decks and facilitate high-level 1-on-1 coaching or workshops.\n-Ability to translate technical infrastructure metrics into executive and public-sector financial reports (budgeting, state accounting, cost allocation). FOCP certification is a plus.\n\nLocation & Travel\nMust be based in Ohio or within reasonable commuting distance of Columbus, OH for the 7-hour onsite session. Your quote must be fully inclusive of all professional fees and local travel/commuting expenses (estimated under $150 USD; no separate travel expenses will be billed).\n\nHow to Apply\nPlease submit:\n-Your Proposed Fixed Quote: Total all-inclusive fee (USD) for Phases 1–3.\n-Resume or LinkedIn Profile: Highlighting your FinOps practitioner and corporate training background.\n-A brief summary of similar custom training, consulting, or cloud cost-optimization engagements you have delivered.\n-Your general scheduling window over the next 4–6 weeks for the virtual diagnostic and onsite delivery.",
+  "firstSeenAt": "2026-10-27T18:03:19.856Z",
+  "publishTime": "2026-10-27T17:34:58.222Z",
+  "budgetAmount": null,
+  "clientRating": 4.99,
+  "clientCountry": "United States",
+  "enterpriseJob": false,
+  "personsToHire": 1,
+  "budgetCurrency": null,
+  "customJobScore": 4.75,
+  "engagementType": "NOT_SURE",
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "1031626742031695872",
+      "name": "Google Cloud Platform",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1204836445183918080",
+      "name": "Azure DevOps",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1270387307085807616",
+      "name": "Cloud Management",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1270387307123556352",
+      "name": "Cloud Migration",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1045317634621472768",
+      "name": "Finance & Accounting",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1110580716411277312",
+      "name": "Training",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626724986044416",
+      "name": "Cloud Computing",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "996364628012691471",
+      "name": "Amazon Web Services",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "IntermediateLevel",
+  "hourlyBudgetMax": null,
+  "hourlyBudgetMin": null,
+  "totalApplicants": 1,
+  "clientTotalSpent": 279073.2,
+  "repostDetectedAt": null,
+  "clientCountryCode": "USA",
+  "clientReviewCount": 58,
+  "sourcingTimestamp": null,
+  "engagementDuration": "Less than 1 month",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "Project Overview:\nNobleProg is seeking a Cloud Financial Operations (FinOps) practitioner and corporate trainer for a specialized, short-term contract. You will deliver a bespoke, 1-on-1 training and consulting engagement for a Senior IT Manager at an Ohio state government agency based in Columbus.\nThis is a custom engagement requiring analysis of the client's live cloud environments, creation of a customized presentation deck to address their spend-reporting needs, delivery of a 7-hour intensive onsite workshop, and post-session virtual advisory support.\n\nScope of Work & Deliverables\nPhase 1: Needs Analysis & Curriculum Design (Virtual)\n-Lead a 60-minute virtual diagnostic call to review the client’s infrastructure setup, multi-cloud environment, and cost-reporting bottlenecks.\n-Deliverable: Develop a tailored slide deck and practical exercises aligned with the client’s live environment and legislative reporting requirements.\n\nPhase 2: Executive Onsite Delivery (Columbus, OH)\n-Facilitate an intensive, 7-hour 1-on-1 working session on location at the client's office in Columbus, Ohio.\n\nPhase 3: Post-Training Advisory (Virtual)\n-Conduct two (2) 45-minute virtual check-in sessions (at Day 14 and Day 30 post-delivery) to review the client's generated spend reports and assist with real-world implementation questions.\n\n (please submit a fixed, all-inclusive quote covering all deliverables across the three phases)\n\nRequirements & Qualifications\n-Proven hands-on experience in Cloud Financial Management / FinOps across major cloud providers (AWS, Azure, and/or GCP).\n-Demonstrated ability to build executive-ready slide decks and facilitate high-level 1-on-1 coaching or workshops.\n-Ability to translate technical infrastructure metrics into executive and public-sector financial reports (budgeting, state accounting, cost allocation). FOCP certification is a plus.\n\nLocation & Travel\nMust be based in Ohio or within reasonable commuting distance of Columbus, OH for the 7-hour onsite session. Your quote must be fully inclusive of all professional fees and local travel/commuting expenses (estimated under $150 USD; no separate travel expenses will be billed).\n\nHow to Apply\nPlease submit:\n-Your Proposed Fixed Quote: Total all-inclusive fee (USD) for Phases 1–3.\n-Resume or LinkedIn Profile: Highlighting your FinOps practitioner and corporate training background.\n-A brief summary of similar custom training, consulting, or cloud cost-optimization engagements you have delivered.\n-Your general scheduling window over the next 4–6 weeks for the virtual diagnostic and onsite delivery.",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": true,
+  "engagementDurationWeeks": 3,
+  "clientHasFinancialPrivacy": false
+}

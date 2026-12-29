@@ -1,0 +1,94 @@
+{
+  "url": "https://www.upwork.com/jobs/~022115214225585542874",
+  "jobId": "2115214225585542874",
+  "title": "Data mining: build an automated web scraping + ETL pipeline for summer camp data",
+  "skills": [
+    "Python",
+    "Data Scraping",
+    "Data Mining",
+    "ETL Pipeline",
+    "PostgreSQL",
+    "Scrapy"
+  ],
+  "source": "upwork.com",
+  "jobType": "FIXED",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022115214225585542874",
+  "salaryMax": 4000,
+  "salaryMin": 4000,
+  "scrapedAt": "2026-10-27T23:02:14.310Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-27T22:49:05.241Z",
+  "lastSeenAt": "2026-10-27T23:02:14.310Z",
+  "repostOfId": null,
+  "salaryType": "FIXED",
+  "contentHash": "440c204f668bf596ff47a2d2b7385dbf540e1e4461881c66d7afea3c2d472e1a",
+  "description": "We need a data engineer to build the pipeline that feeds CampSanity's camp database: a repeatable system that pulls camp and session information from public sources, starting with one pilot metro, normalizes it into one schema, deduplicates it, and loads it into Postgres on a schedule. This is not a one-off scrape. By mid-December the pipeline must run on its own and we must be able to add new sources without rebuilding it.\nCoverage: we start with one pilot metro, New York City, and want as many of its camps as possible. If the pilot goes well, we plan to add Washington, DC and then Seattle as separately priced extensions. Build the pipeline so that adding a metro means adding its sources, not rebuilding.\nSource types\n• Camp directories: state licensing lists, city and county parks-and-rec catalogs.\n• Registration platforms that host many camps on similar page templates (CampMinder, Amilia/SmartRec, Sawyer, ActivityHero, Jackrabbit).\n• Franchise and multi-site operators (sports academies, coding camps, language schools, museum and university programs).\n• Individual camp websites in each metro we cover, with a manual-review step for sites that cannot be parsed.\n• Standard lists of organizations that tend to run camps: public and private schools, colleges and universities, YMCAs and community centers, museums and similar, checked one by one for camp programs.\nWe are looking to you to suggest ways of extracting camp data: better sources, tools or methods than the ones listed here are welcome.\nDeliverables\n• A camp and session data schema, starting from the draft we provide (see attachment), finalized with us in week 1.\n• A custom scraper for each type of source listed above, plus an AI-based tool that reads individual camp websites, fills in our data fields, and flags anything it's unsure about for human review.\n• Normalization: addresses geocoded to lat/long; ages and grades mapped to a single age range; dates parsed to ISO; prices parsed to a weekly figure with the original text kept; activities tagged against a controlled vocabulary we agree on together.\n• Deduplication across sources (same camp from a directory and from its own site is one record) with a stable camp ID.\n• Loading into Postgres with full history.\n• Scheduled runs (daily during Jan–Mar registration season, weekly otherwise), with a run log and a simple QA report: records added, changed, failed, and fields with low confidence.\n• A review queue: a CSV or lightweight admin view listing low-confidence or failed records so a human can correct them.\n• Documentation and a handover call so a second engineer can add a new source in under a day.\nMilestones\n\nData fields agreed; first camps pulled from directory lists and saved to the database\nAll NYC camps from the directory lists saved, with at least 95% placed on the map\n\nRegistration-platform extractors + dedup + normalization\nSession dates, ages and prices populated on ≥ 80% of records; manual spot-check of 50 random records\n\nAI-based scraper for individual camp websites working; NYC camps from all source types saved to the database\nReview queue working; camp count per source type\n\nScheduling, QA report, docs, handover\nPipeline runs unattended for 7 days; a new source added in the handover call\n\nExtensions (optional, priced separately): after the pilot, Washington, DC, then Seattle. Each one covers finding that metro's sources, running them through the pipeline, and delivering a camp count and review queue for the new metro. Paid on delivery, one metro at a time.\nRequired skills: Python; Scrapy or Playwright; Postgres; working with messy semi-structured data; geocoding APIs; experience running scrapers responsibly (rate limiting, robots.txt, caching) and handling site changes. Nice to have: LLM-based extraction (structured output from OpenAI or Anthropic APIs), dbt or similar, prior directory or marketplace data projects.\nConstraints: public data only, no logging into camp accounts, no collection of any child or parent data. Code and data are owned by CampSanity and delivered in our GitHub and cloud account (we will set these up with the developer).",
+  "firstSeenAt": "2026-10-27T23:02:14.310Z",
+  "publishTime": "2026-10-27T22:54:05.312Z",
+  "budgetAmount": 4000,
+  "clientRating": 0,
+  "clientCountry": "United States",
+  "enterpriseJob": false,
+  "personsToHire": 1,
+  "budgetCurrency": "USD",
+  "customJobScore": 0,
+  "engagementType": null,
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "996364628025274386",
+      "name": "Python",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626730405085184",
+      "name": "Data Scraping",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626730287644672",
+      "name": "Data Mining",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1110580563717640192",
+      "name": "ETL Pipeline",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "996364628000108546",
+      "name": "PostgreSQL",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626778132070400",
+      "name": "Scrapy",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "IntermediateLevel",
+  "hourlyBudgetMax": null,
+  "hourlyBudgetMin": null,
+  "totalApplicants": 7,
+  "clientTotalSpent": 0,
+  "repostDetectedAt": null,
+  "clientCountryCode": "USA",
+  "clientReviewCount": 0,
+  "sourcingTimestamp": null,
+  "engagementDuration": "1 to 3 months",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "We need a data engineer to build the pipeline that feeds CampSanity's camp database: a repeatable system that pulls camp and session information from public sources, starting with one pilot metro, normalizes it into one schema, deduplicates it, and loads it into Postgres on a schedule. This is not a one-off scrape. By mid-December the pipeline must run on its own and we must be able to add new sources without rebuilding it.\nCoverage: we start with one pilot metro, New York City, and want as many of its camps as possible. If the pilot goes well, we plan to add Washington, DC and then Seattle as separately priced extensions. Build the pipeline so that adding a metro means adding its sources, not rebuilding.\nSource types\n• Camp directories: state licensing lists, city and county parks-and-rec catalogs.\n• Registration platforms that host many camps on similar page templates (CampMinder, Amilia/SmartRec, Sawyer, ActivityHero, Jackrabbit).\n• Franchise and multi-site operators (sports academies, coding camps, language schools, museum and university programs).\n• Individual camp websites in each metro we cover, with a manual-review step for sites that cannot be parsed.\n• Standard lists of organizations that tend to run camps: public and private schools, colleges and universities, YMCAs and community centers, museums and similar, checked one by one for camp programs.\nWe are looking to you to suggest ways of extracting camp data: better sources, tools or methods than the ones listed here are welcome.\nDeliverables\n• A camp and session data schema, starting from the draft we provide (see attachment), finalized with us in week 1.\n• A custom scraper for each type of source listed above, plus an AI-based tool that reads individual camp websites, fills in our data fields, and flags anything it's unsure about for human review.\n• Normalization: addresses geocoded to lat/long; ages and grades mapped to a single age range; dates parsed to ISO; prices parsed to a weekly figure with the original text kept; activities tagged against a controlled vocabulary we agree on together.\n• Deduplication across sources (same camp from a directory and from its own site is one record) with a stable camp ID.\n• Loading into Postgres with full history.\n• Scheduled runs (daily during Jan–Mar registration season, weekly otherwise), with a run log and a simple QA report: records added, changed, failed, and fields with low confidence.\n• A review queue: a CSV or lightweight admin view listing low-confidence or failed records so a human can correct them.\n• Documentation and a handover call so a second engineer can add a new source in under a day.\nMilestones\n\nData fields agreed; first camps pulled from directory lists and saved to the database\nAll NYC camps from the directory lists saved, with at least 95% placed on the map\n\nRegistration-platform extractors + dedup + normalization\nSession dates, ages and prices populated on ≥ 80% of records; manual spot-check of 50 random records\n\nAI-based scraper for individual camp websites working; NYC camps from all source types saved to the database\nReview queue working; camp count per source type\n\nScheduling, QA report, docs, handover\nPipeline runs unattended for 7 days; a new source added in the handover call\n\nExtensions (optional, priced separately): after the pilot, Washington, DC, then Seattle. Each one covers finding that metro's sources, running them through the pipeline, and delivering a camp count and review queue for the new metro. Paid on delivery, one metro at a time.\nRequired skills: Python; Scrapy or Playwright; Postgres; working with messy semi-structured data; geocoding APIs; experience running scrapers responsibly (rate limiting, robots.txt, caching) and handling site changes. Nice to have: LLM-based extraction (structured output from OpenAI or Anthropic APIs), dbt or similar, prior directory or marketplace data projects.\nConstraints: public data only, no logging into camp accounts, no collection of any child or parent data. Code and data are owned by CampSanity and delivered in our GitHub and cloud account (we will set these up with the developer).",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": null,
+  "engagementDurationWeeks": 9,
+  "clientHasFinancialPrivacy": false
+}

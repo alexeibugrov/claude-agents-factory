@@ -1,0 +1,94 @@
+{
+  "url": "https://www.upwork.com/jobs/~022114143041136907154",
+  "jobId": "2114143041136907154",
+  "title": "CRM Development Using Claude Code",
+  "skills": [
+    "CRM Development",
+    "Custom App",
+    "Dashboard",
+    "WordPress",
+    "HTML",
+    "CSS"
+  ],
+  "source": "upwork.com",
+  "jobType": "HOURLY",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022114143041136907154",
+  "salaryMax": 30,
+  "salaryMin": 20,
+  "scrapedAt": "2026-10-25T00:22:16.929Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-24T23:52:34.930Z",
+  "lastSeenAt": "2026-10-25T00:22:16.929Z",
+  "repostOfId": null,
+  "salaryType": "HOURLY",
+  "contentHash": "3dfd7f705f0bea98ac2aa20b7215d00c276d63e1b5d0b56f81b2989056e2584a",
+  "description": "I am a full time entertainer and I'm using Claude Code to develop a CRM for my business. Thing are getting busy show-wise and I've run out of time to finish this. \n\nHowever, it is essential that I streamline this app to improve my overall booking process. All of the elements are there, but I need someone to streamline it and see my vision for this.\n\nSince I am using Claude Code, I am looking for someone who codes with it also and can connect through my app to complete it. \n\nIf this sounds like the job for you, please submit your portfolio of past work, as well as a cover letter that starts with \"I'm your developer!\"",
+  "firstSeenAt": "2026-10-25T00:22:16.929Z",
+  "publishTime": "2026-10-24T23:52:41.225Z",
+  "budgetAmount": null,
+  "clientRating": 4.98,
+  "clientCountry": "United States",
+  "enterpriseJob": false,
+  "personsToHire": 1,
+  "budgetCurrency": null,
+  "customJobScore": 3.99,
+  "engagementType": "PART_TIME",
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "1484275088561459200",
+      "name": "CRM Development",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1270387314396479488",
+      "name": "Custom App",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1225465936942960640",
+      "name": "Dashboard",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1052162208999198724",
+      "name": "WordPress",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626745110315008",
+      "name": "HTML",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626728794472448",
+      "name": "CSS",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "IntermediateLevel",
+  "hourlyBudgetMax": 30,
+  "hourlyBudgetMin": 20,
+  "totalApplicants": 6,
+  "clientTotalSpent": 9440.31,
+  "repostDetectedAt": null,
+  "clientCountryCode": "USA",
+  "clientReviewCount": 47,
+  "sourcingTimestamp": null,
+  "engagementDuration": "1 to 3 months",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "I am a full time entertainer and I'm using Claude Code to develop a CRM for my business. Thing are getting busy show-wise and I've run out of time to finish this. \n\nHowever, it is essential that I streamline this app to improve my overall booking process. All of the elements are there, but I need someone to streamline it and see my vision for this.\n\nSince I am using Claude Code, I am looking for someone who codes with it also and can connect through my app to complete it. \n\nIf this sounds like the job for you, please submit your portfolio of past work, as well as a cover letter that starts with \"I'm your developer!\"",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": true,
+  "engagementDurationWeeks": 9,
+  "clientHasFinancialPrivacy": false
+}

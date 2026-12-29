@@ -1,0 +1,115 @@
+{
+  "url": "https://www.upwork.com/jobs/~022114749480205764306",
+  "jobId": "2114749480205764306",
+  "title": "DevOps Engineer for AWS",
+  "skills": [
+    "Linux",
+    "Docker",
+    "AI Infrastructure",
+    "DevOps Engineering Deliverables",
+    "DevOps",
+    "CI/CD Platform",
+    "DevOps Automation & Version Control Tools",
+    "Amazon Bedrock",
+    "MLOps"
+  ],
+  "source": "upwork.com",
+  "jobType": "HOURLY",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022114749480205764306",
+  "salaryMax": null,
+  "salaryMin": null,
+  "scrapedAt": "2026-10-26T16:23:02.032Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-26T16:02:21.333Z",
+  "lastSeenAt": "2026-10-26T16:23:02.032Z",
+  "repostOfId": null,
+  "salaryType": "HOURLY",
+  "contentHash": "8dcac6c6e5d1c8dc2e60ca8052788315f2db2fb3df02f1c9096eb322df6bd338",
+  "description": "We’re looking for an experienced DevOps engineer to configure AWS infrastructure and automate application deployments.\n\nScope of Work:\n\nConfigure AWS resources and Linux servers.\n\nSet up a CI/CD pipeline using GitHub Actions or Jenkins.\n\nConfigure Docker and automate deployments.\n\nTroubleshoot deployment issues and improve security.\n\nProvide basic documentation and handover.\n\nRequirements:\n\nStrong AWS, CI/CD, Docker, and Linux experience.\n\nFamiliarity with Terraform and infrastructure automation.\n\nAbility to deliver a reliable, maintainable setup as template",
+  "firstSeenAt": "2026-10-26T16:23:02.032Z",
+  "publishTime": "2026-10-26T16:02:51.991Z",
+  "budgetAmount": null,
+  "clientRating": 4.94,
+  "clientCountry": "India",
+  "enterpriseJob": false,
+  "personsToHire": 1,
+  "budgetCurrency": null,
+  "customJobScore": 4.73,
+  "engagementType": "PART_TIME",
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "1031626754568470528",
+      "name": "Linux",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626732393185280",
+      "name": "Docker",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "2098024683836526592",
+      "name": "AI Infrastructure",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1110580547800256512",
+      "name": "DevOps Engineering Deliverables",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626731499798528",
+      "name": "DevOps",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1110580518410768384",
+      "name": "CI/CD Platform",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1270387318607560704",
+      "name": "DevOps Automation & Version Control Tools",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1691099315239923712",
+      "name": "Amazon Bedrock",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1653395611398344704",
+      "name": "MLOps",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "IntermediateLevel",
+  "hourlyBudgetMax": null,
+  "hourlyBudgetMin": null,
+  "totalApplicants": 29,
+  "clientTotalSpent": 143497.69,
+  "repostDetectedAt": null,
+  "clientCountryCode": "IND",
+  "clientReviewCount": 89,
+  "sourcingTimestamp": null,
+  "engagementDuration": "Less than 1 month",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "We’re looking for an experienced DevOps engineer to configure AWS infrastructure and automate application deployments.\n\nScope of Work:\n\nConfigure AWS resources and Linux servers.\n\nSet up a CI/CD pipeline using GitHub Actions or Jenkins.\n\nConfigure Docker and automate deployments.\n\nTroubleshoot deployment issues and improve security.\n\nProvide basic documentation and handover.\n\nRequirements:\n\nStrong AWS, CI/CD, Docker, and Linux experience.\n\nFamiliarity with Terraform and infrastructure automation.\n\nAbility to deliver a reliable, maintainable setup as template",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": true,
+  "engagementDurationWeeks": 3,
+  "clientHasFinancialPrivacy": false
+}

@@ -3,13 +3,13 @@
 import json
 import logging
 import time
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from decimal import Decimal
 from pathlib import Path
 
 from agent import render
 from agent.config import ApifyConfig, Search
-from agent.prefilter import prefilter_reason
+from agent.prefilter import hard_filter_reasons, prefilter_reason, soft_signals
 from agent.scrape import _run_sync, run_cost, run_search, upwork_total
 from agent.store import map_record
 
@@ -44,6 +44,16 @@ def test_hourly_rate_rule_ignores_fixed_jobs():
     assert prefilter_reason(_job(job_type="HOURLY", hourly_budget_max=30), {"min_hourly_rate": 50})
 
 
+def test_hourly_range_passes_when_it_reaches_the_rate():
+    rules = {"min_hourly_rate": 60}
+    hourly = {"job_type": "HOURLY"}
+    assert prefilter_reason(_job(**hourly, hourly_budget_min=20, hourly_budget_max=45), rules)
+    assert prefilter_reason(_job(**hourly, hourly_budget_min=40, hourly_budget_max=90), rules) is None
+    assert prefilter_reason(_job(**hourly, hourly_budget_min=30, hourly_budget_max=60), rules) is None
+    assert prefilter_reason(_job(**hourly, hourly_budget_min=None, hourly_budget_max=60), rules) is None
+    assert prefilter_reason(_job(**hourly, hourly_budget_min=None, hourly_budget_max=None), rules) is None
+
+
 def test_country_exclusion_is_case_insensitive():
     assert prefilter_reason(_job(client_country_code="ind"), {"exclude_client_country_codes": ["IND"]})
 
@@ -61,6 +71,76 @@ def test_country_allow_list():
 # --- render --------------------------------------------------------------------------------
 
 
+def test_hard_filters_report_every_failing_rule_and_unknown_values_pass():
+    rules = {"min_hourly_rate": 60, "min_fixed_budget": 200, "include_client_country_codes": ["DEU"]}
+    no_rate = {"job_type": "HOURLY", "hourly_budget_min": None, "hourly_budget_max": None}
+    at_rate = {"job_type": "HOURLY", "hourly_budget_min": 60, "hourly_budget_max": 90}
+    job = _job(job_type="HOURLY", hourly_budget_min=None, hourly_budget_max=40, client_country_code="IND")
+    assert [r.split(":")[0] for r in hard_filter_reasons(job, rules)] == [
+        "min_hourly_rate",
+        "include_client_country_codes",
+    ]
+    assert hard_filter_reasons(_job(**no_rate, client_country_code="DEU"), rules) == []
+    assert hard_filter_reasons(_job(**at_rate, client_country_code="DEU"), rules) == []
+    assert hard_filter_reasons(_job(job_type="FIXED", budget_amount=150, client_country_code="DEU"), rules)
+    assert hard_filter_reasons(_job(job_type="FIXED", budget_amount=None, client_country_code="DEU"), rules) == []
+
+
+def test_full_time_exclusion_is_a_rule_that_is_off_while_null():
+    job = _job(engagement_type="FULL_TIME")
+    assert hard_filter_reasons(job, {"exclude_engagement_types": None}) == []
+    on = {"exclude_engagement_types": ["full_time"]}
+    assert hard_filter_reasons(job, on) == ["exclude_engagement_types: FULL_TIME"]
+
+
+def test_age_and_repost_rules():
+    published = datetime(2026, 12, 21, 10, 0, tzinfo=timezone.utc)
+    job = _job(published_at=published, repost_of_id="1")
+    late = published + timedelta(hours=7)
+    assert hard_filter_reasons(job, {}, max_age_hours=6, now=late)[0].startswith("max_age_hours_to_screen")
+    assert hard_filter_reasons(job, {}, max_age_hours=6, now=published + timedelta(hours=5)) == []
+    assert hard_filter_reasons(job, {}, repost_known=True, skip_known_reposts=True)[0].startswith("skip_known_reposts")
+    assert hard_filter_reasons(job, {}, repost_known=True, skip_known_reposts=False) == []
+
+
+SIGNALS = {
+    "client_payment_verified": True,
+    "min_client_total_spent": 1000,
+    "min_client_rating": 4.5,
+    "min_client_review_count": 3,
+    "applicants_below": 20,
+    "experience_levels": ["IntermediateLevel", "ExpertLevel"],
+    "engagement_types": ["PART_TIME"],
+    "engagement_durations": ["More than 6 months"],
+    "max_job_age_minutes": 15,
+}
+
+
+def test_soft_signals_are_true_false_or_unknown_and_never_reject():
+    now = datetime(2026, 12, 21, 10, 0, tzinfo=timezone.utc)
+    good = _job(
+        client_payment_verified=True,
+        client_total_spent=5000,
+        client_rating=4.9,
+        client_review_count=10,
+        total_applicants=3,
+        experience_level="ExpertLevel",
+        engagement_type="PART_TIME",
+        engagement_duration="More than 6 months",
+        published_at=now - timedelta(minutes=5),
+    )
+    assert set(soft_signals(good, SIGNALS, now).values()) == {True}
+    empty = {k: None for k in good} | {"engagement_type": "NOT_SURE", "client_rating": 0, "client_review_count": 0}
+    out = soft_signals(empty, SIGNALS, now)
+    assert out["min_client_rating"] is None and out["engagement_types"] is None
+    assert out["client_payment_verified"] is None
+    assert out["min_client_review_count"] is False  # 0 reviews is a real count
+    bad = good | {"total_applicants": 20, "engagement_type": "FULL_TIME", "published_at": now - timedelta(minutes=15)}
+    out = soft_signals(bad, SIGNALS, now)
+    assert (out["applicants_below"], out["engagement_types"], out["max_job_age_minutes"]) == (False, False, False)
+    assert soft_signals(good, {"min_client_total_spent": None}, now) == {}
+
+
 def test_prompt_wraps_job_as_data_and_omits_personal_data():
     job = _job(contact_email="secret@example.com", extracted_phones=["+1 555"])
     prompt = render.screener_prompt(job)
@@ -68,21 +148,62 @@ def test_prompt_wraps_job_as_data_and_omits_personal_data():
     assert "secret@example.com" not in prompt and "+1 555" not in prompt
 
 
-def test_offer_message_escapes_html_and_shows_the_match_only_when_screened():
+def test_screener_prompt_leaves_out_client_and_competition_facts():
+    prompt = render.screener_prompt(_job(client_country="Germany", total_applicants=7))
+    assert "Germany" not in prompt and "Applicants" not in prompt and "Client:" not in prompt
+
+
+def test_offer_message_escapes_html_and_shows_the_verdict_only_when_screened():
     job = _job(title="<script>alert(1)</script> & co")
     msg = render.offer_message(job)
     assert "<script>" not in msg and "&lt;script&gt;" in msg
-    assert "Match" not in msg
-    lines = render.offer_message({**job, "score": 4, "reasons": "a < b"}, screened=True).splitlines()
-    assert "&lt;script&gt;" in lines[0] and lines[1] == "<b>Match 4/5</b> — a &lt; b"
+    assert "/5" not in msg
+    verdict = {"score": 4, "reasons": "a < b", "specialization": "S3", "strengths": ["RAG"], "risks": ["vague"]}
+    lines = render.offer_message({**job, **verdict}, screened=True).splitlines()
+    assert "&lt;script&gt;" in lines[0] and lines[1] == "<b>4/5 · S3 Enterprise AI Integration</b> — a &lt; b"
+    assert lines[2:4] == ["➕ RAG", "➖ vague"]
     # A job the screener failed on is still offered, visibly unrated.
-    assert render.offer_message(job, screened=True).splitlines()[1] == "<b>Match ?/5</b> — not rated"
+    assert render.offer_message(job, screened=True).splitlines()[1] == "<b>?/5</b> — not rated"
+
+
+def test_offer_message_shows_the_qualification_facts_compactly():
+    published = datetime(2026, 12, 21, 10, 0, tzinfo=timezone.utc)
+    job = _job(
+        job_type="HOURLY",
+        hourly_budget_min=60,
+        hourly_budget_max=90,
+        engagement_type="PART_TIME",
+        engagement_duration="1 to 3 months",
+        experience_level="ExpertLevel",
+        published_at=published,
+        total_applicants=5,
+        client_country="Germany",
+        client_total_spent=12500,
+        client_payment_verified=True,
+        client_rating=4.8,
+        client_review_count=12,
+    )
+    lines = render.offer_message(job, now=published + timedelta(minutes=12)).splitlines()
+    assert lines[1:4] == [
+        "Hourly $60-$90/hr · Part-time · 1 to 3 months · Expert",
+        "12 min ago · 5 applicants",
+        "Germany · spent $12k · ✅ verified · ★4.8 (12 reviews)",
+    ]
+    # No reviews: the actor's rating 0 means "no rating", shown as such, never as 0 stars.
+    new_client = render.offer_client_line(_job(client_rating=0, client_review_count=0, client_payment_verified=None))
+    assert "no reviews" in new_client and "payment ?" in new_client
 
 
 def test_proposal_reply_is_one_plain_text_message_with_the_link_first():
     job = _job()
     msgs = render.proposal_messages(job, {"proposal": "Hi <b>there</b>"})
     assert msgs == [f"{job['url']}\n\nHi <b>there</b>"]
+
+
+def test_ignored_instructions_come_first_as_their_own_message():
+    job = _job()
+    msgs = render.proposal_messages(job, {"proposal": "Hi", "ignored_instructions": ['Include "Fish head"', ""]})
+    assert msgs == [f'{render.IGNORED_HEADER}\n- Include "Fish head"', f"{job['url']}\n\nHi"]
 
 
 def test_long_proposal_is_split_under_the_limit():

@@ -1,0 +1,73 @@
+{
+  "url": "https://www.upwork.com/jobs/~022114840577186926900",
+  "jobId": "2114840577186926900",
+  "title": "GEO Linkbuilding Project - Cybersecurity",
+  "skills": [
+    "Off-Page SEO",
+    "SEO Backlinking",
+    "Search Engine Optimization"
+  ],
+  "source": "upwork.com",
+  "jobType": "FIXED",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022114840577186926900",
+  "salaryMax": 3500,
+  "salaryMin": 3500,
+  "scrapedAt": "2026-10-26T22:32:10.049Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-26T22:04:20.421Z",
+  "lastSeenAt": "2026-10-26T22:32:10.049Z",
+  "repostOfId": null,
+  "salaryType": "FIXED",
+  "contentHash": "8d25ea766054a1b6ad6687fffeee29e8dbceddac806c872892b38aaa5e8bd4ac",
+  "description": "We're a cybersecurity GEO/SEO team looking for expert contract work to drive authoritative mentions and links that boost LLM visibility and strengthen domain authority.\n\n• Experience GEO mention and linkbuilding strategist\n• 10+ yrs of experience in linkbuilding and/or digital PR\n• 5+ yrs of experience in cybersecurity and/or B2B SaaS marketing",
+  "firstSeenAt": "2026-10-26T22:32:10.049Z",
+  "publishTime": "2026-10-26T22:06:28.964Z",
+  "budgetAmount": 3500,
+  "clientRating": 4.96,
+  "clientCountry": "Netherlands",
+  "enterpriseJob": false,
+  "personsToHire": 1,
+  "budgetCurrency": "USD",
+  "customJobScore": 4.99,
+  "engagementType": null,
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "1204836469041119232",
+      "name": "Off-Page SEO",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626778870267904",
+      "name": "SEO Backlinking",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626778853490688",
+      "name": "Search Engine Optimization",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "ExpertLevel",
+  "hourlyBudgetMax": null,
+  "hourlyBudgetMin": null,
+  "totalApplicants": 2,
+  "clientTotalSpent": 2750554.67,
+  "repostDetectedAt": null,
+  "clientCountryCode": "NLD",
+  "clientReviewCount": 212,
+  "sourcingTimestamp": null,
+  "engagementDuration": "1 to 3 months",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "We're a cybersecurity GEO/SEO team looking for expert contract work to drive authoritative mentions and links that boost LLM visibility and strengthen domain authority.\n\n• Experience GEO mention and linkbuilding strategist\n• 10+ yrs of experience in linkbuilding and/or digital PR\n• 5+ yrs of experience in cybersecurity and/or B2B SaaS marketing",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": true,
+  "engagementDurationWeeks": 9,
+  "clientHasFinancialPrivacy": false
+}

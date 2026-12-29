@@ -1,0 +1,129 @@
+{
+  "url": "https://www.upwork.com/jobs/~022115421350853511963",
+  "jobId": "2115421350853511963",
+  "title": "Full-Stack Node.js Engineer to Migrate Node.js Media App from Windows to Ubuntu",
+  "skills": [
+    "Full-Stack Development",
+    "Software Debugging",
+    "AI-Generated Code",
+    "Database Development",
+    "Node.js",
+    "API",
+    "MongoDB",
+    "GStreamer",
+    "FFmpeg",
+    "Claude Code",
+    "Websockets"
+  ],
+  "source": "upwork.com",
+  "jobType": "FIXED",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022115421350853511963",
+  "salaryMax": 1500,
+  "salaryMin": 1500,
+  "scrapedAt": "2026-10-28T13:02:35.231Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-28T12:32:07.813Z",
+  "lastSeenAt": "2026-10-28T13:02:35.231Z",
+  "repostOfId": null,
+  "salaryType": "FIXED",
+  "contentHash": "de1e84e130bc77579d3180cdb4e46e8c42cc4244962342c4007e21eddd0f03cd",
+  "description": "We are seeking an expert Full-Stack Node.js and Linux Systems Developer to assist in converting an existing media-processing application from a Windows 11 host environment to a hardened, standalone Ubuntu Linux environment.\n\nWe require the developer to leverage Claude (e.g., Claude Code, Claude 3.5 Sonnet / Claude 3.7 Sonnet, or Anthropic API tools) as part of their development workflow to accelerate code conversion, script refactoring, and automated debugging.\n\nThe target application orchestrates video recording, hardware-accelerated encoding, real-time streaming, dynamic metadata compositing, and database logging via local API integrations and WebSocket control loops.\n\nKey Responsibilities & Deliverables:\n•\tAI-Assisted Platform Migration: Utilize Claude to analyze, refactor, and rebase execution scripts, environment paths, and system dependencies from Windows 11 to Ubuntu LTS.\n\n•\tMedia Pipeline Integration: Adapt and refine FFmpeg filter graphs, GStreamer pipelines, and OBS Studio integration/automation for Linux hardware acceleration (e.g., NVIDIA NVENC/NVDEC).\n\n•\tAPI & WebSocket Transport: Ensure low-latency WebSocket messaging and Node.js process controllers operate reliably under Linux background services/systemd.\n\n•\tDatabase & Storage Logic: Validate local MongoDB persistence, log structures, and file pathing under the Linux file system hierarchy.\n\n•\tProcess Automation: Wrap core services into systemd units for robust auto-start, error logging, and headless execution.\n\nQualifications:\n•\tExtensive experience using Claude AI tools for software architecture, code generation, and Linux shell/scripting workflows.\n\n•\tProven track record migrating Node.js applications from Windows to Linux environments.\n\n•\tDeep hands-on experience with FFmpeg filter graphs, GStreamer pipelines, and OBS Studio APIs/automation.\n\n•\tStrong knowledge of WebSocket, systemd, ufw, and Ubuntu OS hardening.\n\n•\tProficiency with MongoDB for local event and metadata storage.",
+  "firstSeenAt": "2026-10-28T13:02:35.231Z",
+  "publishTime": "2026-10-28T12:34:37.576Z",
+  "budgetAmount": 1500,
+  "clientRating": 0,
+  "clientCountry": "United States",
+  "enterpriseJob": false,
+  "personsToHire": 1,
+  "budgetCurrency": "USD",
+  "customJobScore": 1.2,
+  "engagementType": null,
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "1484275089215770624",
+      "name": "Full-Stack Development",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626781403627520",
+      "name": "Software Debugging",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1633880476564385792",
+      "name": "AI-Generated Code",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1204836451865444352",
+      "name": "Database Development",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626762999021568",
+      "name": "Node.js",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1110580482322976768",
+      "name": "API",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "996364627995914245",
+      "name": "MongoDB",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626743294181376",
+      "name": "GStreamer",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626737917083648",
+      "name": "FFmpeg",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "2096951345291300864",
+      "name": "Claude Code",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626795383242752",
+      "name": "Websockets",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "IntermediateLevel",
+  "hourlyBudgetMax": null,
+  "hourlyBudgetMin": null,
+  "totalApplicants": 28,
+  "clientTotalSpent": 89,
+  "repostDetectedAt": null,
+  "clientCountryCode": "USA",
+  "clientReviewCount": 0,
+  "sourcingTimestamp": null,
+  "engagementDuration": "1 to 3 months",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "We are seeking an expert Full-Stack Node.js and Linux Systems Developer to assist in converting an existing media-processing application from a Windows 11 host environment to a hardened, standalone Ubuntu Linux environment.\n\nWe require the developer to leverage Claude (e.g., Claude Code, Claude 3.5 Sonnet / Claude 3.7 Sonnet, or Anthropic API tools) as part of their development workflow to accelerate code conversion, script refactoring, and automated debugging.\n\nThe target application orchestrates video recording, hardware-accelerated encoding, real-time streaming, dynamic metadata compositing, and database logging via local API integrations and WebSocket control loops.\n\nKey Responsibilities & Deliverables:\n•\tAI-Assisted Platform Migration: Utilize Claude to analyze, refactor, and rebase execution scripts, environment paths, and system dependencies from Windows 11 to Ubuntu LTS.\n\n•\tMedia Pipeline Integration: Adapt and refine FFmpeg filter graphs, GStreamer pipelines, and OBS Studio integration/automation for Linux hardware acceleration (e.g., NVIDIA NVENC/NVDEC).\n\n•\tAPI & WebSocket Transport: Ensure low-latency WebSocket messaging and Node.js process controllers operate reliably under Linux background services/systemd.\n\n•\tDatabase & Storage Logic: Validate local MongoDB persistence, log structures, and file pathing under the Linux file system hierarchy.\n\n•\tProcess Automation: Wrap core services into systemd units for robust auto-start, error logging, and headless execution.\n\nQualifications:\n•\tExtensive experience using Claude AI tools for software architecture, code generation, and Linux shell/scripting workflows.\n\n•\tProven track record migrating Node.js applications from Windows to Linux environments.\n\n•\tDeep hands-on experience with FFmpeg filter graphs, GStreamer pipelines, and OBS Studio APIs/automation.\n\n•\tStrong knowledge of WebSocket, systemd, ufw, and Ubuntu OS hardening.\n\n•\tProficiency with MongoDB for local event and metadata storage.",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": true,
+  "engagementDurationWeeks": 9,
+  "clientHasFinancialPrivacy": false
+}

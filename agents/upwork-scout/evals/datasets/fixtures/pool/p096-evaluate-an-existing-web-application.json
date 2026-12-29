@@ -1,0 +1,185 @@
+{
+  "url": "https://www.upwork.com/jobs/~022114145582881154155",
+  "jobId": "2114145582881154155",
+  "title": "Evaluate an existing web application",
+  "skills": [
+    "Supabase",
+    "Stripe",
+    "Application Security",
+    "Security Assessment & Testing",
+    "React",
+    "TypeScript",
+    "Next.js",
+    "AI App Development",
+    "AI Agent Development",
+    "React Native",
+    "PostgreSQL",
+    "API Integration",
+    "OpenAI API",
+    "Twilio",
+    "Full-Stack Development",
+    "Lovable",
+    "Web Application Security",
+    "Code Review",
+    "Claude Code"
+  ],
+  "source": "upwork.com",
+  "jobType": "HOURLY",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022114145582881154155",
+  "salaryMax": null,
+  "salaryMin": null,
+  "scrapedAt": "2026-10-25T00:22:16.929Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-25T00:02:41.041Z",
+  "lastSeenAt": "2026-10-25T00:22:16.929Z",
+  "repostOfId": null,
+  "salaryType": "HOURLY",
+  "contentHash": "b2d3cd9892ef822fc74e0d30ea9edb4458d5063e6d41343696ce0230222d288b",
+  "description": "Hi Andrew,\n\nI’m looking for a technical developer to evaluate an existing web application built in Lovable before I assign any implementation work.\n\nThe application is SBAR On Demand, a nursing-focused web application that is already live and has an established product structure. I am not looking for a rebuild. My priority is preserving the existing application and bringing in someone who can accurately assess the current build, work within it, and implement changes carefully.\n\nI’d like to start with a small, paid technical assessment rather than a larger development engagement.\n\nFor the assessment, I would need you to:\n- confirm the authoritative build/source environment;\n- review the existing project structure;\n- determine the current implementation state of one planned feature;\n- explain the likely implementation and deployment path;\n- identify where two known product/analytics blockers affect that feature; and\n- provide brief written findings and recommendations.\nThis first engagement is assessment only. It does not include implementation, deployment, or authorization to make production changes.\n\nIf the assessment goes well, I may then consider a separate engagement for implementation.\n\nCould you let me know:\n1. whether this type of existing-app review fits your work;\n2. whether you are comfortable working within an existing Lovable application rather than rebuilding it;\n3. your availability;\n4. whether you can quote this as a fixed-price assessment; and\n5. what access you would need to perform the review safely?\nI can provide additional feature details and execute an NDA before access if appropriate.\n\nThank you,\nEve",
+  "firstSeenAt": "2026-10-25T00:22:16.929Z",
+  "publishTime": "2026-10-25T00:02:52.757Z",
+  "budgetAmount": null,
+  "clientRating": 0,
+  "clientCountry": "United States",
+  "enterpriseJob": false,
+  "personsToHire": 0,
+  "budgetCurrency": null,
+  "customJobScore": 0,
+  "engagementType": "PART_TIME",
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "1691099315067957248",
+      "name": "Supabase",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626783291064320",
+      "name": "Stripe",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626715037155328",
+      "name": "Application Security",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1270387291734654976",
+      "name": "Security Assessment & Testing",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626773660942336",
+      "name": "React",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "996364628025274389",
+      "name": "TypeScript",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626762688643072",
+      "name": "Next.js",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1691099314241679360",
+      "name": "AI App Development",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1691099314245873665",
+      "name": "AI Agent Development",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "996364628012691466",
+      "name": "React Native",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "996364628000108546",
+      "name": "PostgreSQL",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1110580482566246400",
+      "name": "API Integration",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1733104400580624384",
+      "name": "OpenAI API",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1484275080529367040",
+      "name": "Twilio",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1484275089215770624",
+      "name": "Full-Stack Development",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "2089297983473115136",
+      "name": "Lovable",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626794888314880",
+      "name": "Web Application Security",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626725422252032",
+      "name": "Code Review",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "2096951345291300864",
+      "name": "Claude Code",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "IntermediateLevel",
+  "hourlyBudgetMax": null,
+  "hourlyBudgetMin": null,
+  "totalApplicants": 16,
+  "clientTotalSpent": 0,
+  "repostDetectedAt": null,
+  "clientCountryCode": "USA",
+  "clientReviewCount": 0,
+  "sourcingTimestamp": null,
+  "engagementDuration": "Less than 1 month",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "Hi Andrew,\n\nI’m looking for a technical developer to evaluate an existing web application built in Lovable before I assign any implementation work.\n\nThe application is SBAR On Demand, a nursing-focused web application that is already live and has an established product structure. I am not looking for a rebuild. My priority is preserving the existing application and bringing in someone who can accurately assess the current build, work within it, and implement changes carefully.\n\nI’d like to start with a small, paid technical assessment rather than a larger development engagement.\n\nFor the assessment, I would need you to:\n- confirm the authoritative build/source environment;\n- review the existing project structure;\n- determine the current implementation state of one planned feature;\n- explain the likely implementation and deployment path;\n- identify where two known product/analytics blockers affect that feature; and\n- provide brief written findings and recommendations.\nThis first engagement is assessment only. It does not include implementation, deployment, or authorization to make production changes.\n\nIf the assessment goes well, I may then consider a separate engagement for implementation.\n\nCould you let me know:\n1. whether this type of existing-app review fits your work;\n2. whether you are comfortable working within an existing Lovable application rather than rebuilding it;\n3. your availability;\n4. whether you can quote this as a fixed-price assessment; and\n5. what access you would need to perform the review safely?\nI can provide additional feature details and execute an NDA before access if appropriate.\n\nThank you,\nEve",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": null,
+  "engagementDurationWeeks": 3,
+  "clientHasFinancialPrivacy": false
+}

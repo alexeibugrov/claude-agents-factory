@@ -1,0 +1,192 @@
+{
+  "url": "https://www.upwork.com/jobs/~022115338988583595153",
+  "jobId": "2115338988583595153",
+  "title": "AI agent development and deployment",
+  "skills": [
+    "AI Agent Development",
+    "Artificial Intelligence",
+    "Python",
+    "Automation",
+    "Machine Learning",
+    "AI Development",
+    "Business Process Automation",
+    "Automated Workflow",
+    "Deep Learning",
+    "AI Chatbot",
+    "Generative AI",
+    "Full-Stack Development",
+    "Web Application",
+    "Retrieval Augmented Generation",
+    "Large Language Model",
+    "AI Bot",
+    "CRM Automation",
+    "AI Agents",
+    "AI Automation",
+    "HubSpot"
+  ],
+  "source": "upwork.com",
+  "jobType": "HOURLY",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022115338988583595153",
+  "salaryMax": null,
+  "salaryMin": null,
+  "scrapedAt": "2026-10-28T07:32:00.324Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-28T07:04:51.084Z",
+  "lastSeenAt": "2026-10-28T07:32:00.324Z",
+  "repostOfId": null,
+  "salaryType": "HOURLY",
+  "contentHash": "5eb58ea2749fb18e0463a0f5dabb66d98b236aea483b4d216ec7ef8499ef207d",
+  "description": "need to deploy ai agent solution should have option to add many agents in future. what will be your charge",
+  "firstSeenAt": "2026-10-28T07:32:00.324Z",
+  "publishTime": "2026-10-28T07:06:25.345Z",
+  "budgetAmount": null,
+  "clientRating": 4.94,
+  "clientCountry": "India",
+  "enterpriseJob": false,
+  "personsToHire": 0,
+  "budgetCurrency": null,
+  "customJobScore": 3.98,
+  "engagementType": "PART_TIME",
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "1691099314245873665",
+      "name": "AI Agent Development",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626716094119936",
+      "name": "Artificial Intelligence",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "996364628025274386",
+      "name": "Python",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626717876699136",
+      "name": "Automation",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626755474440192",
+      "name": "Machine Learning",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1691099314254262272",
+      "name": "AI Development",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1192876963991666688",
+      "name": "Business Process Automation",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1270387293403987968",
+      "name": "Automated Workflow",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626730904207360",
+      "name": "Deep Learning",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1623716864341708800",
+      "name": "AI Chatbot",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1631308909400477696",
+      "name": "Generative AI",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1484275089215770624",
+      "name": "Full-Stack Development",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1110580737240190976",
+      "name": "Web Application",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1733104401058775043",
+      "name": "Retrieval Augmented Generation",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1631308909744410624",
+      "name": "Large Language Model",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1691099314170376192",
+      "name": "AI Bot",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1549040408135077888",
+      "name": "CRM Automation",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "2098024607147872256",
+      "name": "AI Agents",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "2098024691122032640",
+      "name": "AI Automation",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626745198395392",
+      "name": "HubSpot",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "IntermediateLevel",
+  "hourlyBudgetMax": null,
+  "hourlyBudgetMin": null,
+  "totalApplicants": 18,
+  "clientTotalSpent": 3488.79,
+  "repostDetectedAt": null,
+  "clientCountryCode": "IND",
+  "clientReviewCount": 29,
+  "sourcingTimestamp": null,
+  "engagementDuration": "Less than 1 month",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "need to deploy ai agent solution should have option to add many agents in future. what will be your charge",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": true,
+  "engagementDurationWeeks": 3,
+  "clientHasFinancialPrivacy": false
+}

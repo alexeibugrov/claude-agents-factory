@@ -1,0 +1,94 @@
+{
+  "url": "https://www.upwork.com/jobs/~022114809844208701748",
+  "jobId": "2114809844208701748",
+  "title": "RevContent Automated Widget Optimization Script (Python, API)",
+  "skills": [
+    "Bot Development",
+    "AI Integration APIs & Tools",
+    "OpenAI Custom GPTs",
+    "Scripting & Automation Deliverables",
+    "AI Model Integration",
+    "Bot Framework"
+  ],
+  "source": "upwork.com",
+  "jobType": "HOURLY",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022114809844208701748",
+  "salaryMax": 60,
+  "salaryMin": 30,
+  "scrapedAt": "2026-10-26T20:22:44.768Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-26T20:02:13.031Z",
+  "lastSeenAt": "2026-10-26T20:22:44.768Z",
+  "repostOfId": null,
+  "salaryType": "HOURLY",
+  "contentHash": "e94c20e0c228776287280ac929d510c5a424a79e4c22c0d2bd060bd566080b30",
+  "description": "A script that runs on a schedule, pulls widget-level performance from the RevContent Stats & Management API, and manages widget bids and blocks based on CPA against a target we set.\n\nSpec\n\nAuth to the RevContent API (client ID/secret). Pull last [7] days of widget stats per boost: clicks, spend, conversions.\nCompute CPA per widget. Apply rules from a config file:\nCPA below target × 0.8 with ≥ [N] conversions → raise bid [15]%\nCPA above target × 1.2 with ≥ [N] conversions → lower bid [20]%\nCPA above target × 2.0 with ≥ [N] conversions → block widget\n≥ [N] clicks, 0 conversions → block widget\nUnder minimum sample → no change\nPush bid changes and widget blocks via the API.\nGuardrails: bid floor and ceiling, max one action per widget per run, max [X] blocks per run, dry-run flag for the first run.\nLog every action (widget, old value, new value, reason) to a CSV.\nRuns hourly or daily via cron / GitHub Actions.\n\nYou\n\nHave worked with a native ad platform API (RevContent, Taboola, Outbrain, MGID). Know what a widget is and why widget-level optimization is where native campaigns are won or lost.\nPython, REST/OAuth2.\n\nWe provide: API credentials, target CPA, starting thresholds.\n\nEngagement: Fixed price, [$X]. Delivered as a repo with a README. More work behind it if this runs clean.\n\nHow to apply: Widget A has 500 clicks, 3 conversions, $19 CPA against a $15 target. Widget B has 60 clicks, 0 conversions. Widget C has 300 clicks, 2 conversions, $38 CPA. What does your script do to each, and why? Link one thing you’ve built against an ad API.",
+  "firstSeenAt": "2026-10-26T20:22:44.768Z",
+  "publishTime": "2026-10-26T20:03:38.692Z",
+  "budgetAmount": null,
+  "clientRating": 4.94,
+  "clientCountry": "United States",
+  "enterpriseJob": false,
+  "personsToHire": 1,
+  "budgetCurrency": null,
+  "customJobScore": 4.48,
+  "engagementType": "PART_TIME",
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "1031626721043398656",
+      "name": "Bot Development",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1737190624054652928",
+      "name": "AI Integration APIs & Tools",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "2098024649007026176",
+      "name": "OpenAI Custom GPTs",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1225465956979150848",
+      "name": "Scripting & Automation Deliverables",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1623716863997775872",
+      "name": "AI Model Integration",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1484275196417986560",
+      "name": "Bot Framework",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "ExpertLevel",
+  "hourlyBudgetMax": 60,
+  "hourlyBudgetMin": 30,
+  "totalApplicants": 50,
+  "clientTotalSpent": 57319.49,
+  "repostDetectedAt": null,
+  "clientCountryCode": "USA",
+  "clientReviewCount": 48,
+  "sourcingTimestamp": null,
+  "engagementDuration": "Less than 1 month",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "A script that runs on a schedule, pulls widget-level performance from the RevContent Stats & Management API, and manages widget bids and blocks based on CPA against a target we set.\n\nSpec\n\nAuth to the RevContent API (client ID/secret). Pull last [7] days of widget stats per boost: clicks, spend, conversions.\nCompute CPA per widget. Apply rules from a config file:\nCPA below target × 0.8 with ≥ [N] conversions → raise bid [15]%\nCPA above target × 1.2 with ≥ [N] conversions → lower bid [20]%\nCPA above target × 2.0 with ≥ [N] conversions → block widget\n≥ [N] clicks, 0 conversions → block widget\nUnder minimum sample → no change\nPush bid changes and widget blocks via the API.\nGuardrails: bid floor and ceiling, max one action per widget per run, max [X] blocks per run, dry-run flag for the first run.\nLog every action (widget, old value, new value, reason) to a CSV.\nRuns hourly or daily via cron / GitHub Actions.\n\nYou\n\nHave worked with a native ad platform API (RevContent, Taboola, Outbrain, MGID). Know what a widget is and why widget-level optimization is where native campaigns are won or lost.\nPython, REST/OAuth2.\n\nWe provide: API credentials, target CPA, starting thresholds.\n\nEngagement: Fixed price, [$X]. Delivered as a repo with a README. More work behind it if this runs clean.\n\nHow to apply: Widget A has 500 clicks, 3 conversions, $19 CPA against a $15 target. Widget B has 60 clicks, 0 conversions. Widget C has 300 clicks, 2 conversions, $38 CPA. What does your script do to each, and why? Link one thing you’ve built against an ad API.",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": true,
+  "engagementDurationWeeks": 3,
+  "clientHasFinancialPrivacy": false
+}

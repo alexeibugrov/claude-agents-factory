@@ -1,0 +1,101 @@
+{
+  "url": "https://www.upwork.com/jobs/~022115495725915647121",
+  "jobId": "2115495725915647121",
+  "title": "Salesforce Agentforce Developer: Security Proof of Concept",
+  "skills": [
+    "Salesforce",
+    "Apex",
+    "Agentforce",
+    "API Integration",
+    "AI Agent Development",
+    "Technical Documentation",
+    "Salesforce App Development"
+  ],
+  "source": "upwork.com",
+  "jobType": "HOURLY",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022115495725915647121",
+  "salaryMax": 70,
+  "salaryMin": 40,
+  "scrapedAt": "2026-10-28T17:33:10.281Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-28T17:27:40.191Z",
+  "lastSeenAt": "2026-10-28T17:33:10.281Z",
+  "repostOfId": null,
+  "salaryType": "HOURLY",
+  "contentHash": "2dc1cae8cf22852772871b614d3b0cb1371e844ffda4acaac924ea0140141ead",
+  "description": "Salesforce Agentforce Developer: AI Agent Security Proof of Concept\n\nWe’re building a proof of concept that helps companies see, audit, and control the AI agents running in their Salesforce orgs. The project runs in a Salesforce Developer Edition lab, and the goal is to show how agent activity can be monitored and how risky actions can be blocked before they happen.\n\nWhat you’ll work on\n\nBuild and configure several types of Agentforce agents, with the setup scripted in Git so the lab can be rebuilt with one command.\nWrite read-only scripts that collect agent inventory, conversations, and tool usage through Salesforce APIs.\nCreate checks that detect risky agent configurations, such as weak authentication or excessive permissions.\nHelp build a small external service that can allow or block agent actions in real time.\nDocument everything clearly so another team can pick it up and run it without help.\n\nWhat we’re looking for\n\nHands-on experience with Salesforce Agentforce\nStrong skills in Apex, Flow, and Salesforce APIs\nA solid understanding of Salesforce security, including permissions, sharing, and authentication\nAn interest in security, and clear written communication\n\nDetails\n\nThis is a short-term, remote engagement that can start right away. The work is a lab and proof of concept, not a production product.\n\nTo apply, tell us briefly about an Agentforce project you’ve worked on, and which part of this work you’d be strongest at.",
+  "firstSeenAt": "2026-10-28T17:33:10.281Z",
+  "publishTime": "2026-10-28T17:27:40.559Z",
+  "budgetAmount": null,
+  "clientRating": 4.92,
+  "clientCountry": "Italy",
+  "enterpriseJob": false,
+  "personsToHire": 1,
+  "budgetCurrency": null,
+  "customJobScore": 3.23,
+  "engagementType": "PART_TIME",
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "1270387390737006592",
+      "name": "Salesforce",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626776534040576",
+      "name": "Apex",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "2098024602764824576",
+      "name": "Agentforce",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1110580482566246400",
+      "name": "API Integration",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1691099314245873665",
+      "name": "AI Agent Development",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626785384022016",
+      "name": "Technical Documentation",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626776546623488",
+      "name": "Salesforce App Development",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "ExpertLevel",
+  "hourlyBudgetMax": 70,
+  "hourlyBudgetMin": 40,
+  "totalApplicants": 10,
+  "clientTotalSpent": 946.22,
+  "repostDetectedAt": null,
+  "clientCountryCode": "ITA",
+  "clientReviewCount": 5,
+  "sourcingTimestamp": null,
+  "engagementDuration": "Less than 1 month",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "Salesforce Agentforce Developer: AI Agent Security Proof of Concept\n\nWe’re building a proof of concept that helps companies see, audit, and control the AI agents running in their Salesforce orgs. The project runs in a Salesforce Developer Edition lab, and the goal is to show how agent activity can be monitored and how risky actions can be blocked before they happen.\n\nWhat you’ll work on\n\nBuild and configure several types of Agentforce agents, with the setup scripted in Git so the lab can be rebuilt with one command.\nWrite read-only scripts that collect agent inventory, conversations, and tool usage through Salesforce APIs.\nCreate checks that detect risky agent configurations, such as weak authentication or excessive permissions.\nHelp build a small external service that can allow or block agent actions in real time.\nDocument everything clearly so another team can pick it up and run it without help.\n\nWhat we’re looking for\n\nHands-on experience with Salesforce Agentforce\nStrong skills in Apex, Flow, and Salesforce APIs\nA solid understanding of Salesforce security, including permissions, sharing, and authentication\nAn interest in security, and clear written communication\n\nDetails\n\nThis is a short-term, remote engagement that can start right away. The work is a lab and proof of concept, not a production product.\n\nTo apply, tell us briefly about an Agentforce project you’ve worked on, and which part of this work you’d be strongest at.",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": true,
+  "engagementDurationWeeks": 3,
+  "clientHasFinancialPrivacy": false
+}

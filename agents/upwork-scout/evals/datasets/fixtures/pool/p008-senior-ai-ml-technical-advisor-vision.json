@@ -1,0 +1,192 @@
+{
+  "url": "https://www.upwork.com/jobs/~022114939383052107461",
+  "jobId": "2114939383052107461",
+  "title": "Senior AI/ML Technical Advisor – Vision Optimization, Security & Scaling",
+  "skills": [
+    "AI Chatbot",
+    "OpenAI API",
+    "OCR Software",
+    "Python",
+    "PyTorch",
+    "API Integration",
+    "Automation",
+    "Data Extraction",
+    "Prompt Engineering",
+    "Rust",
+    "Data Engineering",
+    "Computer Vision",
+    "Machine Learning",
+    "Make.com",
+    "TypeScript",
+    "Web Scraping",
+    "YOLO",
+    "AI Agent Development",
+    "n8n",
+    "Zapier"
+  ],
+  "source": "upwork.com",
+  "jobType": "HOURLY",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022114939383052107461",
+  "salaryMax": null,
+  "salaryMin": null,
+  "scrapedAt": "2026-10-27T05:02:28.165Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-27T04:36:57.598Z",
+  "lastSeenAt": "2026-10-27T05:02:28.165Z",
+  "repostOfId": null,
+  "salaryType": "HOURLY",
+  "contentHash": "6bcccbc25bc3768973637abb481d74fee06d30af9435132e81b8f109c2a0f035",
+  "description": "​We’ve built the foundation for an AI/ML and Computer Vision product and are looking for a senior technical leader/advisor to help us scale it up.\n​We need guidance and hands-on architecture design around:\n​Optimizing Computer Vision pipelines for lower GPU load and efficient edge/cloud inference\n​High-level system security, database scaling, and API integration\n​Technical evaluation and documentation support for patent filing/IP strategy",
+  "firstSeenAt": "2026-10-27T05:02:28.165Z",
+  "publishTime": "2026-10-27T04:37:30.496Z",
+  "budgetAmount": null,
+  "clientRating": 0,
+  "clientCountry": "India",
+  "enterpriseJob": false,
+  "personsToHire": 0,
+  "budgetCurrency": null,
+  "customJobScore": 0,
+  "engagementType": "PART_TIME",
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "1623716864341708800",
+      "name": "AI Chatbot",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1733104400580624384",
+      "name": "OpenAI API",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1484275086430752768",
+      "name": "OCR Software",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "996364628025274386",
+      "name": "Python",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626772218101760",
+      "name": "PyTorch",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1110580482566246400",
+      "name": "API Integration",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626717876699136",
+      "name": "Automation",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626730153426944",
+      "name": "Data Extraction",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1623716864308154368",
+      "name": "Prompt Engineering",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626775997169664",
+      "name": "Rust",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1559203830655479808",
+      "name": "Data Engineering",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626726596657152",
+      "name": "Computer Vision",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626755474440192",
+      "name": "Machine Learning",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1225465944849223680",
+      "name": "Make.com",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "996364628025274389",
+      "name": "TypeScript",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1504884906003529729",
+      "name": "Web Scraping",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1633880476509859841",
+      "name": "YOLO",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1691099314245873665",
+      "name": "AI Agent Development",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1733104400597401607",
+      "name": "n8n",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626797853687808",
+      "name": "Zapier",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "IntermediateLevel",
+  "hourlyBudgetMax": null,
+  "hourlyBudgetMin": null,
+  "totalApplicants": 0,
+  "clientTotalSpent": 0,
+  "repostDetectedAt": null,
+  "clientCountryCode": "IND",
+  "clientReviewCount": 0,
+  "sourcingTimestamp": null,
+  "engagementDuration": "Less than 1 month",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "​We’ve built the foundation for an AI/ML and Computer Vision product and are looking for a senior technical leader/advisor to help us scale it up.\n​We need guidance and hands-on architecture design around:\n​Optimizing Computer Vision pipelines for lower GPU load and efficient edge/cloud inference\n​High-level system security, database scaling, and API integration\n​Technical evaluation and documentation support for patent filing/IP strategy",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": null,
+  "engagementDurationWeeks": 3,
+  "clientHasFinancialPrivacy": false
+}

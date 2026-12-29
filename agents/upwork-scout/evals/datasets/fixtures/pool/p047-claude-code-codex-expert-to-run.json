@@ -1,0 +1,101 @@
+{
+  "url": "https://www.upwork.com/jobs/~022115510698063498845",
+  "jobId": "2115510698063498845",
+  "title": "Claude Code, Codex expert to run SEO, AEO, GEO across multiple projects",
+  "skills": [
+    "Shopify",
+    "Shopify Templates",
+    "Ecommerce Website Development",
+    "Web Development",
+    "Claude Code",
+    "OpenAI Codex",
+    "Klaviyo"
+  ],
+  "source": "upwork.com",
+  "jobType": "HOURLY",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022115510698063498845",
+  "salaryMax": 27,
+  "salaryMin": 10,
+  "scrapedAt": "2026-10-28T18:31:56.046Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-28T18:27:09.806Z",
+  "lastSeenAt": "2026-10-28T18:31:56.046Z",
+  "repostOfId": null,
+  "salaryType": "HOURLY",
+  "contentHash": "255fe73549769f16d6251f74a3490ccbf81fcd82e6f9ded5d3a7a6b2a05f271b",
+  "description": "We’re looking for a Claude Code/ Codex expert to help us implement, manage SEO, AEO, GEO across multiple projects and industries.  \nShare your recent work and results examples.",
+  "firstSeenAt": "2026-10-28T18:31:56.046Z",
+  "publishTime": "2026-10-28T18:27:10.061Z",
+  "budgetAmount": null,
+  "clientRating": 4.89,
+  "clientCountry": "United States",
+  "enterpriseJob": false,
+  "personsToHire": 1,
+  "budgetCurrency": null,
+  "customJobScore": 4.72,
+  "engagementType": "FULL_TIME",
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "1031626779570716672",
+      "name": "Shopify",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626779600076800",
+      "name": "Shopify Templates",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626733781499904",
+      "name": "Ecommerce Website Development",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626795211276288",
+      "name": "Web Development",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "2096951345291300864",
+      "name": "Claude Code",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1623716864157159424",
+      "name": "OpenAI Codex",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626752756531200",
+      "name": "Klaviyo",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "IntermediateLevel",
+  "hourlyBudgetMax": 27,
+  "hourlyBudgetMin": 10,
+  "totalApplicants": 1,
+  "clientTotalSpent": 567561.64,
+  "repostDetectedAt": null,
+  "clientCountryCode": "USA",
+  "clientReviewCount": 89,
+  "sourcingTimestamp": null,
+  "engagementDuration": "More than 6 months",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "We’re looking for a Claude Code/ Codex expert to help us implement, manage SEO, AEO, GEO across multiple projects and industries.  \nShare your recent work and results examples.",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": true,
+  "engagementDurationWeeks": 52,
+  "clientHasFinancialPrivacy": false
+}

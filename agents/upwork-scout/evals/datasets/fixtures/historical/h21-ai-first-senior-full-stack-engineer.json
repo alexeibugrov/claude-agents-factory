@@ -1,0 +1,192 @@
+{
+  "url": "https://www.upwork.com/jobs/~022115095145968635485",
+  "jobId": "2115095145968635485",
+  "title": "AI-First Senior Full-Stack Engineer: Node.js, Python, .NET | System Design, Security, SEO, AEO & GEO",
+  "skills": [
+    "Python",
+    "Artificial Intelligence",
+    "Generative AI",
+    "Machine Learning",
+    "LangChain",
+    "Large Language Model",
+    "AI Agent Development",
+    "Retrieval Augmented Generation",
+    "Natural Language Processing",
+    "OpenAI API",
+    "Django",
+    "FastAPI",
+    "LLaMA",
+    "Prompt Engineering",
+    "React",
+    "Next.js",
+    "Amazon Web Services",
+    "PostgreSQL",
+    "Pinecone",
+    "Machine Learning Model"
+  ],
+  "source": "upwork.com",
+  "jobType": "HOURLY",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022115095145968635485",
+  "salaryMax": null,
+  "salaryMin": null,
+  "scrapedAt": "2026-10-27T18:03:19.856Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-27T14:55:54.446Z",
+  "lastSeenAt": "2026-10-27T18:03:19.856Z",
+  "repostOfId": null,
+  "salaryType": "HOURLY",
+  "contentHash": "e35317d6fcbff6ecec2bd21b645adb46d3667df25c4fb5c35e79f8dbcb189da3",
+  "description": "Description:\nExperienced senior AI-first full-stack engineer taking full ownership of AI improvements, web development, system design, security and search growth.\n\n- AI integration, automation and AI-powered improvements\n- Full-stack web development with Node.js, Python and .NET\n- System design and architecture improvements\n- Web security improvements and hardening\n- Web performance and Core Web Vitals optimization\n- Technical SEO, AEO and GEO for Google and AI search\n- GA4, PostHog and Search Console analytics\n- AI-first delivery with Claude Code\n\nSkills:\nArtificial Intelligence, Generative AI, AI Development, AI Integration, Node.js, Python, Full Stack Development, ASP.NET, System Design, Web Security, Technical SEO, Answer Engine Optimization, Generative Engine Optimization, Claude",
+  "firstSeenAt": "2026-10-27T18:03:19.856Z",
+  "publishTime": "2026-10-27T17:55:56.170Z",
+  "budgetAmount": null,
+  "clientRating": 0,
+  "clientCountry": "China",
+  "enterpriseJob": false,
+  "personsToHire": 0,
+  "budgetCurrency": null,
+  "customJobScore": 2,
+  "engagementType": "PART_TIME",
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "996364628025274386",
+      "name": "Python",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626716094119936",
+      "name": "Artificial Intelligence",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1631308909400477696",
+      "name": "Generative AI",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626755474440192",
+      "name": "Machine Learning",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1691099315676131329",
+      "name": "LangChain",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1631308909744410624",
+      "name": "Large Language Model",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1691099314245873665",
+      "name": "AI Agent Development",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1733104401058775043",
+      "name": "Retrieval Augmented Generation",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626761858170880",
+      "name": "Natural Language Processing",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1733104400580624384",
+      "name": "OpenAI API",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626732309299200",
+      "name": "Django",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1691099315655159809",
+      "name": "FastAPI",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1633880476501471232",
+      "name": "LLaMA",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1623716864308154368",
+      "name": "Prompt Engineering",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626773660942336",
+      "name": "React",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626762688643072",
+      "name": "Next.js",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "996364628012691471",
+      "name": "Amazon Web Services",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "996364628000108546",
+      "name": "PostgreSQL",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1691099315009236992",
+      "name": "Pinecone",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1253342885165281280",
+      "name": "Machine Learning Model",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "IntermediateLevel",
+  "hourlyBudgetMax": null,
+  "hourlyBudgetMin": null,
+  "totalApplicants": 0,
+  "clientTotalSpent": 1000,
+  "repostDetectedAt": null,
+  "clientCountryCode": "CHN",
+  "clientReviewCount": 0,
+  "sourcingTimestamp": null,
+  "engagementDuration": "Less than 1 month",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "Description:\nExperienced senior AI-first full-stack engineer taking full ownership of AI improvements, web development, system design, security and search growth.\n\n- AI integration, automation and AI-powered improvements\n- Full-stack web development with Node.js, Python and .NET\n- System design and architecture improvements\n- Web security improvements and hardening\n- Web performance and Core Web Vitals optimization\n- Technical SEO, AEO and GEO for Google and AI search\n- GA4, PostHog and Search Console analytics\n- AI-first delivery with Claude Code\n\nSkills:\nArtificial Intelligence, Generative AI, AI Development, AI Integration, Node.js, Python, Full Stack Development, ASP.NET, System Design, Web Security, Technical SEO, Answer Engine Optimization, Generative Engine Optimization, Claude",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": true,
+  "engagementDurationWeeks": 3,
+  "clientHasFinancialPrivacy": false
+}

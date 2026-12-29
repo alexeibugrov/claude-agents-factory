@@ -1,0 +1,73 @@
+{
+  "url": "https://www.upwork.com/jobs/~022115054135241813137",
+  "jobId": "2115054135241813137",
+  "title": "UX/UI Designer for macOS Personal AI Agent",
+  "skills": [
+    "Figma",
+    "Prototyping",
+    "Interaction Design"
+  ],
+  "source": "upwork.com",
+  "jobType": "HOURLY",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022115054135241813137",
+  "salaryMax": 75,
+  "salaryMin": 35,
+  "scrapedAt": "2026-10-27T12:31:28.182Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-27T12:12:56.648Z",
+  "lastSeenAt": "2026-10-27T12:31:28.182Z",
+  "repostOfId": null,
+  "salaryType": "HOURLY",
+  "contentHash": "4f9658abf054804ad53d6cae2a66eac81bde0399c6065a6878857f0ab787b99a",
+  "description": "We are building a personal AI agent that seamlessly switches between Assistance Mode and Delegation Mode, bringing actionable intelligence directly into how people use their computers. It lives on the Mac as a small island at the top of the screen, a ⌘↩ quick-ask box and a chat window, and it runs tasks in the user's own browser. We're looking for a UX/UI Designer who can turn complex agent behaviour into clear, calm, trustworthy interfaces.\n\nKey Responsibilities\n• Product Design: Design end-to-end flows for the Mac app: the island, the ⌘↩ box, the chat, task progress, questions the agent asks, and the moment a task is done.\n• UX for AI Agents: Make it obvious what the agent is doing, when it needs the user, and how to take over or stop it, without overwhelming them.\n• Design System: Build and maintain a macOS-native design system (components, typography, colour, motion, light and dark mode).\n• Prototyping & Testing: Create interactive prototypes, run quick usability tests with real users, and iterate from what you learn.\n• Collaboration: Work closely with our Swift engineer and backend team to ship pixel-perfect, feasible designs.\n\nTools & Skills\n• Figma (components, auto layout, prototyping)\n• macOS Human Interface Guidelines, SwiftUI-aware design\n• Motion and micro-interactions (Principle, Rive or After Effects a plus)\n• User research and usability testing\n\nRequirements\n• 3+ years designing digital products, with a portfolio showing shipped work.\n• Experience designing desktop or productivity apps; AI experience is a plus.\n• Strong visual craft and an eye for detail, in light and dark mode.\n• Able to explain design decisions clearly and turn feedback into better designs fast.\n• Comfortable working independently in a small, fast-moving startup.\n\nWhat Success Looks Like\n• A clear, consistent design system the whole app uses.\n• Users understand at a glance what Align is doing and what it needs from them.\n• Measurably fewer drop-offs in key flows (first task, questions the agent asks).\n• A product that feels native to macOS, fast and trustworthy.",
+  "firstSeenAt": "2026-10-27T12:31:28.182Z",
+  "publishTime": "2026-10-27T12:13:27.643Z",
+  "budgetAmount": null,
+  "clientRating": 0,
+  "clientCountry": "Morocco",
+  "enterpriseJob": false,
+  "personsToHire": 1,
+  "budgetCurrency": null,
+  "customJobScore": 0,
+  "engagementType": "FULL_TIME",
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "1052162208781094930",
+      "name": "Figma",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1110580668327776256",
+      "name": "Prototyping",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626748750970880",
+      "name": "Interaction Design",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "IntermediateLevel",
+  "hourlyBudgetMax": 75,
+  "hourlyBudgetMin": 35,
+  "totalApplicants": 8,
+  "clientTotalSpent": 0,
+  "repostDetectedAt": null,
+  "clientCountryCode": "MAR",
+  "clientReviewCount": 0,
+  "sourcingTimestamp": null,
+  "engagementDuration": "More than 6 months",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "We are building a personal AI agent that seamlessly switches between Assistance Mode and Delegation Mode, bringing actionable intelligence directly into how people use their computers. It lives on the Mac as a small island at the top of the screen, a ⌘↩ quick-ask box and a chat window, and it runs tasks in the user's own browser. We're looking for a UX/UI Designer who can turn complex agent behaviour into clear, calm, trustworthy interfaces.\n\nKey Responsibilities\n• Product Design: Design end-to-end flows for the Mac app: the island, the ⌘↩ box, the chat, task progress, questions the agent asks, and the moment a task is done.\n• UX for AI Agents: Make it obvious what the agent is doing, when it needs the user, and how to take over or stop it, without overwhelming them.\n• Design System: Build and maintain a macOS-native design system (components, typography, colour, motion, light and dark mode).\n• Prototyping & Testing: Create interactive prototypes, run quick usability tests with real users, and iterate from what you learn.\n• Collaboration: Work closely with our Swift engineer and backend team to ship pixel-perfect, feasible designs.\n\nTools & Skills\n• Figma (components, auto layout, prototyping)\n• macOS Human Interface Guidelines, SwiftUI-aware design\n• Motion and micro-interactions (Principle, Rive or After Effects a plus)\n• User research and usability testing\n\nRequirements\n• 3+ years designing digital products, with a portfolio showing shipped work.\n• Experience designing desktop or productivity apps; AI experience is a plus.\n• Strong visual craft and an eye for detail, in light and dark mode.\n• Able to explain design decisions clearly and turn feedback into better designs fast.\n• Comfortable working independently in a small, fast-moving startup.\n\nWhat Success Looks Like\n• A clear, consistent design system the whole app uses.\n• Users understand at a glance what Align is doing and what it needs from them.\n• Measurably fewer drop-offs in key flows (first task, questions the agent asks).\n• A product that feels native to macOS, fast and trustworthy.",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": null,
+  "engagementDurationWeeks": 52,
+  "clientHasFinancialPrivacy": false
+}

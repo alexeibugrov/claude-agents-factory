@@ -1,0 +1,87 @@
+{
+  "url": "https://www.upwork.com/jobs/~022115136003116177114",
+  "jobId": "2115136003116177114",
+  "title": "AWS Developer Needed for API Development & Integration",
+  "skills": [
+    "Amazon Web Services",
+    "AWS Lambda",
+    "AWS Application",
+    "Azure AI Services",
+    "AWS AppSync"
+  ],
+  "source": "upwork.com",
+  "jobType": "HOURLY",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022115136003116177114",
+  "salaryMax": 66,
+  "salaryMin": 15,
+  "scrapedAt": "2026-10-27T18:03:19.856Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-27T17:38:15.579Z",
+  "lastSeenAt": "2026-10-27T18:03:19.856Z",
+  "repostOfId": null,
+  "salaryType": "HOURLY",
+  "contentHash": "2c9d099147296c0a64c798954ce037ad09418ba6afe1ab1cf243b2d6d3bc8068",
+  "description": "We’re looking for an experienced AWS Developer to help us develop, integrate, and optimize APIs within our existing AWS infrastructure. The ideal candidate has hands-on experience with AWS services, API design, and backend development, with a focus on building secure, scalable, and reliable solutions.\n\nResponsibilities\n\nDevelop, configure, and maintain APIs using AWS services.\n\nWork with Amazon API Gateway, AWS Lambda, and related cloud services.\n\nIntegrate APIs with existing applications, databases, and third-party platforms.\n\nReview the current AWS infrastructure and identify areas for improvement.\n\nImplement authentication, authorization, and API security best practices.\n\nTroubleshoot API issues and optimize performance and reliability.\n\nDocument API endpoints, configurations, and integration workflows.\n\nRequired Skills\n\nProven experience with AWS development and cloud infrastructure.\n\nStrong knowledge of REST APIs and API integration.\n\nHands-on experience with Amazon API Gateway and AWS Lambda.\n\nProficiency in Python, Node.js, or another backend programming language.\n\nUnderstanding of IAM roles, permissions, and cloud security.\n\nExperience with debugging, monitoring, and performance optimization.\n\nStrong problem-solving and communication skills.\n\nNice to Have\n\nExperience with AWS CloudWatch and infrastructure as code.\n\nFamiliarity with CI/CD pipelines and automated testing.\n\nExperience integrating third-party APIs and external services.\n\nProject Goal\n\nOur goal is to ensure our APIs are secure, efficient, and scalable while improving integration with our existing systems and AWS environment.\n\nHow to Apply\n\nPlease share a brief overview of your AWS development experience, relevant API integration projects, and the AWS services you’ve worked with. Include links to relevant work or examples where possible.\n\nWe look forward to working with a skilled developer who can help us strengthen and optimize our AWS API infrastructure.",
+  "firstSeenAt": "2026-10-27T18:03:19.856Z",
+  "publishTime": "2026-10-27T17:38:17.622Z",
+  "budgetAmount": null,
+  "clientRating": 0,
+  "clientCountry": "France",
+  "enterpriseJob": false,
+  "personsToHire": 1,
+  "budgetCurrency": null,
+  "customJobScore": 0,
+  "engagementType": "PART_TIME",
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "996364628012691471",
+      "name": "Amazon Web Services",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626718476484608",
+      "name": "AWS Lambda",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626718187077632",
+      "name": "AWS Application",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "2098024779009478656",
+      "name": "Azure AI Services",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626718199660544",
+      "name": "AWS AppSync",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "IntermediateLevel",
+  "hourlyBudgetMax": 66,
+  "hourlyBudgetMin": 15,
+  "totalApplicants": 41,
+  "clientTotalSpent": 0,
+  "repostDetectedAt": null,
+  "clientCountryCode": "FRA",
+  "clientReviewCount": 0,
+  "sourcingTimestamp": null,
+  "engagementDuration": "1 to 3 months",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "We’re looking for an experienced AWS Developer to help us develop, integrate, and optimize APIs within our existing AWS infrastructure. The ideal candidate has hands-on experience with AWS services, API design, and backend development, with a focus on building secure, scalable, and reliable solutions.\n\nResponsibilities\n\nDevelop, configure, and maintain APIs using AWS services.\n\nWork with Amazon API Gateway, AWS Lambda, and related cloud services.\n\nIntegrate APIs with existing applications, databases, and third-party platforms.\n\nReview the current AWS infrastructure and identify areas for improvement.\n\nImplement authentication, authorization, and API security best practices.\n\nTroubleshoot API issues and optimize performance and reliability.\n\nDocument API endpoints, configurations, and integration workflows.\n\nRequired Skills\n\nProven experience with AWS development and cloud infrastructure.\n\nStrong knowledge of REST APIs and API integration.\n\nHands-on experience with Amazon API Gateway and AWS Lambda.\n\nProficiency in Python, Node.js, or another backend programming language.\n\nUnderstanding of IAM roles, permissions, and cloud security.\n\nExperience with debugging, monitoring, and performance optimization.\n\nStrong problem-solving and communication skills.\n\nNice to Have\n\nExperience with AWS CloudWatch and infrastructure as code.\n\nFamiliarity with CI/CD pipelines and automated testing.\n\nExperience integrating third-party APIs and external services.\n\nProject Goal\n\nOur goal is to ensure our APIs are secure, efficient, and scalable while improving integration with our existing systems and AWS environment.\n\nHow to Apply\n\nPlease share a brief overview of your AWS development experience, relevant API integration projects, and the AWS services you’ve worked with. Include links to relevant work or examples where possible.\n\nWe look forward to working with a skilled developer who can help us strengthen and optimize our AWS API infrastructure.",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": null,
+  "engagementDurationWeeks": 9,
+  "clientHasFinancialPrivacy": false
+}

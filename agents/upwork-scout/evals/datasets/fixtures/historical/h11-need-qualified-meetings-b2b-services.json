@@ -1,0 +1,101 @@
+{
+  "url": "https://www.upwork.com/jobs/~022115556309232683803",
+  "jobId": "2115556309232683803",
+  "title": "Need Qualified Meetings b2b services",
+  "skills": [
+    "HubSpot",
+    "B2B Marketing",
+    "Conversion Rate Optimization",
+    "Landing Page Optimization",
+    "Advertising Strategy",
+    "Google Ads",
+    "LinkedIn Marketing"
+  ],
+  "source": "upwork.com",
+  "jobType": "HOURLY",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022115556309232683803",
+  "salaryMax": 100,
+  "salaryMin": 25,
+  "scrapedAt": "2026-10-28T22:01:55.559Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-28T21:28:24.340Z",
+  "lastSeenAt": "2026-10-28T22:01:55.559Z",
+  "repostOfId": null,
+  "salaryType": "HOURLY",
+  "contentHash": "b8d2f875c2e6c9ca7d10d5a36f608156ebf506d86dcc3c0408314fff7a42f1d1",
+  "description": "So,\n\nThis is what I do now:\n\nHubspot managed by claude code,s ame with facebook, soon linkedin, all the landing pages, branding etc...\n\nWe generated videos, ads, animations, landing pages and ran a campaign on meta for 2 weeks and got zero qualified leads at ~$150 daily spend.\n\nWe need someone who understands Audience management, re-targeting, campaigns, b2b businesses in Canada, strategy for b2b in canada, and can grow us and get us meetings fast. This person should be an expert in of course these cookie things and everything related to getting meetings in the pipeline and clients on the roster.",
+  "firstSeenAt": "2026-10-28T22:01:55.559Z",
+  "publishTime": "2026-10-28T21:30:52.719Z",
+  "budgetAmount": null,
+  "clientRating": 4.71,
+  "clientCountry": "Canada",
+  "enterpriseJob": false,
+  "personsToHire": 1,
+  "budgetCurrency": null,
+  "customJobScore": 3.91,
+  "engagementType": "AS_NEEDED",
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "1031626745198395392",
+      "name": "HubSpot",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626718690394112",
+      "name": "B2B Marketing",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626727209025536",
+      "name": "Conversion Rate Optimization",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1606277353227673600",
+      "name": "Landing Page Optimization",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1204836441522290688",
+      "name": "Advertising Strategy",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626741817786368",
+      "name": "Google Ads",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1549040753343074304",
+      "name": "LinkedIn Marketing",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "IntermediateLevel",
+  "hourlyBudgetMax": 100,
+  "hourlyBudgetMin": 25,
+  "totalApplicants": 13,
+  "clientTotalSpent": 3902.36,
+  "repostDetectedAt": null,
+  "clientCountryCode": "CAN",
+  "clientReviewCount": 11,
+  "sourcingTimestamp": null,
+  "engagementDuration": "1 to 3 months",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "So,\n\nThis is what I do now:\n\nHubspot managed by claude code,s ame with facebook, soon linkedin, all the landing pages, branding etc...\n\nWe generated videos, ads, animations, landing pages and ran a campaign on meta for 2 weeks and got zero qualified leads at ~$150 daily spend.\n\nWe need someone who understands Audience management, re-targeting, campaigns, b2b businesses in Canada, strategy for b2b in canada, and can grow us and get us meetings fast. This person should be an expert in of course these cookie things and everything related to getting meetings in the pipeline and clients on the roster.",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": true,
+  "engagementDurationWeeks": 9,
+  "clientHasFinancialPrivacy": false
+}

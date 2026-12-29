@@ -1,0 +1,219 @@
+# Human-reviewed screener labels for dataset historical: the ground truth for `evals metrics`.
+# Written by `evals label`; edit a score or specialization by hand to correct it.
+dataset: historical
+labels:
+  h01-asp-net-mvc-deployment-to-azure:
+    from_eval: eval-Q2U-2026-12-22T07:34:48
+    labeled_at: '2026-12-22T08:19:28+00:00'
+    note: null
+    score: 2
+    specialization: S6
+    verdict: approved
+  h02-sql-server-azure-consultant-build-customer:
+    from_eval: eval-Q2U-2026-12-22T07:34:48
+    labeled_at: '2026-12-22T08:19:28+00:00'
+    note: null
+    score: 2
+    specialization: S6
+    verdict: approved
+  h03-looking-for-an-experienced-cto-to:
+    from_eval: eval-Q2U-2026-12-22T07:34:48
+    labeled_at: '2026-12-22T08:19:28+00:00'
+    note: null
+    score: 2
+    specialization: S1
+    verdict: approved
+  h04-senior-video-editor-short-form-and:
+    from_eval: eval-Q2U-2026-12-22T07:34:48
+    labeled_at: '2026-12-22T08:19:28+00:00'
+    note: null
+    score: 0
+    specialization: S2
+    verdict: approved
+  h05-ai-automation-rag-exert:
+    from_eval: eval-Q2U-2026-12-22T07:34:48
+    labeled_at: '2026-12-22T08:19:28+00:00'
+    note: null
+    score: 2
+    specialization: S2
+    verdict: approved
+  h06-salesforce-agentforce-developer-security-proof-of:
+    from_eval: eval-Q2U-2026-12-22T07:34:48
+    labeled_at: '2026-12-22T08:19:28+00:00'
+    note: null
+    score: 1
+    specialization: S7
+    verdict: approved
+  h07-aws-developer-needed-for-amazon-bedrock:
+    from_eval: eval-Q2U-2026-12-22T07:34:48
+    labeled_at: '2026-12-22T08:19:28+00:00'
+    note: null
+    score: 4
+    specialization: S4
+    verdict: approved
+  h08-full-stack-engineer-needed-who-can:
+    from_eval: eval-Q2U-2026-12-22T07:34:48
+    labeled_at: '2026-12-22T08:19:28+00:00'
+    note: null
+    score: 1
+    specialization: S2
+    verdict: approved
+  h09-german-speaking-product-generalist-ux-ai:
+    from_eval: eval-Q2U-2026-12-22T07:34:48
+    labeled_at: '2026-12-22T08:19:28+00:00'
+    note: null
+    score: 2
+    specialization: S2
+    verdict: approved
+  h10-ai-agent-developer-needed:
+    from_eval: eval-Q2U-2026-12-22T07:34:48
+    labeled_at: '2026-12-22T08:19:28+00:00'
+    note: null
+    score: 2
+    specialization: S2
+    verdict: approved
+  h11-need-qualified-meetings-b2b-services:
+    from_eval: eval-Q2U-2026-12-22T07:34:48
+    labeled_at: '2026-12-22T08:19:28+00:00'
+    note: null
+    score: 0
+    specialization: S2
+    verdict: approved
+  h12-gcp-devops-engineer:
+    from_eval: eval-Q2U-2026-12-22T07:34:48
+    labeled_at: '2026-12-22T08:19:28+00:00'
+    note: '5/5 | S6 | FluxCD experience (ArgoCD instead) - similar tools experience
+      is relevant
+
+      Also it''s not full time, they mentioned business hours to be available , but
+      it''s not a full time role'
+    score: 5
+    specialization: null
+    verdict: rejected
+  h13-llm-response-quality-evaluators-needed-english:
+    from_eval: eval-Q2U-2026-12-22T07:34:48
+    labeled_at: '2026-12-22T08:19:28+00:00'
+    note: null
+    score: 0
+    specialization: S2
+    verdict: approved
+  h14-market-researchers-needed-sourcing-exp-chatgpt:
+    from_eval: eval-Q2U-2026-12-22T07:34:48
+    labeled_at: '2026-12-22T08:19:28+00:00'
+    note: null
+    score: 0
+    specialization: S2
+    verdict: approved
+  h15-pre-launch-security-review-pentest-of:
+    from_eval: eval-Q2U-2026-12-22T07:34:48
+    labeled_at: '2026-12-22T08:19:28+00:00'
+    note: null
+    score: 1
+    specialization: S7
+    verdict: approved
+  h16-claude-code-and-codex-expert-for:
+    from_eval: eval-Q2U-2026-12-22T07:34:48
+    labeled_at: '2026-12-22T08:19:28+00:00'
+    note: null
+    score: 1
+    specialization: S2
+    verdict: approved
+  h17-zoho-crm-consultant-needed-dental-clinic:
+    from_eval: eval-Q2U-2026-12-22T07:34:48
+    labeled_at: '2026-12-22T08:19:28+00:00'
+    note: null
+    score: 0
+    specialization: S2
+    verdict: approved
+  h19-senior-accountant-fp-a-lead-for:
+    from_eval: eval-Q2U-2026-12-22T07:34:48
+    labeled_at: '2026-12-22T08:19:28+00:00'
+    note: null
+    score: 0
+    specialization: S1
+    verdict: approved
+  h20-martech-systems-integrator-social-command-center:
+    from_eval: eval-Q2U-2026-12-22T07:34:48
+    labeled_at: '2026-12-22T08:19:28+00:00'
+    note: null
+    score: 1
+    specialization: S1
+    verdict: approved
+  h21-ai-first-senior-full-stack-engineer:
+    from_eval: eval-Q2U-2026-12-22T07:34:48
+    labeled_at: '2026-12-22T08:19:28+00:00'
+    note: null
+    score: 1
+    specialization: S2
+    verdict: approved
+  h22-consumer-research-specialist-data-analyst-frameworks:
+    from_eval: eval-Q2U-2026-12-22T07:34:48
+    labeled_at: '2026-12-22T08:19:28+00:00'
+    note: null
+    score: 0
+    specialization: S2
+    verdict: approved
+  h23-cloud-deployment-devops:
+    from_eval: eval-Q2U-2026-12-22T07:34:48
+    labeled_at: '2026-12-22T08:19:28+00:00'
+    note: "5/5 S6 Small one-off commodity deployment with little recurring potential;\
+      \ Scope is far below the operator's enterprise-scale experience; MongoDB Atlas\
+      \ and EC2/Compose are only lightly covered.\nWe consider all types - basic and\
+      \ complex. \nNever assess recuring potential and make mark based on it. It's\
+      \ ideal work. Simple, fast."
+    score: 5
+    specialization: null
+    verdict: rejected
+  h24-fast-full-stack-developer-next-js:
+    from_eval: eval-Q2U-2026-12-22T07:34:48
+    labeled_at: '2026-12-22T08:19:28+00:00'
+    note: null
+    score: 2
+    specialization: S5
+    verdict: approved
+  h25-senior-solution-architect-enterprise-platform-re:
+    from_eval: eval-Q2U-2026-12-22T07:34:48
+    labeled_at: '2026-12-22T08:19:28+00:00'
+    note: null
+    score: 4
+    specialization: S1
+    verdict: approved
+  h26-ai-tool-expert-for-enterprise-training:
+    from_eval: eval-Q2U-2026-12-22T07:34:48
+    labeled_at: '2026-12-22T08:19:28+00:00'
+    note: null
+    score: 0
+    specialization: S5
+    verdict: approved
+  h27-devops-engineer-for-aws:
+    from_eval: eval-Q2U-2026-12-22T07:34:48
+    labeled_at: '2026-12-22T08:19:28+00:00'
+    note: '5/5 Generic, loosely defined scope; commodity DevOps work; Short under-1-month
+      engagement with limited recurring potential
+
+      Never assess recuring potential. There is nothing wrong with  defined scope;
+      commodity DevOps work'
+    score: 5
+    specialization: null
+    verdict: rejected
+  h28-data-mining-build-an-automated-web:
+    from_eval: eval-Q2U-2026-12-22T07:34:48
+    labeled_at: '2026-12-22T08:19:28+00:00'
+    note: null
+    score: 2
+    specialization: S2
+    verdict: approved
+  h29-senior-microsoft-copilot-studio-for-ai:
+    from_eval: eval-Q2U-2026-12-22T07:34:48
+    labeled_at: '2026-12-22T08:19:28+00:00'
+    note: null
+    score: 3
+    specialization: S3
+    verdict: approved
+  h30-senior-security-architect-application-cloud-ai:
+    from_eval: eval-Q2U-2026-12-22T07:34:48
+    labeled_at: '2026-12-22T08:19:28+00:00'
+    note: null
+    score: 3
+    specialization: S7
+    verdict: approved

@@ -1,0 +1,94 @@
+{
+  "url": "https://www.upwork.com/jobs/~022115116310757059729",
+  "jobId": "2115116310757059729",
+  "title": "Cloud Deployment & DevOps",
+  "skills": [
+    "DevOps Engineering Deliverables",
+    "DevOps Engineering Skills",
+    "DevOps Engineering",
+    "CI/CD Platform",
+    "Azure DevOps Server",
+    "DevOps"
+  ],
+  "source": "upwork.com",
+  "jobType": "HOURLY",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022115116310757059729",
+  "salaryMax": 45,
+  "salaryMin": 20,
+  "scrapedAt": "2026-10-27T16:32:54.036Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-27T16:20:00.556Z",
+  "lastSeenAt": "2026-10-27T16:32:54.036Z",
+  "repostOfId": null,
+  "salaryType": "HOURLY",
+  "contentHash": "7debbd55a5d55873cfbae1c78d58bc3a70eb0371be86738cdbb4638754b3a59a",
+  "description": "Title: Deploy and Stabilize Our Web Application on the Cloud (AWS / GCP, Docker)\n\nWe have a web application (Node.js/Python backend with a MongoDB database) that needs to be deployed to production and made reliable.\n\nScope:\n\nDeploy the app on AWS or Google Cloud using Docker\nSet up a domain, SSL (HTTPS), and a reverse proxy\nConfigure environment variables and secrets securely\nSet up basic monitoring, alerts, and automatic restarts\nSuggest ways to reduce our monthly cloud costs\n\nIdeal freelancer:\n\nStrong hands-on experience with AWS (EC2, S3) and/or Google Cloud\nComfortable with Docker, Docker Compose, and Linux servers\nExperience with MongoDB Atlas\nClear communicator who documents what they set up\n\nDeliverables: the app running in production with HTTPS, a short deployment guide, and a walkthrough call.\n\nPlease describe a similar deployment you’ve done.",
+  "firstSeenAt": "2026-10-27T16:32:54.036Z",
+  "publishTime": "2026-10-27T16:21:46.826Z",
+  "budgetAmount": null,
+  "clientRating": 4.95,
+  "clientCountry": "United States",
+  "enterpriseJob": false,
+  "personsToHire": 1,
+  "budgetCurrency": null,
+  "customJobScore": 4.98,
+  "engagementType": "PART_TIME",
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "1110580547800256512",
+      "name": "DevOps Engineering Deliverables",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1110580547376631808",
+      "name": "DevOps Engineering Skills",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1559203831032967168",
+      "name": "DevOps Engineering",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1110580518410768384",
+      "name": "CI/CD Platform",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626786118025216",
+      "name": "Azure DevOps Server",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626731499798528",
+      "name": "DevOps",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "IntermediateLevel",
+  "hourlyBudgetMax": 45,
+  "hourlyBudgetMin": 20,
+  "totalApplicants": 37,
+  "clientTotalSpent": 408516.18,
+  "repostDetectedAt": null,
+  "clientCountryCode": "USA",
+  "clientReviewCount": 166,
+  "sourcingTimestamp": null,
+  "engagementDuration": "1 to 3 months",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "Title: Deploy and Stabilize Our Web Application on the Cloud (AWS / GCP, Docker)\n\nWe have a web application (Node.js/Python backend with a MongoDB database) that needs to be deployed to production and made reliable.\n\nScope:\n\nDeploy the app on AWS or Google Cloud using Docker\nSet up a domain, SSL (HTTPS), and a reverse proxy\nConfigure environment variables and secrets securely\nSet up basic monitoring, alerts, and automatic restarts\nSuggest ways to reduce our monthly cloud costs\n\nIdeal freelancer:\n\nStrong hands-on experience with AWS (EC2, S3) and/or Google Cloud\nComfortable with Docker, Docker Compose, and Linux servers\nExperience with MongoDB Atlas\nClear communicator who documents what they set up\n\nDeliverables: the app running in production with HTTPS, a short deployment guide, and a walkthrough call.\n\nPlease describe a similar deployment you’ve done.",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": true,
+  "engagementDurationWeeks": 9,
+  "clientHasFinancialPrivacy": false
+}

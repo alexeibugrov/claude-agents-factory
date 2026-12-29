@@ -1,0 +1,115 @@
+{
+  "url": "https://www.upwork.com/jobs/~022114956125515355866",
+  "jobId": "2114956125515355866",
+  "title": "Microsoft Copilot Studio & Power Platform Architect | Long-Term AI Automation Consultant",
+  "skills": [
+    "Implementation",
+    "Microsoft Dynamics 365",
+    "Microsoft SharePoint",
+    "Finance & Accounting",
+    "Automation",
+    "copilot studio",
+    "AI Agent Development",
+    "AI Architecture",
+    "AI App Development"
+  ],
+  "source": "upwork.com",
+  "jobType": "HOURLY",
+  "premium": true,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022114956125515355866",
+  "salaryMax": 60,
+  "salaryMin": 25,
+  "scrapedAt": "2026-10-27T06:03:16.484Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-27T05:43:29.359Z",
+  "lastSeenAt": "2026-10-27T06:03:16.484Z",
+  "repostOfId": null,
+  "salaryType": "HOURLY",
+  "contentHash": "c3111c6dc1f811aa3a7f025cb548cede72f52f90fabc3766a1e1467da056b3bc",
+  "description": "We are a U.S.-based financial technology company seeking an experienced, hands-on Microsoft Copilot Studio and Power Platform consultant to help us implement AI and automation throughout our organization.\n\nOur environment is Microsoft-first and includes Microsoft 365, SharePoint, Teams, Outlook, Copilot, and Power Platform, along with third-party business applications such as Method CRM.\n\nOur immediate priority is building and deploying practical Copilot Studio agents. Over time, we expect the role to expand into business-process automation, system integrations, AI strategy, and potentially AI-assisted software development.\n\nWe are looking for a long-term technology partner, not someone who only builds basic chatbots or provides generic AI advice.\n\nInitial Priority: Copilot Studio Agents\n\nPotential projects include:\n\nInternal knowledge agents using SharePoint and company documentation\nCustomer support and troubleshooting agents\nSales and product recommendation assistants\nMerchant onboarding and implementation assistants\nOperational agents for tasks, follow-ups, and information retrieval\nAgents connected to CRM and other business systems\n\nWe need someone who can take projects from planning and architecture through implementation, testing, deployment, documentation, and ongoing improvement.\n\nAutomation & Integration\n\nResponsibilities may also include:\n\nReviewing workflows and identifying AI and automation opportunities\nBuilding solutions with Copilot Studio, Power Automate, and Power Platform\nIntegrating Microsoft tools with systems such as Method CRM using APIs, custom connectors, or other appropriate methods\nImproving information flow between systems and departments\nReducing repetitive manual work\nEstablishing appropriate security, permissions, monitoring, and AI governance\nRecommending maintainable and cost-effective solutions\nLonger-Term Opportunities\n\nAs the relationship develops, we may also need assistance with:\n\nAI and automation strategy\nAzure and Azure AI\nMicrosoft Graph and Dataverse\nGitHub Copilot and AI coding agents\nAzure DevOps and modern development workflows\nAI-assisted development of proprietary business applications, integrations, POS, or ERP-related solutions\n\nSoftware development experience is beneficial but is not the primary focus of the initial engagement.\n\nRequired Qualifications\nProven experience building and deploying Microsoft Copilot Studio agents\nStrong Power Automate and Power Platform experience\nExperience with Microsoft 365, SharePoint, and Teams\nExperience integrating third-party applications using APIs and/or custom connectors\nUnderstanding of Entra ID, permissions, data security, and AI governance\nExperience testing, troubleshooting, and maintaining deployed solutions\nStrong communication and problem-solving skills\nAbility to independently recommend and implement practical solutions\nPreferred Qualifications\nAzure and Azure AI experience\nMicrosoft Graph or Dataverse experience\nCRM, customer support, financial technology, or payment-industry integration experience\nGitHub Copilot and AI-assisted development experience\nSoftware architecture/development background\nRelevant Microsoft certifications\nInitial Engagement\n\nWe expect to begin with a focused assessment and initial implementation:\n\nReview our Microsoft environment and identify high-value AI opportunities.\nRecommend an implementation roadmap and any necessary licensing or configuration changes.\nDesign, build, and deploy an initial Copilot Studio agent that solves a real business problem.\nDocument the architecture, integrations, security, and administration.\nTrain our team and recommend the next projects.\n\nSuccessful work can lead to additional projects and an ongoing consulting relationship.\n\nWho We're Looking For\n\nThe ideal consultant is:\n\nHands-on: You personally build and troubleshoot solutions.\nProactive: You identify opportunities and risks rather than waiting for detailed instructions.\nPractical: You avoid unnecessary complexity and focus on measurable business value.\nSecurity-conscious: Permissions, identity, data access, and governance are considered from the beginning.\nCollaborative: You can communicate technical concepts clearly to business leadership.\nDocumentation-oriented: The solutions you build can be understood and maintained by others.\n\nOur strategy is Microsoft-first, not Microsoft-only. We are open to other technologies when they offer meaningful advantages.",
+  "firstSeenAt": "2026-10-27T06:03:16.484Z",
+  "publishTime": "2026-10-27T05:43:32.808Z",
+  "budgetAmount": null,
+  "clientRating": 5,
+  "clientCountry": "United States",
+  "enterpriseJob": false,
+  "personsToHire": 1,
+  "budgetCurrency": null,
+  "customJobScore": 2.05,
+  "engagementType": "PART_TIME",
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "1270387343454617600",
+      "name": "Implementation",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626758460784640",
+      "name": "Microsoft Dynamics 365",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1110580693111918592",
+      "name": "Microsoft SharePoint",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1045317634621472768",
+      "name": "Finance & Accounting",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626717876699136",
+      "name": "Automation",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "2098024744695877632",
+      "name": "copilot studio",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1691099314245873665",
+      "name": "AI Agent Development",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "2098024662051311616",
+      "name": "AI Architecture",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1691099314241679360",
+      "name": "AI App Development",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "IntermediateLevel",
+  "hourlyBudgetMax": 60,
+  "hourlyBudgetMin": 25,
+  "totalApplicants": 38,
+  "clientTotalSpent": 303.55,
+  "repostDetectedAt": null,
+  "clientCountryCode": "USA",
+  "clientReviewCount": 1,
+  "sourcingTimestamp": "2026-10-27T05:43:51.424Z",
+  "engagementDuration": "3 to 6 months",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "We are a U.S.-based financial technology company seeking an experienced, hands-on Microsoft Copilot Studio and Power Platform consultant to help us implement AI and automation throughout our organization.\n\nOur environment is Microsoft-first and includes Microsoft 365, SharePoint, Teams, Outlook, Copilot, and Power Platform, along with third-party business applications such as Method CRM.\n\nOur immediate priority is building and deploying practical Copilot Studio agents. Over time, we expect the role to expand into business-process automation, system integrations, AI strategy, and potentially AI-assisted software development.\n\nWe are looking for a long-term technology partner, not someone who only builds basic chatbots or provides generic AI advice.\n\nInitial Priority: Copilot Studio Agents\n\nPotential projects include:\n\nInternal knowledge agents using SharePoint and company documentation\nCustomer support and troubleshooting agents\nSales and product recommendation assistants\nMerchant onboarding and implementation assistants\nOperational agents for tasks, follow-ups, and information retrieval\nAgents connected to CRM and other business systems\n\nWe need someone who can take projects from planning and architecture through implementation, testing, deployment, documentation, and ongoing improvement.\n\nAutomation & Integration\n\nResponsibilities may also include:\n\nReviewing workflows and identifying AI and automation opportunities\nBuilding solutions with Copilot Studio, Power Automate, and Power Platform\nIntegrating Microsoft tools with systems such as Method CRM using APIs, custom connectors, or other appropriate methods\nImproving information flow between systems and departments\nReducing repetitive manual work\nEstablishing appropriate security, permissions, monitoring, and AI governance\nRecommending maintainable and cost-effective solutions\nLonger-Term Opportunities\n\nAs the relationship develops, we may also need assistance with:\n\nAI and automation strategy\nAzure and Azure AI\nMicrosoft Graph and Dataverse\nGitHub Copilot and AI coding agents\nAzure DevOps and modern development workflows\nAI-assisted development of proprietary business applications, integrations, POS, or ERP-related solutions\n\nSoftware development experience is beneficial but is not the primary focus of the initial engagement.\n\nRequired Qualifications\nProven experience building and deploying Microsoft Copilot Studio agents\nStrong Power Automate and Power Platform experience\nExperience with Microsoft 365, SharePoint, and Teams\nExperience integrating third-party applications using APIs and/or custom connectors\nUnderstanding of Entra ID, permissions, data security, and AI governance\nExperience testing, troubleshooting, and maintaining deployed solutions\nStrong communication and problem-solving skills\nAbility to independently recommend and implement practical solutions\nPreferred Qualifications\nAzure and Azure AI experience\nMicrosoft Graph or Dataverse experience\nCRM, customer support, financial technology, or payment-industry integration experience\nGitHub Copilot and AI-assisted development experience\nSoftware architecture/development background\nRelevant Microsoft certifications\nInitial Engagement\n\nWe expect to begin with a focused assessment and initial implementation:\n\nReview our Microsoft environment and identify high-value AI opportunities.\nRecommend an implementation roadmap and any necessary licensing or configuration changes.\nDesign, build, and deploy an initial Copilot Studio agent that solves a real business problem.\nDocument the architecture, integrations, security, and administration.\nTrain our team and recommend the next projects.\n\nSuccessful work can lead to additional projects and an ongoing consulting relationship.\n\nWho We're Looking For\n\nThe ideal consultant is:\n\nHands-on: You personally build and troubleshoot solutions.\nProactive: You identify opportunities and risks rather than waiting for detailed instructions.\nPractical: You avoid unnecessary complexity and focus on measurable business value.\nSecurity-conscious: Permissions, identity, data access, and governance are considered from the beginning.\nCollaborative: You can communicate technical concepts clearly to business leadership.\nDocumentation-oriented: The solutions you build can be understood and maintained by others.\n\nOur strategy is Microsoft-first, not Microsoft-only. We are open to other technologies when they offer meaningful advantages.",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": true,
+  "engagementDurationWeeks": 18,
+  "clientHasFinancialPrivacy": false
+}

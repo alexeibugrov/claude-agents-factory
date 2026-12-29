@@ -1,0 +1,87 @@
+{
+  "url": "https://www.upwork.com/jobs/~022114082524653205624",
+  "jobId": "2114082524653205624",
+  "title": "Bilingual (EN/ES) AI Video Toolkit Developer for Claude Code",
+  "skills": [
+    "Python",
+    "LLM Tooling",
+    "Video Processing",
+    "Node.js",
+    "FFmpeg"
+  ],
+  "source": "upwork.com",
+  "jobType": "FIXED",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022114082524653205624",
+  "salaryMax": 1000,
+  "salaryMin": 1000,
+  "scrapedAt": "2026-10-24T20:22:04.821Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-24T19:52:06.691Z",
+  "lastSeenAt": "2026-10-24T20:22:04.821Z",
+  "repostOfId": null,
+  "salaryType": "FIXED",
+  "contentHash": "fa4d47b4d48cfdc39980df16a80dbd957dfd09ba669aadd2cc9f90b534b26e9e",
+  "description": "TITLE:\nBilingual (EN/ES) AI Video Toolkit Developer for Claude Code\n\nDESCRIPTION:\nI need a developer to build a toolkit (delivered as a .zip) that lets Claude Code generate explainer videos automatically in English and Spanish. The user opens Claude Code in the project folder and types \"make a video about (topic) in Spanish\". Claude then writes the script as scenes, draws everything in code, adds the voiceover and subtitles, animates the scenes and exports an MP4.\n\nSTYLE:\nFlat, minimalist 2D explainer look: simple characters, solid-color backgrounds, fast cuts. All characters, backgrounds and graphics must be 100% original and drawn in code.\n\nDELIVERABLES:\n1. A CLAUDE.md file and a skill (SKILL.md in .claude/skills/) that teach Claude step by step how to make a video: scene scripting, available pieces, pacing rules, commands to run, how to check the result.\n2. A code-based drawing library: parametric characters (12+ poses, 6+ expressions), 20 backgrounds, 40 icons and props, arrows and frames, large on-screen text and numbers.\n3. Code-based animation: slide-in, slow zoom, bounce, blinking, simple mouth sync, cut and fade transitions.\n4. A documented scene JSON format plus a validator with clear error messages.\n5. A one-command renderer: scene JSON plus narration audio in, subtitles and background music added, 1920x1080 MP4 at 30 fps out.\n6. English and Spanish support: language as a parameter, a voice per language through a voice service (for example ElevenLabs) using the user's own API key in a .env file, or recorded audio; .srt subtitles per language; fonts with full Spanish characters; text that auto-fits (Spanish is usually longer).\n7. A one-command install and check script that says what is missing.\n8. A step-by-step user guide in English and Spanish for non-technical users: screenshots, troubleshooting, example prompts, how to add API keys.\n9. A short terms-of-use file for end users.\n10. 3 sample videos with their JSON: one in English, one in Spanish, one rendered in both.\n\nREQUIREMENTS:\n- Works on Mac and Windows.\n- Renders a 2-3 minute video in a reasonable time on a normal computer.\n- All libraries, fonts and assets must be licensed for commercial redistribution (MIT, Apache, BSD or similar). Please include a list of dependencies with their licenses. If you propose Remotion, confirm that its license allows this use.\n- Full transfer of rights. Clean, commented code.\n\nHOW WE'LL WORK (fixed price, every milestone is paid):\n- Milestone 1, paid test ($[AMOUNT]): one character with 4 poses across 3 scenes, with a sample voiceover in English and Spanish, rendered to MP4 from a JSON file.\n- Milestone 2, MVP: one character with 6+ poses, 5 backgrounds, renderer, voice in both languages, and the skill working end to end in Claude Code.\n- Milestone 3, full toolkit: everything above, including the user guide and sample videos.\n- Up to 2 rounds of revisions per milestone.\n\nBUDGET AND TIMELINE:\n$[BUDGET] total, delivery in [TIMELINE].\n\nIN YOUR PROPOSAL, PLEASE INCLUDE:\n- 1-2 examples of similar work (code-generated video or graphics, or Claude Code skills/projects).\n- Your approach, the libraries you would use and their licenses.\n- Your price per milestone and total timeline.\n- Whether you use AI to code, and how you test that everything works.\n\nSCREENING QUESTIONS:\n1. Have you built a video generated from code (FFmpeg, Canvas, SVG or similar)? Describe it briefly.\n2. How would you sync scene durations to a narration audio file?\n3. Have you worked with Claude Code, CLAUDE.md files or skills?\n4. Spanish text is usually longer than English. How would you make sure it still fits on screen?",
+  "firstSeenAt": "2026-10-24T20:22:04.821Z",
+  "publishTime": "2026-10-24T19:52:19.942Z",
+  "budgetAmount": 1000,
+  "clientRating": 0,
+  "clientCountry": "United States",
+  "enterpriseJob": false,
+  "personsToHire": 1,
+  "budgetCurrency": "USD",
+  "customJobScore": 2,
+  "engagementType": null,
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "996364628025274386",
+      "name": "Python",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "2098024693726695424",
+      "name": "LLM Tooling",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626793281896448",
+      "name": "Video Processing",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626762999021568",
+      "name": "Node.js",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626737917083648",
+      "name": "FFmpeg",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "ExpertLevel",
+  "hourlyBudgetMax": null,
+  "hourlyBudgetMin": null,
+  "totalApplicants": 8,
+  "clientTotalSpent": 1575,
+  "repostDetectedAt": null,
+  "clientCountryCode": "USA",
+  "clientReviewCount": 0,
+  "sourcingTimestamp": null,
+  "engagementDuration": "1 to 3 months",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "TITLE:\nBilingual (EN/ES) AI Video Toolkit Developer for Claude Code\n\nDESCRIPTION:\nI need a developer to build a toolkit (delivered as a .zip) that lets Claude Code generate explainer videos automatically in English and Spanish. The user opens Claude Code in the project folder and types \"make a video about (topic) in Spanish\". Claude then writes the script as scenes, draws everything in code, adds the voiceover and subtitles, animates the scenes and exports an MP4.\n\nSTYLE:\nFlat, minimalist 2D explainer look: simple characters, solid-color backgrounds, fast cuts. All characters, backgrounds and graphics must be 100% original and drawn in code.\n\nDELIVERABLES:\n1. A CLAUDE.md file and a skill (SKILL.md in .claude/skills/) that teach Claude step by step how to make a video: scene scripting, available pieces, pacing rules, commands to run, how to check the result.\n2. A code-based drawing library: parametric characters (12+ poses, 6+ expressions), 20 backgrounds, 40 icons and props, arrows and frames, large on-screen text and numbers.\n3. Code-based animation: slide-in, slow zoom, bounce, blinking, simple mouth sync, cut and fade transitions.\n4. A documented scene JSON format plus a validator with clear error messages.\n5. A one-command renderer: scene JSON plus narration audio in, subtitles and background music added, 1920x1080 MP4 at 30 fps out.\n6. English and Spanish support: language as a parameter, a voice per language through a voice service (for example ElevenLabs) using the user's own API key in a .env file, or recorded audio; .srt subtitles per language; fonts with full Spanish characters; text that auto-fits (Spanish is usually longer).\n7. A one-command install and check script that says what is missing.\n8. A step-by-step user guide in English and Spanish for non-technical users: screenshots, troubleshooting, example prompts, how to add API keys.\n9. A short terms-of-use file for end users.\n10. 3 sample videos with their JSON: one in English, one in Spanish, one rendered in both.\n\nREQUIREMENTS:\n- Works on Mac and Windows.\n- Renders a 2-3 minute video in a reasonable time on a normal computer.\n- All libraries, fonts and assets must be licensed for commercial redistribution (MIT, Apache, BSD or similar). Please include a list of dependencies with their licenses. If you propose Remotion, confirm that its license allows this use.\n- Full transfer of rights. Clean, commented code.\n\nHOW WE'LL WORK (fixed price, every milestone is paid):\n- Milestone 1, paid test ($[AMOUNT]): one character with 4 poses across 3 scenes, with a sample voiceover in English and Spanish, rendered to MP4 from a JSON file.\n- Milestone 2, MVP: one character with 6+ poses, 5 backgrounds, renderer, voice in both languages, and the skill working end to end in Claude Code.\n- Milestone 3, full toolkit: everything above, including the user guide and sample videos.\n- Up to 2 rounds of revisions per milestone.\n\nBUDGET AND TIMELINE:\n$[BUDGET] total, delivery in [TIMELINE].\n\nIN YOUR PROPOSAL, PLEASE INCLUDE:\n- 1-2 examples of similar work (code-generated video or graphics, or Claude Code skills/projects).\n- Your approach, the libraries you would use and their licenses.\n- Your price per milestone and total timeline.\n- Whether you use AI to code, and how you test that everything works.\n\nSCREENING QUESTIONS:\n1. Have you built a video generated from code (FFmpeg, Canvas, SVG or similar)? Describe it briefly.\n2. How would you sync scene durations to a narration audio file?\n3. Have you worked with Claude Code, CLAUDE.md files or skills?\n4. Spanish text is usually longer than English. How would you make sure it still fits on screen?",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": true,
+  "engagementDurationWeeks": 9,
+  "clientHasFinancialPrivacy": false
+}

@@ -1,0 +1,122 @@
+{
+  "url": "https://www.upwork.com/jobs/~022114650845636344825",
+  "jobId": "2114650845636344825",
+  "title": "Zoho CRM Consultant Needed: Dental Clinic Lead-to-Consultation Automation System",
+  "skills": [
+    "Zoho CRM",
+    "Zoho Creator",
+    "CRM Automation",
+    "CRM Development",
+    "Zoho Analytics",
+    "Data Migration",
+    "Dashboard",
+    "API Integration",
+    "Automated Workflow",
+    "Analytics Dashboard"
+  ],
+  "source": "upwork.com",
+  "jobType": "HOURLY",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022114650845636344825",
+  "salaryMax": null,
+  "salaryMin": null,
+  "scrapedAt": "2026-10-26T09:53:05.674Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-26T09:30:24.874Z",
+  "lastSeenAt": "2026-10-26T09:53:05.674Z",
+  "repostOfId": null,
+  "salaryType": "HOURLY",
+  "contentHash": "1074f5e6f0c2d1aa7066c22fc12d1a7604edc94e08e32dca420ead0791f9a7e8",
+  "description": "I need a Zoho CRM/automation specialist to build a lead-management system for a dental clinic. This is a project-based setup inside a client-owned Zoho CRM account.\n\nDeliverables:\n\nOne lead pipeline: New Lead → Contacted → Qualified → Consultation Booked → Completed → Won/Lost\n\nCustom fields: lead source, campaign, treatment, location, preferred time, status\n\nBasic lead-assignment rule\n\nFollow-up tasks and reminder automation\n\nConsultation booking/attendance tracking\n\nBasic dashboard: leads by source, stage, qualified leads, consultations booked\n\nTesting with sample records\n\nDocumentation and handover\n\nPlease quote:\n\nFixed project fee, itemized by deliverable\n\nEstimated hours and timeline\n\nInclusions and exclusions\n\nRevision rounds and post-delivery support\n\nAny third-party costs not included\n\nA relevant Zoho CRM automation/dashboard example\n\nI’d like to start with a small paid trial before assigning the full project. Please suggest a trial scope and fixed fee.\n\nPreferred payment structure: 30% kickoff, 40% after working build, 30% after testing and handover.\n\nThanks,\nNeha Dubey\nFounder, ArchworX",
+  "firstSeenAt": "2026-10-26T09:53:05.674Z",
+  "publishTime": "2026-10-26T09:30:40.120Z",
+  "budgetAmount": null,
+  "clientRating": 0,
+  "clientCountry": "India",
+  "enterpriseJob": false,
+  "personsToHire": 0,
+  "budgetCurrency": null,
+  "customJobScore": 0,
+  "engagementType": "PART_TIME",
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "1031626798172454912",
+      "name": "Zoho CRM",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626798164066304",
+      "name": "Zoho Creator",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1549040408135077888",
+      "name": "CRM Automation",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1484275088561459200",
+      "name": "CRM Development",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1253342902227709952",
+      "name": "Zoho Analytics",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626730275061760",
+      "name": "Data Migration",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1225465936942960640",
+      "name": "Dashboard",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1110580482566246400",
+      "name": "API Integration",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1270387293403987968",
+      "name": "Automated Workflow",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1504884905957392384",
+      "name": "Analytics Dashboard",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "IntermediateLevel",
+  "hourlyBudgetMax": null,
+  "hourlyBudgetMin": null,
+  "totalApplicants": 5,
+  "clientTotalSpent": 0,
+  "repostDetectedAt": null,
+  "clientCountryCode": "IND",
+  "clientReviewCount": 0,
+  "sourcingTimestamp": null,
+  "engagementDuration": "Less than 1 month",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "I need a Zoho CRM/automation specialist to build a lead-management system for a dental clinic. This is a project-based setup inside a client-owned Zoho CRM account.\n\nDeliverables:\n\nOne lead pipeline: New Lead → Contacted → Qualified → Consultation Booked → Completed → Won/Lost\n\nCustom fields: lead source, campaign, treatment, location, preferred time, status\n\nBasic lead-assignment rule\n\nFollow-up tasks and reminder automation\n\nConsultation booking/attendance tracking\n\nBasic dashboard: leads by source, stage, qualified leads, consultations booked\n\nTesting with sample records\n\nDocumentation and handover\n\nPlease quote:\n\nFixed project fee, itemized by deliverable\n\nEstimated hours and timeline\n\nInclusions and exclusions\n\nRevision rounds and post-delivery support\n\nAny third-party costs not included\n\nA relevant Zoho CRM automation/dashboard example\n\nI’d like to start with a small paid trial before assigning the full project. Please suggest a trial scope and fixed fee.\n\nPreferred payment structure: 30% kickoff, 40% after working build, 30% after testing and handover.\n\nThanks,\nNeha Dubey\nFounder, ArchworX",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": null,
+  "engagementDurationWeeks": 3,
+  "clientHasFinancialPrivacy": false
+}

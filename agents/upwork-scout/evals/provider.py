@@ -19,7 +19,7 @@ from agent.config import AgentConfig  # noqa: E402
 from agent.context import RunContext  # noqa: E402
 from agent.loop import run_once  # noqa: E402
 from agent.pipeline import _is_rate_limit  # noqa: E402
-from agent.render import screener_prompt, writer_prompt  # noqa: E402
+from agent.render import IGNORED_HEADER, screener_prompt, writer_prompt  # noqa: E402
 from agent.store import map_record  # noqa: E402
 
 # Per role: the submit tool, and the result key a successful submit records.
@@ -41,7 +41,7 @@ async def call_api(prompt: str, options: dict[str, Any], context: dict[str, Any]
         # The run manifest names one prompt version; anything else reaching the agent is a bug.
         return {"output": "", "error": f"prompt changed in transit: {role.prompt_sha} != {config['prompt_sha']}"}
 
-    record = json.loads(case_vars["job_record"])
+    record = json.loads((context.get("test") or {}).get("metadata", {})["job_record"])
     job = map_record(record)
     job["job_id"] = str(record.get("jobId") or case_vars["case_id"])
     if role_name == "screener":
@@ -76,14 +76,23 @@ async def call_api(prompt: str, options: dict[str, Any], context: dict[str, Any]
         "user_message": user_message,
     }
     if role_name == "screener":
-        score, reason = ctx.result.get("score"), ctx.result.get("reason")
-        metadata.update(score=score, reason=reason)
-        # The rating line as the offer message shows it.
-        output = f"Match {score}/5 — {reason}" if score is not None else None
+        score, reason, spec = ctx.result.get("score"), ctx.result.get("reason"), ctx.result.get("specialization")
+        strengths, risks = ctx.result.get("strengths") or [], ctx.result.get("risks") or []
+        metadata.update(score=score, reason=reason, specialization=spec, strengths=strengths, risks=risks)
+        # The verdict as the offer message shows it.
+        output = None
+        if score is not None:
+            lines = [f"{score}/5 · {spec or '?'} — {reason}"]
+            lines += [f"+ {'; '.join(strengths)}"] if strengths else []
+            lines += [f"- {'; '.join(risks)}"] if risks else []
+            output = "\n".join(lines)
     else:
-        proposal = ctx.result.get("proposal")
-        metadata.update(proposal=proposal, words=len(proposal.split()) if proposal else None)
-        output = proposal  # exactly the draft Telegram delivers
+        proposal, ignored = ctx.result.get("proposal"), ctx.result.get("ignored_instructions") or []
+        notes = "\n".join(ignored) or None
+        metadata.update(proposal=proposal, words=len(proposal.split()) if proposal else None, notes_for_operator=notes)
+        # The draft as Telegram delivers it, then its warning, if any (Telegram sends that first).
+        warning = f"\n\n{IGNORED_HEADER}" + "".join(f"\n- {i}" for i in ignored) if ignored else ""
+        output = proposal and proposal + warning
     if run["status"] != "COMPLETED" or not output:
         error = run.get("error") or f"the {role_name} finished without a successful {tool}"
         return {"output": "", "error": error, "metadata": metadata}

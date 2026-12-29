@@ -1,0 +1,80 @@
+{
+  "url": "https://www.upwork.com/jobs/~022113946581640434578",
+  "jobId": "2113946581640434578",
+  "title": "ASP.NET MVC Deployment to Azure",
+  "skills": [
+    "Microsoft Azure",
+    "ASP.NET MVC",
+    "ASP.NET",
+    ".NET Framework"
+  ],
+  "source": "upwork.com",
+  "jobType": "HOURLY",
+  "premium": true,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022113946581640434578",
+  "salaryMax": null,
+  "salaryMin": null,
+  "scrapedAt": "2026-10-24T11:22:16.263Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-24T10:51:55.298Z",
+  "lastSeenAt": "2026-10-24T11:22:16.263Z",
+  "repostOfId": null,
+  "salaryType": "HOURLY",
+  "contentHash": "3ace3379efa7a23c136bd7c6966ed86d504ec9d58120c4ae5d6429b50e7f2e0c",
+  "description": "ASP.NET MVC Application Deployment to Microsoft Azure App Service\n\nWe are looking for an experienced ASP.NET/C# developer to deploy an existing web application (Mastoras.gr) to Microsoft Azure App Service.\n\nThe application is built using ASP.NET MVC, Razor components, and the Repository Pattern. It includes an Admin Control Panel and is expected to use a SQL Server database.\n\nWe have already created our Microsoft Azure account. The selected developer will be responsible for the complete Azure infrastructure setup, application deployment, configuration, and testing.\n\nScope of Work\n\n1. Application Review\n   - Review the existing application source code, framework version, dependencies, and database requirements.\n   - Verify compatibility with Azure App Service.\n   - Identify any missing files, frontend components, or database dependencies.\n\n2. Azure Infrastructure Setup\n   - Create and configure the required Azure Resource Group.\n   - Create and configure an Azure App Service and App Service Plan.\n   - Configure the appropriate Windows hosting environment if required.\n   - Set up Azure SQL Database or another compatible SQL Server solution, if needed.\n   - Configure the necessary application settings and connection strings.\n\n3. Application Deployment\n   - Deploy the existing application to Azure App Service.\n   - Configure and connect the database.\n   - Connect our custom domain, mastoras.gr.\n   - Configure HTTPS/SSL.\n   - Resolve deployment-related configuration issues.\n\n4. Testing and Handover\n   - Verify that the application runs correctly.\n   - Test database connectivity, authentication, and existing application functionality.\n   - Provide a brief handover document explaining the Azure setup, estimated monthly costs, and deployment procedure.\n\nImportant Requirements\n\n- Hosting must be on Microsoft Azure App Service, not a Virtual Machine or Docker Container.\n- The Azure account is already created and belongs to our company.\n- The developer will receive appropriate, limited permissions to configure the required Azure resources.\n- All infrastructure and application resources must remain under our ownership.\n- The developer must obtain our approval before creating paid Azure resources.\n- The project is for deploying an existing application, not developing a new one.\n- Any significant code changes or additional development must be approved separately.\n- The developer must maintain confidentiality and securely handle all application files and credentials.\n\nTimeline\n\nTarget completion: Within 2 business days after receiving all necessary files and access, provided no major technical issues are identified.\n\nBudget\n\nFixed-price project. Please provide your quotation.\n\nPlease Include in Your Proposal\n\n1. Your experience deploying ASP.NET MVC applications to Azure App Service.\n2. Your fixed-price quote for the complete setup and deployment.\n3. Your estimated completion time.\n4. Any files, information, or permissions you will require from us.\n5. Confirmation that you can handle the entire Azure configuration and deployment process.\n\nWe are also interested in establishing a long-term relationship for future development, enhancements, and maintenance of the application.",
+  "firstSeenAt": "2026-10-24T11:22:16.263Z",
+  "publishTime": "2026-10-24T10:52:16.841Z",
+  "budgetAmount": null,
+  "clientRating": 0,
+  "clientCountry": "Greece",
+  "enterpriseJob": false,
+  "personsToHire": 1,
+  "budgetCurrency": null,
+  "customJobScore": 1,
+  "engagementType": "PART_TIME",
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "1031626795962056704",
+      "name": "Microsoft Azure",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626716547104768",
+      "name": "ASP.NET MVC",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626716513550336",
+      "name": "ASP.NET",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626732825198592",
+      "name": ".NET Framework",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "ExpertLevel",
+  "hourlyBudgetMax": null,
+  "hourlyBudgetMin": null,
+  "totalApplicants": 18,
+  "clientTotalSpent": 0,
+  "repostDetectedAt": null,
+  "clientCountryCode": "GRC",
+  "clientReviewCount": 0,
+  "sourcingTimestamp": "2026-10-24T10:54:49.131Z",
+  "engagementDuration": "Less than 1 month",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "ASP.NET MVC Application Deployment to Microsoft Azure App Service\n\nWe are looking for an experienced ASP.NET/C# developer to deploy an existing web application (Mastoras.gr) to Microsoft Azure App Service.\n\nThe application is built using ASP.NET MVC, Razor components, and the Repository Pattern. It includes an Admin Control Panel and is expected to use a SQL Server database.\n\nWe have already created our Microsoft Azure account. The selected developer will be responsible for the complete Azure infrastructure setup, application deployment, configuration, and testing.\n\nScope of Work\n\n1. Application Review\n   - Review the existing application source code, framework version, dependencies, and database requirements.\n   - Verify compatibility with Azure App Service.\n   - Identify any missing files, frontend components, or database dependencies.\n\n2. Azure Infrastructure Setup\n   - Create and configure the required Azure Resource Group.\n   - Create and configure an Azure App Service and App Service Plan.\n   - Configure the appropriate Windows hosting environment if required.\n   - Set up Azure SQL Database or another compatible SQL Server solution, if needed.\n   - Configure the necessary application settings and connection strings.\n\n3. Application Deployment\n   - Deploy the existing application to Azure App Service.\n   - Configure and connect the database.\n   - Connect our custom domain, mastoras.gr.\n   - Configure HTTPS/SSL.\n   - Resolve deployment-related configuration issues.\n\n4. Testing and Handover\n   - Verify that the application runs correctly.\n   - Test database connectivity, authentication, and existing application functionality.\n   - Provide a brief handover document explaining the Azure setup, estimated monthly costs, and deployment procedure.\n\nImportant Requirements\n\n- Hosting must be on Microsoft Azure App Service, not a Virtual Machine or Docker Container.\n- The Azure account is already created and belongs to our company.\n- The developer will receive appropriate, limited permissions to configure the required Azure resources.\n- All infrastructure and application resources must remain under our ownership.\n- The developer must obtain our approval before creating paid Azure resources.\n- The project is for deploying an existing application, not developing a new one.\n- Any significant code changes or additional development must be approved separately.\n- The developer must maintain confidentiality and securely handle all application files and credentials.\n\nTimeline\n\nTarget completion: Within 2 business days after receiving all necessary files and access, provided no major technical issues are identified.\n\nBudget\n\nFixed-price project. Please provide your quotation.\n\nPlease Include in Your Proposal\n\n1. Your experience deploying ASP.NET MVC applications to Azure App Service.\n2. Your fixed-price quote for the complete setup and deployment.\n3. Your estimated completion time.\n4. Any files, information, or permissions you will require from us.\n5. Confirmation that you can handle the entire Azure configuration and deployment process.\n\nWe are also interested in establishing a long-term relationship for future development, enhancements, and maintenance of the application.",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": true,
+  "engagementDurationWeeks": 3,
+  "clientHasFinancialPrivacy": false
+}

@@ -1,0 +1,80 @@
+{
+  "url": "https://www.upwork.com/jobs/~022115131767279914589",
+  "jobId": "2115131767279914589",
+  "title": "AWS Certified Solutions Architect",
+  "skills": [
+    "Amazon Web Services",
+    "Amazon EC2",
+    "DevOps",
+    "Amazon S3"
+  ],
+  "source": "upwork.com",
+  "jobType": "HOURLY",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022115131767279914589",
+  "salaryMax": null,
+  "salaryMin": null,
+  "scrapedAt": "2026-10-27T20:32:35.173Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-27T17:21:25.703Z",
+  "lastSeenAt": "2026-10-27T20:32:35.173Z",
+  "repostOfId": null,
+  "salaryType": "HOURLY",
+  "contentHash": "e8312cb902428088789ca8d9275ed6929c9ab7b34e5d5fd9fdd7bfb067f4caea",
+  "description": "We’re seeking an AWS Certified Solutions Architect Trainer based in Tunisia to deliver on-site training for our B2B client. You’ll prepare and lead hands-on AWS sessions, covering core services, cloud architecture best practices, and certification exam preparation. The ideal freelancer holds an AWS Solutions Architect certification and  has experience training corporate teams.",
+  "firstSeenAt": "2026-10-27T20:32:35.173Z",
+  "publishTime": "2026-10-27T20:23:46.878Z",
+  "budgetAmount": null,
+  "clientRating": 0,
+  "clientCountry": "Tunisia",
+  "enterpriseJob": false,
+  "personsToHire": 1,
+  "budgetCurrency": null,
+  "customJobScore": 0,
+  "engagementType": "PART_TIME",
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "996364628012691471",
+      "name": "Amazon Web Services",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626711912398848",
+      "name": "Amazon EC2",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626731499798528",
+      "name": "DevOps",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626712239554560",
+      "name": "Amazon S3",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "ExpertLevel",
+  "hourlyBudgetMax": null,
+  "hourlyBudgetMin": null,
+  "totalApplicants": 0,
+  "clientTotalSpent": 0,
+  "repostDetectedAt": null,
+  "clientCountryCode": "TUN",
+  "clientReviewCount": 0,
+  "sourcingTimestamp": null,
+  "engagementDuration": "Less than 1 month",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "We’re seeking an AWS Certified Solutions Architect Trainer based in Tunisia to deliver on-site training for our B2B client. You’ll prepare and lead hands-on AWS sessions, covering core services, cloud architecture best practices, and certification exam preparation. The ideal freelancer holds an AWS Solutions Architect certification and  has experience training corporate teams.",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": null,
+  "engagementDurationWeeks": 3,
+  "clientHasFinancialPrivacy": false
+}

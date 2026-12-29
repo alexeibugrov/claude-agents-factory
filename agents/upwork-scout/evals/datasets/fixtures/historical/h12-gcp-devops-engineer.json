@@ -1,0 +1,108 @@
+{
+  "url": "https://www.upwork.com/jobs/~022114161481019191708",
+  "jobId": "2114161481019191708",
+  "title": "GCP DevOps Engineer",
+  "skills": [
+    "Kubernetes",
+    "Terraform",
+    "Linux",
+    "CI/CD",
+    "Google Cloud Platform",
+    "System Monitoring",
+    "DevOps",
+    "Docker"
+  ],
+  "source": "upwork.com",
+  "jobType": "FIXED",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022114161481019191708",
+  "salaryMax": 1500,
+  "salaryMin": 1500,
+  "scrapedAt": "2026-10-25T01:22:21.148Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-25T01:05:51.354Z",
+  "lastSeenAt": "2026-10-25T01:22:21.148Z",
+  "repostOfId": null,
+  "salaryType": "FIXED",
+  "contentHash": "3d7fb4472425bf7eec0885f76178539d8fa8929b468a5a6210382b41408d6f99",
+  "description": "Compensation: $1,500 USD per month\nWorking Hours: Monday to Friday, 10:00 AM – 7:00 PM Central European Time (CET)\nTimezone Requirement: Candidates must be available during these working hours\nWork Arrangement: Remote\n\nJob Description\n\nWe are seeking a skilled DevOps Engineer to manage and optimize our Google Cloud Platform (GCP) environment, with a focus on Kubernetes operations, monitoring, automation, and security.\n\nThe ideal candidate has hands-on experience with GKE, Datadog, FluxCD, and infrastructure automation.\n\nKey Responsibilities\n\nManage and maintain Kubernetes workloads within Google Kubernetes Engine (GKE).\n\nDeploy and troubleshoot applications using GitOps and FluxCD.\n\nConfigure and optimize Datadog monitoring, dashboards, alerts, and notifications.\n\nMonitor workload performance, optimize CPU/memory usage, and manage autoscaling.\n\nIdentify and remediate security vulnerabilities (CVEs) in container images and workloads.\n\nSupport infrastructure troubleshooting using Terraform and Linux.\n\nMaintain operational documentation, runbooks, and incident escalation procedures.\n\nCollaborate with infrastructure and development teams to improve platform reliability.\n\nRequired Skills\n\nGCP & GKE: Strong experience managing cloud-based Kubernetes environments.\n\nDatadog: Experience with monitoring, alert configuration, dashboards, and observability.\n\nFluxCD & GitOps: Hands-on experience with Kubernetes deployment automation and CI/CD.\n\nSecurity & CVE Management: Knowledge of container security, vulnerability remediation, and image management.\n\nTerraform & Linux: Experience with infrastructure automation, troubleshooting, and scripting.\n\nQualifications\n\n3+ years of experience with GCP and Kubernetes.\n\nStrong troubleshooting and problem-solving skills.\n\nExperience supporting production cloud environments.\n\nGood communication skills and ability to work independently.\n\nCompensation\n\n$1,500 USD/month, paid monthly.\n\nLocation: Fully Remote",
+  "firstSeenAt": "2026-10-25T01:22:21.148Z",
+  "publishTime": "2026-10-25T01:05:55.024Z",
+  "budgetAmount": 1500,
+  "clientRating": 5,
+  "clientCountry": "Philippines",
+  "enterpriseJob": false,
+  "personsToHire": 1,
+  "budgetCurrency": "USD",
+  "customJobScore": 2.05,
+  "engagementType": null,
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "1031626753024966656",
+      "name": "Kubernetes",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626785824423936",
+      "name": "Terraform",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626754568470528",
+      "name": "Linux",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1110580518297522176",
+      "name": "CI/CD",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626742031695872",
+      "name": "Google Cloud Platform",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1270387404188139520",
+      "name": "System Monitoring",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626731499798528",
+      "name": "DevOps",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626732393185280",
+      "name": "Docker",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "ExpertLevel",
+  "hourlyBudgetMax": null,
+  "hourlyBudgetMin": null,
+  "totalApplicants": 5,
+  "clientTotalSpent": 180.15,
+  "repostDetectedAt": null,
+  "clientCountryCode": "PHL",
+  "clientReviewCount": 1,
+  "sourcingTimestamp": null,
+  "engagementDuration": "More than 6 months",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "Compensation: $1,500 USD per month\nWorking Hours: Monday to Friday, 10:00 AM – 7:00 PM Central European Time (CET)\nTimezone Requirement: Candidates must be available during these working hours\nWork Arrangement: Remote\n\nJob Description\n\nWe are seeking a skilled DevOps Engineer to manage and optimize our Google Cloud Platform (GCP) environment, with a focus on Kubernetes operations, monitoring, automation, and security.\n\nThe ideal candidate has hands-on experience with GKE, Datadog, FluxCD, and infrastructure automation.\n\nKey Responsibilities\n\nManage and maintain Kubernetes workloads within Google Kubernetes Engine (GKE).\n\nDeploy and troubleshoot applications using GitOps and FluxCD.\n\nConfigure and optimize Datadog monitoring, dashboards, alerts, and notifications.\n\nMonitor workload performance, optimize CPU/memory usage, and manage autoscaling.\n\nIdentify and remediate security vulnerabilities (CVEs) in container images and workloads.\n\nSupport infrastructure troubleshooting using Terraform and Linux.\n\nMaintain operational documentation, runbooks, and incident escalation procedures.\n\nCollaborate with infrastructure and development teams to improve platform reliability.\n\nRequired Skills\n\nGCP & GKE: Strong experience managing cloud-based Kubernetes environments.\n\nDatadog: Experience with monitoring, alert configuration, dashboards, and observability.\n\nFluxCD & GitOps: Hands-on experience with Kubernetes deployment automation and CI/CD.\n\nSecurity & CVE Management: Knowledge of container security, vulnerability remediation, and image management.\n\nTerraform & Linux: Experience with infrastructure automation, troubleshooting, and scripting.\n\nQualifications\n\n3+ years of experience with GCP and Kubernetes.\n\nStrong troubleshooting and problem-solving skills.\n\nExperience supporting production cloud environments.\n\nGood communication skills and ability to work independently.\n\nCompensation\n\n$1,500 USD/month, paid monthly.\n\nLocation: Fully Remote",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": true,
+  "engagementDurationWeeks": 52,
+  "clientHasFinancialPrivacy": false
+}

@@ -1,0 +1,87 @@
+{
+  "url": "https://www.upwork.com/jobs/~022114019543941096555",
+  "jobId": "2114019543941096555",
+  "title": "AI Full-Stack Engineer Needed to Diagnose and Resolve Duplicate AI Job Processing",
+  "skills": [
+    "Redis",
+    "Python",
+    "Artificial Intelligence",
+    "Machine Learning",
+    "FastAPI"
+  ],
+  "source": "upwork.com",
+  "jobType": "HOURLY",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022114019543941096555",
+  "salaryMax": 100,
+  "salaryMin": 70,
+  "scrapedAt": "2026-10-24T15:52:49.747Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-24T15:41:50.998Z",
+  "lastSeenAt": "2026-10-24T15:52:49.747Z",
+  "repostOfId": null,
+  "salaryType": "HOURLY",
+  "contentHash": "1d4dd48072c099667bd310657c6f481d6266e032e3d7c0ac69253e85eced9a8e",
+  "description": "We have an existing SaaS app where some AI jobs are occasionally being processed twice, which is creating duplicate database records and inconsistent status updates in the UI.\n\nThe stack is Next.js/TypeScript, Python/FastAPI, PostgreSQL, Redis, and AWS. The issue appears to be somewhere around the API request, background processing, retries, or webhook handling, but we need someone senior to trace the full flow and identify the actual cause rather than patching the symptoms.\n\nThis is a short-term task. We’d like you to review the request/job lifecycle, check for race conditions or missing idempotency, fix the issue if it can be safely handled within the session, and leave us with a clear recommendation if anything larger needs to change.\n\nYou should be comfortable debugging production SaaS systems across frontend, backend, database, queues, and third-party APIs.\n\nPlease briefly describe a similar issue you’ve solved involving background jobs, retries, duplicate processing, webhooks, or asynchronous workflows.",
+  "firstSeenAt": "2026-10-24T15:52:49.747Z",
+  "publishTime": "2026-10-24T15:41:53.233Z",
+  "budgetAmount": null,
+  "clientRating": 1.8,
+  "clientCountry": "United States",
+  "enterpriseJob": false,
+  "personsToHire": 1,
+  "budgetCurrency": null,
+  "customJobScore": 2.79,
+  "engagementType": "PART_TIME",
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "1031626774218784768",
+      "name": "Redis",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "996364628025274386",
+      "name": "Python",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626716094119936",
+      "name": "Artificial Intelligence",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626755474440192",
+      "name": "Machine Learning",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1691099315655159809",
+      "name": "FastAPI",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "ExpertLevel",
+  "hourlyBudgetMax": 100,
+  "hourlyBudgetMin": 70,
+  "totalApplicants": 2,
+  "clientTotalSpent": 3318.71,
+  "repostDetectedAt": null,
+  "clientCountryCode": "USA",
+  "clientReviewCount": 8,
+  "sourcingTimestamp": null,
+  "engagementDuration": "Less than 1 month",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "We have an existing SaaS app where some AI jobs are occasionally being processed twice, which is creating duplicate database records and inconsistent status updates in the UI.\n\nThe stack is Next.js/TypeScript, Python/FastAPI, PostgreSQL, Redis, and AWS. The issue appears to be somewhere around the API request, background processing, retries, or webhook handling, but we need someone senior to trace the full flow and identify the actual cause rather than patching the symptoms.\n\nThis is a short-term task. We’d like you to review the request/job lifecycle, check for race conditions or missing idempotency, fix the issue if it can be safely handled within the session, and leave us with a clear recommendation if anything larger needs to change.\n\nYou should be comfortable debugging production SaaS systems across frontend, backend, database, queues, and third-party APIs.\n\nPlease briefly describe a similar issue you’ve solved involving background jobs, retries, duplicate processing, webhooks, or asynchronous workflows.",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": true,
+  "engagementDurationWeeks": 3,
+  "clientHasFinancialPrivacy": false
+}

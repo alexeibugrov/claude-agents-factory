@@ -1,0 +1,101 @@
+{
+  "url": "https://www.upwork.com/jobs/~022115535220112788251",
+  "jobId": "2115535220112788251",
+  "title": "Backend engineer to build a CI regression service for AI coding agents (.NET / Python / Azure / AWS)",
+  "skills": [
+    "C#",
+    "PostgreSQL",
+    "Python",
+    "API",
+    ".NET Framework",
+    "Microsoft Azure",
+    "Amazon Web Services"
+  ],
+  "source": "upwork.com",
+  "jobType": "HOURLY",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022115535220112788251",
+  "salaryMax": 45,
+  "salaryMin": 25,
+  "scrapedAt": "2026-10-28T20:32:42.126Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-28T20:04:36.312Z",
+  "lastSeenAt": "2026-10-28T20:32:42.126Z",
+  "repostOfId": null,
+  "salaryType": "HOURLY",
+  "contentHash": "a723975e746f1df5697a4e9f2dbaf8c70269d12683ab0bae52d1c402d38d193c",
+  "description": "**Summary**\n\nI am looking into building a backend service that runs a team's AI coding agent against their own private repository in isolated sandboxes, grades each run with hidden tests, and reports whether a prompt or model change made the agent better or worse. It is API-first: a REST API with webhooks, a GitHub Action, and a CLI.\n\nThe work includes several components: the control-plane API and job runner, the GitHub App and check, run comparison and scheduling, and hardening and deployment with Terraform.\n\n**Example of the finished product in use**\n\nIn one sentence: CI for an AI coding agent. The team has a test suite for their code; we give them one for the agent that writes their code. We do not build the agent or the model; we run someone else's agent in isolation and measure it.\n\nA team ships a bot that takes a GitHub issue and opens a pull request. With our service:\n\n1. They register their repository, their agent (a Docker image and a command, using their own model key), and a set of tasks: past issues, each with a hidden test.\n2. A developer changes the agent's prompt and opens a pull request.\n3. We run the agent on every task in its own sandbox and run each hidden test.\n4. The PR gets a check: pass rate against main, which tasks regressed, which were fixed, and a link to a JSON diff.\n5. The developer reads the diff, fixes the prompt, and pushes.\n\n**Constraints**\n\n- Language: C# (.NET, ASP.NET Core), Python (FastAPI), or TypeScript (Node).\n- Cloud: Azure or AWS. Managed containers, a queue, Postgres, object storage, and the cloud's secret store (Container Apps and Service Bus, or Fargate and SQS, with their equivalents). Terraform either way.\n- Database: PostgreSQL for suites, runs, and results. Object storage for trajectories and artifacts.\n- Frontend is minimal. The GitHub check and the JSON are the interface in the first version.\n\n**What exists today**\n\nArchitecture notes, the API resource list, and a task format. No code.",
+  "firstSeenAt": "2026-10-28T20:32:42.126Z",
+  "publishTime": "2026-10-28T20:07:18.570Z",
+  "budgetAmount": null,
+  "clientRating": 0,
+  "clientCountry": "United States",
+  "enterpriseJob": false,
+  "personsToHire": 1,
+  "budgetCurrency": null,
+  "customJobScore": 1,
+  "engagementType": "PART_TIME",
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "996364628025274380",
+      "name": "C#",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "996364628000108546",
+      "name": "PostgreSQL",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "996364628025274386",
+      "name": "Python",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1110580482322976768",
+      "name": "API",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626732825198592",
+      "name": ".NET Framework",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626795962056704",
+      "name": "Microsoft Azure",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "996364628012691471",
+      "name": "Amazon Web Services",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "IntermediateLevel",
+  "hourlyBudgetMax": 45,
+  "hourlyBudgetMin": 25,
+  "totalApplicants": 56,
+  "clientTotalSpent": 0,
+  "repostDetectedAt": null,
+  "clientCountryCode": "USA",
+  "clientReviewCount": 0,
+  "sourcingTimestamp": null,
+  "engagementDuration": "Less than 1 month",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "**Summary**\n\nI am looking into building a backend service that runs a team's AI coding agent against their own private repository in isolated sandboxes, grades each run with hidden tests, and reports whether a prompt or model change made the agent better or worse. It is API-first: a REST API with webhooks, a GitHub Action, and a CLI.\n\nThe work includes several components: the control-plane API and job runner, the GitHub App and check, run comparison and scheduling, and hardening and deployment with Terraform.\n\n**Example of the finished product in use**\n\nIn one sentence: CI for an AI coding agent. The team has a test suite for their code; we give them one for the agent that writes their code. We do not build the agent or the model; we run someone else's agent in isolation and measure it.\n\nA team ships a bot that takes a GitHub issue and opens a pull request. With our service:\n\n1. They register their repository, their agent (a Docker image and a command, using their own model key), and a set of tasks: past issues, each with a hidden test.\n2. A developer changes the agent's prompt and opens a pull request.\n3. We run the agent on every task in its own sandbox and run each hidden test.\n4. The PR gets a check: pass rate against main, which tasks regressed, which were fixed, and a link to a JSON diff.\n5. The developer reads the diff, fixes the prompt, and pushes.\n\n**Constraints**\n\n- Language: C# (.NET, ASP.NET Core), Python (FastAPI), or TypeScript (Node).\n- Cloud: Azure or AWS. Managed containers, a queue, Postgres, object storage, and the cloud's secret store (Container Apps and Service Bus, or Fargate and SQS, with their equivalents). Terraform either way.\n- Database: PostgreSQL for suites, runs, and results. Object storage for trajectories and artifacts.\n- Frontend is minimal. The GitHub check and the JSON are the interface in the first version.\n\n**What exists today**\n\nArchitecture notes, the API resource list, and a task format. No code.",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": true,
+  "engagementDurationWeeks": 3,
+  "clientHasFinancialPrivacy": false
+}

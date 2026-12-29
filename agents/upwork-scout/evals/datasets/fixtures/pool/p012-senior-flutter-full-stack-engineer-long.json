@@ -1,0 +1,87 @@
+{
+  "url": "https://www.upwork.com/jobs/~022114506946257764650",
+  "jobId": "2114506946257764650",
+  "title": "Senior Flutter Full Stack Engineer (Long-Term Product Position)",
+  "skills": [
+    "Firebase Cloud Firestore",
+    "Flutter",
+    "React",
+    "Firebase",
+    "API Integration"
+  ],
+  "source": "upwork.com",
+  "jobType": "HOURLY",
+  "premium": true,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022114506946257764650",
+  "salaryMax": 30,
+  "salaryMin": 18,
+  "scrapedAt": "2026-10-26T00:22:46.948Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-25T23:58:36.677Z",
+  "lastSeenAt": "2026-10-26T00:22:46.948Z",
+  "repostOfId": null,
+  "salaryType": "HOURLY",
+  "contentHash": "dc778a0bf463e8767033d997e64ef69d0eac9bac7e9a17e976126594c5b4d31a",
+  "description": "We’re looking for an experienced Flutter engineer to join our team full-time and help build a rapidly growing SaaS platform used by service businesses across North America.\n\nThis is not a short-term freelance project. We’re looking for someone who wants to become part of the team for years, not weeks.\n\nYou’ll work directly with the founders, the development team, and help build software that thousands of businesses rely on every day.\n\nWhat You’ll Work On\n\nOur platform includes:\n\n* Flutter Mobile (iOS & Android)\n* Flutter Web\n* Customer Portal\n* Scheduling & Dispatching\n* CRM\n* Estimates & Invoicing\n* Payment Processing\n* AI-powered features\n* Maps & GPS\n* Customer Messaging\n* Reporting & Analytics\n* Internal business tools\n\nYou’ll spend your time:\n\n* Building new features\n* Improving existing functionality\n* Fixing bugs\n* Optimizing performance\n* Maintaining backend services and APIs\n* Reviewing architecture and suggesting improvements\n* Working closely with our team to continually improve the product\n\n⸻\n\nRequired Experience\n\nWe’re looking for someone who has:\n\n* 4+ years of professional Flutter development\n* Experience shipping production Flutter applications\n* Strong backend development experience\n* Firebase\n* SQL database experience\n* Authentication & authorization\n* Git version control\n* Experience debugging large production applications\n* Excellent written and spoken English\n\nBonus Experience\n\nExperience with any of the following is a plus:\n\n* SaaS applications\n* AWS\n* Stripe or other payment processors\n* Google Maps\n* Push Notifications\n* AI integrations\n* Large production codebases\n\n⸻\n\nWhat We’re Looking For\n\nWe value engineers who:\n\n* Take ownership of their work\n* Write clean, maintainable code\n* Think through problems before jumping into solutions\n* Communicate well\n* Get things done quickly\n* Care about building great software\n* Want a long-term opportunity instead of constantly switching projects\n\n⸻\n\nPlease Answer These Questions\n\nTo help us evaluate applicants, please answer the following in your proposal:\n\n1. How many years have you worked professionally with Flutter?\n2. Please send 2–3 examples of production apps you’ve personally built.\n3. Describe your backend experience.\n4. What databases have you worked with?\n5. Tell us about the most technically challenging feature you’ve built.\n6. Tell us about a bug that took multiple days to solve. What was causing it, and how did you eventually fix it?\n7. Have you worked on a SaaS product before? If so, tell us about it.\n8. What time zone are you in?\n9. Are you available full-time?\n10. Why are you looking for a long-term position?\n\n⸻\n\nImportant\n\nTo show you’ve read this posting carefully, begin your proposal with the words:\n\nBlue Rocket\n\nApplications that don’t begin with these words won’t be considered.\n\n⸻\n\nWe’re looking for someone who wants to build something meaningful over the long term. If that sounds like you, we’d love to hear from you.",
+  "firstSeenAt": "2026-10-26T00:22:46.948Z",
+  "publishTime": "2026-10-25T23:58:39.653Z",
+  "budgetAmount": null,
+  "clientRating": 5,
+  "clientCountry": "United States",
+  "enterpriseJob": false,
+  "personsToHire": 1,
+  "budgetCurrency": null,
+  "customJobScore": 2.35,
+  "engagementType": "PART_TIME",
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "1192876974037024768",
+      "name": "Firebase Cloud Firestore",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "996364628016885773",
+      "name": "Flutter",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626773660942336",
+      "name": "React",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "996364628012691465",
+      "name": "Firebase",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1110580482566246400",
+      "name": "API Integration",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "ExpertLevel",
+  "hourlyBudgetMax": 30,
+  "hourlyBudgetMin": 18,
+  "totalApplicants": 23,
+  "clientTotalSpent": 198,
+  "repostDetectedAt": null,
+  "clientCountryCode": "USA",
+  "clientReviewCount": 2,
+  "sourcingTimestamp": "2026-10-25T23:58:52.208Z",
+  "engagementDuration": "More than 6 months",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "We’re looking for an experienced Flutter engineer to join our team full-time and help build a rapidly growing SaaS platform used by service businesses across North America.\n\nThis is not a short-term freelance project. We’re looking for someone who wants to become part of the team for years, not weeks.\n\nYou’ll work directly with the founders, the development team, and help build software that thousands of businesses rely on every day.\n\nWhat You’ll Work On\n\nOur platform includes:\n\n* Flutter Mobile (iOS & Android)\n* Flutter Web\n* Customer Portal\n* Scheduling & Dispatching\n* CRM\n* Estimates & Invoicing\n* Payment Processing\n* AI-powered features\n* Maps & GPS\n* Customer Messaging\n* Reporting & Analytics\n* Internal business tools\n\nYou’ll spend your time:\n\n* Building new features\n* Improving existing functionality\n* Fixing bugs\n* Optimizing performance\n* Maintaining backend services and APIs\n* Reviewing architecture and suggesting improvements\n* Working closely with our team to continually improve the product\n\n⸻\n\nRequired Experience\n\nWe’re looking for someone who has:\n\n* 4+ years of professional Flutter development\n* Experience shipping production Flutter applications\n* Strong backend development experience\n* Firebase\n* SQL database experience\n* Authentication & authorization\n* Git version control\n* Experience debugging large production applications\n* Excellent written and spoken English\n\nBonus Experience\n\nExperience with any of the following is a plus:\n\n* SaaS applications\n* AWS\n* Stripe or other payment processors\n* Google Maps\n* Push Notifications\n* AI integrations\n* Large production codebases\n\n⸻\n\nWhat We’re Looking For\n\nWe value engineers who:\n\n* Take ownership of their work\n* Write clean, maintainable code\n* Think through problems before jumping into solutions\n* Communicate well\n* Get things done quickly\n* Care about building great software\n* Want a long-term opportunity instead of constantly switching projects\n\n⸻\n\nPlease Answer These Questions\n\nTo help us evaluate applicants, please answer the following in your proposal:\n\n1. How many years have you worked professionally with Flutter?\n2. Please send 2–3 examples of production apps you’ve personally built.\n3. Describe your backend experience.\n4. What databases have you worked with?\n5. Tell us about the most technically challenging feature you’ve built.\n6. Tell us about a bug that took multiple days to solve. What was causing it, and how did you eventually fix it?\n7. Have you worked on a SaaS product before? If so, tell us about it.\n8. What time zone are you in?\n9. Are you available full-time?\n10. Why are you looking for a long-term position?\n\n⸻\n\nImportant\n\nTo show you’ve read this posting carefully, begin your proposal with the words:\n\nBlue Rocket\n\nApplications that don’t begin with these words won’t be considered.\n\n⸻\n\nWe’re looking for someone who wants to build something meaningful over the long term. If that sounds like you, we’d love to hear from you.",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": true,
+  "engagementDurationWeeks": 52,
+  "clientHasFinancialPrivacy": false
+}

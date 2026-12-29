@@ -1,0 +1,87 @@
+{
+  "url": "https://www.upwork.com/jobs/~022114800979886936372",
+  "jobId": "2114800979886936372",
+  "title": "Build AI-Powered Website with Claude Code + n8n Lead Automation, AI Chatbot & Email Follow-Ups",
+  "skills": [
+    "AI Agent Development",
+    "API Integration",
+    "n8n",
+    "Claude",
+    "Automated Workflow"
+  ],
+  "source": "upwork.com",
+  "jobType": "HOURLY",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022114800979886936372",
+  "salaryMax": null,
+  "salaryMin": null,
+  "scrapedAt": "2026-10-26T19:52:35.988Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-26T19:26:59.914Z",
+  "lastSeenAt": "2026-10-26T19:52:35.988Z",
+  "repostOfId": null,
+  "salaryType": "HOURLY",
+  "contentHash": "6388cf32fbabd4faacf8b30014e7d45b4d9f0bcceb7f4fc6c134489ac34f00c7",
+  "description": "We're looking for an AI automation engineer to build a modern business \nwebsite and a complete AI-powered lead system behind it. The goal: \nevery lead from our website and social media is captured \nautomatically, replied to instantly by an AI chatbot, and followed up \nby email, without manual work from our team.\n\nSCOPE OF WORK\n\n1.⁠ ⁠Business Website (built with Claude Code)\n•⁠  ⁠Modern, responsive website (Next.js or similar), 4–5 pages\n•⁠  ⁠Lead capture form and an AI chatbot widget\n•⁠  ⁠Basic SEO setup, fast loading, mobile-friendly\n•⁠  ⁠Deployed on our domain with hosting set up\n\n2.⁠ ⁠Social Media Lead Integration (n8n)\n•⁠  ⁠Connect our Facebook and Instagram accounts (Lead Ads + DMs)\n•⁠  ⁠Automatically fetch new leads from the website and social channels\n•⁠  ⁠Remove duplicates and store all leads in one place \n  (Google Sheets / Airtable / CRM)\n•⁠  ⁠Instant notification to our team for every new lead\n\n3.⁠ ⁠AI Chatbot & Auto-Reply System (Claude)\n•⁠  ⁠AI chatbot on the website and Instagram/Facebook messages\n•⁠  ⁠Trained on our services, pricing, and FAQs\n•⁠  ⁠Answers questions, qualifies leads, and collects contact details\n•⁠  ⁠Hands the conversation over to a human when needed\n\n4.⁠ ⁠Email Follow-Up Automation\n•⁠  ⁠Automated follow-up sequence (e.g. Day 0, Day 2, Day 5)\n•⁠  ⁠Personalized emails written with AI based on the lead's inquiry\n•⁠  ⁠Stops automatically when the lead replies or books a call\n\nDELIVERABLES\n•⁠  ⁠Live website on our domain\n•⁠  ⁠Working n8n workflows for lead capture, chatbot, and follow-ups\n•⁠  ⁠Error alerts so nothing fails silently\n•⁠  ⁠Full documentation and a walkthrough video\n•⁠  ⁠2 weeks of post-launch support for fixes\n\nMILESTONES\n1.⁠ ⁠Website design, build, and deployment: \n2.⁠ ⁠Social media + website lead capture automation: \n3.⁠ ⁠AI chatbot and auto-reply system: \n4.⁠ ⁠Email follow-up automation, testing, and handover: \n\nREQUIREMENTS\n•⁠  ⁠Proven experience with n8n and AI agents (Claude or OpenAI)\n•⁠  ⁠Experience with Meta (Facebook/Instagram) API integrations\n•⁠  ⁠Ability to build websites using AI coding tools like Claude Code\n•⁠  ⁠Clear communication and documentation",
+  "firstSeenAt": "2026-10-26T19:52:35.988Z",
+  "publishTime": "2026-10-26T19:28:09.311Z",
+  "budgetAmount": null,
+  "clientRating": 0,
+  "clientCountry": "United States",
+  "enterpriseJob": false,
+  "personsToHire": 1,
+  "budgetCurrency": null,
+  "customJobScore": 1,
+  "engagementType": "PART_TIME",
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "1691099314245873665",
+      "name": "AI Agent Development",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1110580482566246400",
+      "name": "API Integration",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1733104400597401607",
+      "name": "n8n",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1691099315571273728",
+      "name": "Claude",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1270387293403987968",
+      "name": "Automated Workflow",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "IntermediateLevel",
+  "hourlyBudgetMax": null,
+  "hourlyBudgetMin": null,
+  "totalApplicants": 114,
+  "clientTotalSpent": 0,
+  "repostDetectedAt": null,
+  "clientCountryCode": "USA",
+  "clientReviewCount": 0,
+  "sourcingTimestamp": null,
+  "engagementDuration": "3 to 6 months",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "We're looking for an AI automation engineer to build a modern business \nwebsite and a complete AI-powered lead system behind it. The goal: \nevery lead from our website and social media is captured \nautomatically, replied to instantly by an AI chatbot, and followed up \nby email, without manual work from our team.\n\nSCOPE OF WORK\n\n1.⁠ ⁠Business Website (built with Claude Code)\n•⁠  ⁠Modern, responsive website (Next.js or similar), 4–5 pages\n•⁠  ⁠Lead capture form and an AI chatbot widget\n•⁠  ⁠Basic SEO setup, fast loading, mobile-friendly\n•⁠  ⁠Deployed on our domain with hosting set up\n\n2.⁠ ⁠Social Media Lead Integration (n8n)\n•⁠  ⁠Connect our Facebook and Instagram accounts (Lead Ads + DMs)\n•⁠  ⁠Automatically fetch new leads from the website and social channels\n•⁠  ⁠Remove duplicates and store all leads in one place \n  (Google Sheets / Airtable / CRM)\n•⁠  ⁠Instant notification to our team for every new lead\n\n3.⁠ ⁠AI Chatbot & Auto-Reply System (Claude)\n•⁠  ⁠AI chatbot on the website and Instagram/Facebook messages\n•⁠  ⁠Trained on our services, pricing, and FAQs\n•⁠  ⁠Answers questions, qualifies leads, and collects contact details\n•⁠  ⁠Hands the conversation over to a human when needed\n\n4.⁠ ⁠Email Follow-Up Automation\n•⁠  ⁠Automated follow-up sequence (e.g. Day 0, Day 2, Day 5)\n•⁠  ⁠Personalized emails written with AI based on the lead's inquiry\n•⁠  ⁠Stops automatically when the lead replies or books a call\n\nDELIVERABLES\n•⁠  ⁠Live website on our domain\n•⁠  ⁠Working n8n workflows for lead capture, chatbot, and follow-ups\n•⁠  ⁠Error alerts so nothing fails silently\n•⁠  ⁠Full documentation and a walkthrough video\n•⁠  ⁠2 weeks of post-launch support for fixes\n\nMILESTONES\n1.⁠ ⁠Website design, build, and deployment: \n2.⁠ ⁠Social media + website lead capture automation: \n3.⁠ ⁠AI chatbot and auto-reply system: \n4.⁠ ⁠Email follow-up automation, testing, and handover: \n\nREQUIREMENTS\n•⁠  ⁠Proven experience with n8n and AI agents (Claude or OpenAI)\n•⁠  ⁠Experience with Meta (Facebook/Instagram) API integrations\n•⁠  ⁠Ability to build websites using AI coding tools like Claude Code\n•⁠  ⁠Clear communication and documentation",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": true,
+  "engagementDurationWeeks": 18,
+  "clientHasFinancialPrivacy": false
+}

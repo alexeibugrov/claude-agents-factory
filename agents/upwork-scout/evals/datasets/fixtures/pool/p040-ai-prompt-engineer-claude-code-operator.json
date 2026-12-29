@@ -1,0 +1,115 @@
+{
+  "url": "https://www.upwork.com/jobs/~022114832053564210885",
+  "jobId": "2114832053564210885",
+  "title": "AI Prompt Engineer: Claude Code Operator (Hourly, 20+ hrs/wk)",
+  "skills": [
+    "Prompt Engineering",
+    "Claude Code",
+    "Supabase",
+    "QA Testing",
+    "AI Agent Development",
+    "TypeScript",
+    "React",
+    "GitHub",
+    "QA Automation"
+  ],
+  "source": "upwork.com",
+  "jobType": "HOURLY",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022114832053564210885",
+  "salaryMax": 60,
+  "salaryMin": 10,
+  "scrapedAt": "2026-10-26T22:01:59.317Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-26T21:30:28.203Z",
+  "lastSeenAt": "2026-10-26T22:01:59.317Z",
+  "repostOfId": null,
+  "salaryType": "HOURLY",
+  "contentHash": "712b597f3ba3b8f89e34fb1445a75bdec3c49c55d3f183ed4221c6bf2fb4a5d1",
+  "description": "PathFinder CRO is an AI RevOps platform that audits and builds inside companies’ HubSpot and Salesforce portals. We build with Claude Code every day, and we need a disciplined prompt engineer to run that work at volume and prove every result.\n\nWhat you’ll do\n\nTake scoped tasks from our ClickUp build list and run them in Claude Code against our codebase (React/TypeScript, Supabase)\nWrite and refine prompts, steer the agent mid-run, and stop it when it drifts off-scope or invents an answer\nVerify every output against the task’s Definition of Done: run the tests, check the UI, and capture Playwright screenshots as evidence\nOpen clean Draft PRs that say what changed, how you verified it, what’s still open, and which prompts you used\nFlag blockers early and clearly instead of guessing\n\nYou’re a fit if you\n\nHave used Claude Code (or a similar agentic coding tool) on real projects, and can show us\nCan read TypeScript well enough to tell when the AI is confidently wrong\nTreat “done” as proven, not assumed\nWrite short, clear status updates\nCan overlap at least 4 hours a day with US Eastern time\n\nNice to have: HubSpot or Salesforce API/OAuth experience, Lovable, Make or n8n, RevOps exposure.\n\nHow we work\n\nYou work on a branch and open Draft PRs. Every PR is reviewed by our founder before it merges, and you never merge, deploy or publish.\nYou never use production data or secrets.\n\nEngagement\nThe role starts at 20 hrs/week, hourly, tracked through Upwork. We expect to scale to 30–40 hrs/week quickly for the right person, and we may add more operators.\n\nShortlisted candidates complete a 3-hour paid trial on a real backlog ticket. You fix a bug in Claude Code, prove it works with screenshots and a test, and hand us a PR we can review in 10 minutes.\n\nTo apply, start your proposal with the word “Pathfinder.” Then tell us about one time an AI coding tool got something wrong and how you caught it.",
+  "firstSeenAt": "2026-10-26T22:01:59.317Z",
+  "publishTime": "2026-10-26T21:31:47.418Z",
+  "budgetAmount": null,
+  "clientRating": 1.35,
+  "clientCountry": "United States",
+  "enterpriseJob": false,
+  "personsToHire": 1,
+  "budgetCurrency": null,
+  "customJobScore": 1.83,
+  "engagementType": "PART_TIME",
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "1623716864308154368",
+      "name": "Prompt Engineering",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "2096951345291300864",
+      "name": "Claude Code",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1691099315067957248",
+      "name": "Supabase",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1504884979764559872",
+      "name": "QA Testing",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1691099314245873665",
+      "name": "AI Agent Development",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "996364628025274389",
+      "name": "TypeScript",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626773660942336",
+      "name": "React",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626741322858496",
+      "name": "GitHub",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1691099314883407873",
+      "name": "QA Automation",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "ExpertLevel",
+  "hourlyBudgetMax": 60,
+  "hourlyBudgetMin": 10,
+  "totalApplicants": 26,
+  "clientTotalSpent": 533.31,
+  "repostDetectedAt": null,
+  "clientCountryCode": "USA",
+  "clientReviewCount": 1,
+  "sourcingTimestamp": null,
+  "engagementDuration": "3 to 6 months",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "PathFinder CRO is an AI RevOps platform that audits and builds inside companies’ HubSpot and Salesforce portals. We build with Claude Code every day, and we need a disciplined prompt engineer to run that work at volume and prove every result.\n\nWhat you’ll do\n\nTake scoped tasks from our ClickUp build list and run them in Claude Code against our codebase (React/TypeScript, Supabase)\nWrite and refine prompts, steer the agent mid-run, and stop it when it drifts off-scope or invents an answer\nVerify every output against the task’s Definition of Done: run the tests, check the UI, and capture Playwright screenshots as evidence\nOpen clean Draft PRs that say what changed, how you verified it, what’s still open, and which prompts you used\nFlag blockers early and clearly instead of guessing\n\nYou’re a fit if you\n\nHave used Claude Code (or a similar agentic coding tool) on real projects, and can show us\nCan read TypeScript well enough to tell when the AI is confidently wrong\nTreat “done” as proven, not assumed\nWrite short, clear status updates\nCan overlap at least 4 hours a day with US Eastern time\n\nNice to have: HubSpot or Salesforce API/OAuth experience, Lovable, Make or n8n, RevOps exposure.\n\nHow we work\n\nYou work on a branch and open Draft PRs. Every PR is reviewed by our founder before it merges, and you never merge, deploy or publish.\nYou never use production data or secrets.\n\nEngagement\nThe role starts at 20 hrs/week, hourly, tracked through Upwork. We expect to scale to 30–40 hrs/week quickly for the right person, and we may add more operators.\n\nShortlisted candidates complete a 3-hour paid trial on a real backlog ticket. You fix a bug in Claude Code, prove it works with screenshots and a test, and hand us a PR we can review in 10 minutes.\n\nTo apply, start your proposal with the word “Pathfinder.” Then tell us about one time an AI coding tool got something wrong and how you caught it.",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": true,
+  "engagementDurationWeeks": 18,
+  "clientHasFinancialPrivacy": false
+}

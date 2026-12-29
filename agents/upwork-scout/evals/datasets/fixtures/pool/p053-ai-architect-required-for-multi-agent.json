@@ -1,0 +1,73 @@
+{
+  "url": "https://www.upwork.com/jobs/~022114361101775171996",
+  "jobId": "2114361101775171996",
+  "title": "AI Architect required for Multi-Agent Workflow, Tenant Isolation & Cost Optimization",
+  "skills": [
+    "AI Agents",
+    "Multi-Agent Systems",
+    "Python"
+  ],
+  "source": "upwork.com",
+  "jobType": "HOURLY",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022114361101775171996",
+  "salaryMax": 70,
+  "salaryMin": 40,
+  "scrapedAt": "2026-10-25T14:51:46.738Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-25T14:19:04.647Z",
+  "lastSeenAt": "2026-10-25T14:51:46.738Z",
+  "repostOfId": null,
+  "salaryType": "HOURLY",
+  "contentHash": "9ad6d8a6129bebf4e2e1ca89c572a1d7ee2a73b8695f6a875b3cb8889ae68ad5",
+  "description": "We run a high-volume commercial services and logistics business handling thousands of weekly requests across hundreds of client accounts and vendor networks.\n\nOur operations desk is bottlenecked by unstructured emails, quote requests, and status updates. We have an early prototype for an automated multi-agent workflow, but we need an experienced architect to solve three critical production hurdles:\n\nToken & Cost Spikes: Unbounded prompt loops and redundant LLM calls are driving up inference bills.\n\nTenant Isolation: We manage competing client accounts and cannot risk rate sheets or proprietary data leaking across accounts in shared memory/vector stores.\n\nAgent Governance: Autonomous agents calling external internal APIs occasionally loop, fail schema validation, or execute actions without an audit trail.\n\nWe need an Enterprise AI Systems Architect for a focused 8-hour paid architecture audit & scoping sprint. A successful sprint will lead directly to a fixed-price contract to build out the full system.\n\nDeliverables for the 8-Hour Sprint:\n\nMulti-Agent Routing & Guardrails: Map a deterministic supervisor-agent routing pattern (LangGraph / custom state machine) with loop limits and human-in-the-loop gates for external API calls.\n\nTenant Segregation Blueprint: Define strict tenant data isolation in vector search (pgvector/Qdrant) and session memory so client data is cryptographically or namespace-partitioned.\n\nCost Optimization & Caching Strategy: Specify model tiering (fast/low-cost models for routine parsing, frontier models for complex reasoning) and semantic caching to slash token spend.\n\nPhased Implementation Roadmap: Deliver a concise 1-page architecture schematic with fixed-bid milestones for our engineering team to execute.\n\nStack Requirements:\n\nCustom Python & API-first backends (FastAPI, LangGraph/LlamaIndex, PostgreSQL/pgvector).  \n\nZapier/Make experience required - stateful execution, deterministic schema validation, and full code ownership.\n\nTo Apply, Answer Directly:\n\nHow do you technically enforce tenant isolation in vector search to prevent cross-account leaks?\n\nWhat guardrail do you use to stop autonomous multi-agent loops from runaway API and token costs?\n\nState your fixed price or hourly rate for this 8-hour sprint.",
+  "firstSeenAt": "2026-10-25T14:51:46.738Z",
+  "publishTime": "2026-10-25T14:19:48.745Z",
+  "budgetAmount": null,
+  "clientRating": 5,
+  "clientCountry": "India",
+  "enterpriseJob": false,
+  "personsToHire": 1,
+  "budgetCurrency": null,
+  "customJobScore": 2.55,
+  "engagementType": "PART_TIME",
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "2098024607147872256",
+      "name": "AI Agents",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "2098024779944808448",
+      "name": "Multi-Agent Systems",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "996364628025274386",
+      "name": "Python",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "ExpertLevel",
+  "hourlyBudgetMax": 70,
+  "hourlyBudgetMin": 40,
+  "totalApplicants": 18,
+  "clientTotalSpent": 1011.79,
+  "repostDetectedAt": null,
+  "clientCountryCode": "IND",
+  "clientReviewCount": 1,
+  "sourcingTimestamp": null,
+  "engagementDuration": "Less than 1 month",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "We run a high-volume commercial services and logistics business handling thousands of weekly requests across hundreds of client accounts and vendor networks.\n\nOur operations desk is bottlenecked by unstructured emails, quote requests, and status updates. We have an early prototype for an automated multi-agent workflow, but we need an experienced architect to solve three critical production hurdles:\n\nToken & Cost Spikes: Unbounded prompt loops and redundant LLM calls are driving up inference bills.\n\nTenant Isolation: We manage competing client accounts and cannot risk rate sheets or proprietary data leaking across accounts in shared memory/vector stores.\n\nAgent Governance: Autonomous agents calling external internal APIs occasionally loop, fail schema validation, or execute actions without an audit trail.\n\nWe need an Enterprise AI Systems Architect for a focused 8-hour paid architecture audit & scoping sprint. A successful sprint will lead directly to a fixed-price contract to build out the full system.\n\nDeliverables for the 8-Hour Sprint:\n\nMulti-Agent Routing & Guardrails: Map a deterministic supervisor-agent routing pattern (LangGraph / custom state machine) with loop limits and human-in-the-loop gates for external API calls.\n\nTenant Segregation Blueprint: Define strict tenant data isolation in vector search (pgvector/Qdrant) and session memory so client data is cryptographically or namespace-partitioned.\n\nCost Optimization & Caching Strategy: Specify model tiering (fast/low-cost models for routine parsing, frontier models for complex reasoning) and semantic caching to slash token spend.\n\nPhased Implementation Roadmap: Deliver a concise 1-page architecture schematic with fixed-bid milestones for our engineering team to execute.\n\nStack Requirements:\n\nCustom Python & API-first backends (FastAPI, LangGraph/LlamaIndex, PostgreSQL/pgvector).  \n\nZapier/Make experience required - stateful execution, deterministic schema validation, and full code ownership.\n\nTo Apply, Answer Directly:\n\nHow do you technically enforce tenant isolation in vector search to prevent cross-account leaks?\n\nWhat guardrail do you use to stop autonomous multi-agent loops from runaway API and token costs?\n\nState your fixed price or hourly rate for this 8-hour sprint.",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": true,
+  "engagementDurationWeeks": 3,
+  "clientHasFinancialPrivacy": false
+}

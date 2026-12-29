@@ -1,0 +1,80 @@
+{
+  "url": "https://www.upwork.com/jobs/~022114966900919967534",
+  "jobId": "2114966900919967534",
+  "title": "Senior Integration Developer (Apache Camel, Java & Azure)",
+  "skills": [
+    "Apache Camel",
+    "Azure DevOps",
+    "Java",
+    "Spring Framework"
+  ],
+  "source": "upwork.com",
+  "jobType": "FIXED",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022114966900919967534",
+  "salaryMax": 1600,
+  "salaryMin": 1600,
+  "scrapedAt": "2026-10-27T06:33:25.934Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-27T06:26:18.352Z",
+  "lastSeenAt": "2026-10-27T06:33:25.934Z",
+  "repostOfId": null,
+  "salaryType": "FIXED",
+  "contentHash": "82fd3969836bd660adb158ea9aa98bbf3b14fe5ac30325b79f7bcca785241317",
+  "description": "We’re looking for a Senior Integration Developer with 8+ years of experience in enterprise integrations, Apache Camel, Java/Groovy, Spring Boot, and Azure.\n \nKey Requirements\n- 8+ years of integration development experience.\n- Strong hands-on experience with Apache Camel, Java/Groovy, and Spring Boot.\n- Experience with Azure services, especially Container Apps, Container Registry, Service Bus, Key Vault, and API Management.\n- Strong knowledge of microservices, REST APIs, Docker, and SQL.\n- Experience with JUnit 5, automated testing, and CI/CD pipelines.\n- Good problem-solving and communication skills.\n \nNice to Have\n- Experience with Dynatrace, Splunk, or other integration platforms.\n- Azure/Java certifications and Agile experience.\n\nTo Apply\nPlease share your latest resume (with CONTACT DETAILS REMOVED) along with your availability:\n- Full-time availability\n- Earliest starting date",
+  "firstSeenAt": "2026-10-27T06:33:25.934Z",
+  "publishTime": "2026-10-27T06:26:23.985Z",
+  "budgetAmount": 1600,
+  "clientRating": 0,
+  "clientCountry": "India",
+  "enterpriseJob": false,
+  "personsToHire": 1,
+  "budgetCurrency": "USD",
+  "customJobScore": 2,
+  "engagementType": null,
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "1031626713380405248",
+      "name": "Apache Camel",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1204836445183918080",
+      "name": "Azure DevOps",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "996364628025274382",
+      "name": "Java",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626782313791488",
+      "name": "Spring Framework",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "ExpertLevel",
+  "hourlyBudgetMax": null,
+  "hourlyBudgetMin": null,
+  "totalApplicants": 1,
+  "clientTotalSpent": 8772.35,
+  "repostDetectedAt": null,
+  "clientCountryCode": "IND",
+  "clientReviewCount": 0,
+  "sourcingTimestamp": null,
+  "engagementDuration": "More than 6 months",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "We’re looking for a Senior Integration Developer with 8+ years of experience in enterprise integrations, Apache Camel, Java/Groovy, Spring Boot, and Azure.\n \nKey Requirements\n- 8+ years of integration development experience.\n- Strong hands-on experience with Apache Camel, Java/Groovy, and Spring Boot.\n- Experience with Azure services, especially Container Apps, Container Registry, Service Bus, Key Vault, and API Management.\n- Strong knowledge of microservices, REST APIs, Docker, and SQL.\n- Experience with JUnit 5, automated testing, and CI/CD pipelines.\n- Good problem-solving and communication skills.\n \nNice to Have\n- Experience with Dynatrace, Splunk, or other integration platforms.\n- Azure/Java certifications and Agile experience.\n\nTo Apply\nPlease share your latest resume (with CONTACT DETAILS REMOVED) along with your availability:\n- Full-time availability\n- Earliest starting date",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": true,
+  "engagementDurationWeeks": 52,
+  "clientHasFinancialPrivacy": false
+}

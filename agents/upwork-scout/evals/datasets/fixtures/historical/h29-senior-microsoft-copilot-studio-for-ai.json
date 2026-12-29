@@ -1,0 +1,108 @@
+{
+  "url": "https://www.upwork.com/jobs/~022115038194399390865",
+  "jobId": "2115038194399390865",
+  "title": "Senior Microsoft Copilot Studio for AI Agent",
+  "skills": [
+    "AI Chatbot",
+    "AI Content Editing",
+    "AI-Generated Code",
+    "AI Agents",
+    "AI Model Training",
+    "Claude",
+    "anthropic",
+    "Python"
+  ],
+  "source": "upwork.com",
+  "jobType": "HOURLY",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022115038194399390865",
+  "salaryMax": 60,
+  "salaryMin": 30,
+  "scrapedAt": "2026-10-27T11:31:54.748Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-27T11:09:36.173Z",
+  "lastSeenAt": "2026-10-27T11:31:54.748Z",
+  "repostOfId": null,
+  "salaryType": "HOURLY",
+  "contentHash": "f408d1bdd79a8753422a3339b0f77520ecf46d6b92e4afebd1628649bc9c41b8",
+  "description": "We are looking for a highly experienced Microsoft Copilot Studio to provide technical guidance and oversight for an ongoing AI Agent and Chatbot project.\n\n**Project Overview:**\nWe are developing an SPFx-based Agent & chatbot integrated with Microsoft Copilot Studio to interact with SharePoint Online Lists and Document Libraries, retrieve information, and respond to user queries.\n\n**Responsibilities:**\n- Review the proposed architecture and technical implementation.\n- Guide our development team on best practices and recommended approaches.\n- Identify potential issues related to integration, security, performance, and scalability.\n- Provide technical recommendations and review the implementation throughout the project.\n\n**Requirements:**\n- Strong hands-on expertise in Microsoft Copilot Studio and Generative & AI Agents\n- Deep understanding of Power Automate, Microsoft Graph API, and Copilot Studio integration patterns.\n- Experience implementing enterprise AI chatbot solutions.\n\n**Important:** This is strictly a **consulting and technical advisory role**. No hands-on development is required. Our internal team will handle the implementation.\n\nWe are looking for an expert who can provide guidance through periodic technical review sessions.",
+  "firstSeenAt": "2026-10-27T11:31:54.748Z",
+  "publishTime": "2026-10-27T11:09:40.383Z",
+  "budgetAmount": null,
+  "clientRating": 4.93,
+  "clientCountry": "Egypt",
+  "enterpriseJob": false,
+  "personsToHire": 1,
+  "budgetCurrency": null,
+  "customJobScore": 3.98,
+  "engagementType": "PART_TIME",
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "1623716864341708800",
+      "name": "AI Chatbot",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1691099107726733312",
+      "name": "AI Content Editing",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1633880476564385792",
+      "name": "AI-Generated Code",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "2098024607147872256",
+      "name": "AI Agents",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1691099315550302208",
+      "name": "AI Model Training",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1691099315571273728",
+      "name": "Claude",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "2098024648176553984",
+      "name": "anthropic",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "996364628025274386",
+      "name": "Python",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "ExpertLevel",
+  "hourlyBudgetMax": 60,
+  "hourlyBudgetMin": 30,
+  "totalApplicants": 14,
+  "clientTotalSpent": 6232.47,
+  "repostDetectedAt": null,
+  "clientCountryCode": "EGY",
+  "clientReviewCount": 25,
+  "sourcingTimestamp": null,
+  "engagementDuration": "Less than 1 month",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "We are looking for a highly experienced Microsoft Copilot Studio to provide technical guidance and oversight for an ongoing AI Agent and Chatbot project.\n\n**Project Overview:**\nWe are developing an SPFx-based Agent & chatbot integrated with Microsoft Copilot Studio to interact with SharePoint Online Lists and Document Libraries, retrieve information, and respond to user queries.\n\n**Responsibilities:**\n- Review the proposed architecture and technical implementation.\n- Guide our development team on best practices and recommended approaches.\n- Identify potential issues related to integration, security, performance, and scalability.\n- Provide technical recommendations and review the implementation throughout the project.\n\n**Requirements:**\n- Strong hands-on expertise in Microsoft Copilot Studio and Generative & AI Agents\n- Deep understanding of Power Automate, Microsoft Graph API, and Copilot Studio integration patterns.\n- Experience implementing enterprise AI chatbot solutions.\n\n**Important:** This is strictly a **consulting and technical advisory role**. No hands-on development is required. Our internal team will handle the implementation.\n\nWe are looking for an expert who can provide guidance through periodic technical review sessions.",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": true,
+  "engagementDurationWeeks": 3,
+  "clientHasFinancialPrivacy": false
+}

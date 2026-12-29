@@ -1,0 +1,101 @@
+{
+  "url": "https://www.upwork.com/jobs/~022115285578380547802",
+  "jobId": "2115285578380547802",
+  "title": "Full-Stack Shopify + AI Operator for Multi-Brand DTC Company (Long-Term)",
+  "skills": [
+    "Shopify",
+    "Marketing Strategy",
+    "Web Design",
+    "Internet Marketing",
+    "Social Media Marketing",
+    "Campaign Management",
+    "Web Development"
+  ],
+  "source": "upwork.com",
+  "jobType": "HOURLY",
+  "premium": true,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022115285578380547802",
+  "salaryMax": 200,
+  "salaryMin": 20,
+  "scrapedAt": "2026-10-28T04:02:15.104Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-28T03:32:37.053Z",
+  "lastSeenAt": "2026-10-28T04:02:15.104Z",
+  "repostOfId": null,
+  "salaryType": "HOURLY",
+  "contentHash": "04d56f9f1daed4bcc754740b5974d368b269fe7649340d3b144340c82afdf0ca",
+  "description": "I run a group of direct-to-consumer ecommerce brands on Shopify in the men's health and wellness space. Small team, lean, fully remote, growing. I'm looking for one A player to be my technical right hand: someone who can build, fix, automate and market without me holding their hand.\n\nThis is not a \"Shopify developer\" job and it's not a \"marketing\" job. It's both, plus AI. The person I want gets handed a problem in the morning and comes back with it solved, not with a list of questions.\n\nWHAT YOU'LL ACTUALLY BE DOING\n\nShopify, end to end: themes and Liquid, apps, checkout and subscription setup, Shopify API and Functions, site speed, tracking, third party integrations, and the checkout and subscription platforms that sit outside Shopify.\n\nCode: scripts, small internal tools, API integrations, fixing whatever breaks. Any stack is fine as long as it ships.\n\nMarketing: landing pages and funnels, CRO, Meta and Google tracking (pixels, CAPI, GTM, server side), email and SMS flows, analytics. You should understand how a DTC funnel makes money, not just how to build the page.\n\nAI, and this is the big one: building and running agents and automations that do real work for the business. Customer support agents, content and creative pipelines, research, reporting, internal tools, ad creative at scale. You should be comfortable with Claude Code, the Claude and OpenAI APIs, agent frameworks, MCP, n8n or similar, and image and video generation (ComfyUI, Flux, Wan or similar). If you've built agents that run in production and replaced hours of human work, that's exactly what I want to hear about.\n\nWHO THIS IS FOR\n\n- You've worked with multiple DTC or ecommerce brands and you know what matters and what doesn't.\n- You figure things out. You read the docs, you test, you ship. If you truly need a decision from me, you bring me the options and your recommendation, not a question mark.\n- You use AI in everything you do and you're faster than people who don't.\n- You're organized, you communicate in short clear updates, and you don't disappear.\n- Some overlap with Bangkok hours (GMT+7).\n\nNot for you if you need detailed briefs, if you're an agency, or if you only want to specialize in one thing. Products are in men's health and wellness. If that category bothers you, skip this one.\n\nTHE DEAL\n\nLong term, full time or close to it. I'm not looking for a project, I'm looking for someone to grow with. Tell me your rate and what you'd expect for a full time arrangement. Open to discussing for the right person.\n\nHOW TO APPLY\n\nStart your proposal with the word PIPELINE so I know you read this. Then answer these three, short and specific:\n\n1. Describe one AI agent or automation you built that runs in production. What it does, what it replaced, what it's built on.\n2. The hardest Shopify problem you've solved and how.\n3. One link to something live that you built.\n\nGeneric proposals get skipped. If your answers are good, I'll send a small paid test task.",
+  "firstSeenAt": "2026-10-28T04:02:15.104Z",
+  "publishTime": "2026-10-28T03:33:08.921Z",
+  "budgetAmount": null,
+  "clientRating": 4.86,
+  "clientCountry": "Thailand",
+  "enterpriseJob": false,
+  "personsToHire": 1,
+  "budgetCurrency": null,
+  "customJobScore": 4.46,
+  "engagementType": "FULL_TIME",
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "1031626779570716672",
+      "name": "Shopify",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626756493656064",
+      "name": "Marketing Strategy",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626795181916160",
+      "name": "Web Design",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626749027794944",
+      "name": "Internet Marketing",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626781114220544",
+      "name": "Social Media Marketing",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626722553348096",
+      "name": "Campaign Management",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626795211276288",
+      "name": "Web Development",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "ExpertLevel",
+  "hourlyBudgetMax": 200,
+  "hourlyBudgetMin": 20,
+  "totalApplicants": 30,
+  "clientTotalSpent": 118781.76,
+  "repostDetectedAt": null,
+  "clientCountryCode": "THA",
+  "clientReviewCount": 38,
+  "sourcingTimestamp": "2026-10-28T03:32:57.196Z",
+  "engagementDuration": "More than 6 months",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "I run a group of direct-to-consumer ecommerce brands on Shopify in the men's health and wellness space. Small team, lean, fully remote, growing. I'm looking for one A player to be my technical right hand: someone who can build, fix, automate and market without me holding their hand.\n\nThis is not a \"Shopify developer\" job and it's not a \"marketing\" job. It's both, plus AI. The person I want gets handed a problem in the morning and comes back with it solved, not with a list of questions.\n\nWHAT YOU'LL ACTUALLY BE DOING\n\nShopify, end to end: themes and Liquid, apps, checkout and subscription setup, Shopify API and Functions, site speed, tracking, third party integrations, and the checkout and subscription platforms that sit outside Shopify.\n\nCode: scripts, small internal tools, API integrations, fixing whatever breaks. Any stack is fine as long as it ships.\n\nMarketing: landing pages and funnels, CRO, Meta and Google tracking (pixels, CAPI, GTM, server side), email and SMS flows, analytics. You should understand how a DTC funnel makes money, not just how to build the page.\n\nAI, and this is the big one: building and running agents and automations that do real work for the business. Customer support agents, content and creative pipelines, research, reporting, internal tools, ad creative at scale. You should be comfortable with Claude Code, the Claude and OpenAI APIs, agent frameworks, MCP, n8n or similar, and image and video generation (ComfyUI, Flux, Wan or similar). If you've built agents that run in production and replaced hours of human work, that's exactly what I want to hear about.\n\nWHO THIS IS FOR\n\n- You've worked with multiple DTC or ecommerce brands and you know what matters and what doesn't.\n- You figure things out. You read the docs, you test, you ship. If you truly need a decision from me, you bring me the options and your recommendation, not a question mark.\n- You use AI in everything you do and you're faster than people who don't.\n- You're organized, you communicate in short clear updates, and you don't disappear.\n- Some overlap with Bangkok hours (GMT+7).\n\nNot for you if you need detailed briefs, if you're an agency, or if you only want to specialize in one thing. Products are in men's health and wellness. If that category bothers you, skip this one.\n\nTHE DEAL\n\nLong term, full time or close to it. I'm not looking for a project, I'm looking for someone to grow with. Tell me your rate and what you'd expect for a full time arrangement. Open to discussing for the right person.\n\nHOW TO APPLY\n\nStart your proposal with the word PIPELINE so I know you read this. Then answer these three, short and specific:\n\n1. Describe one AI agent or automation you built that runs in production. What it does, what it replaced, what it's built on.\n2. The hardest Shopify problem you've solved and how.\n3. One link to something live that you built.\n\nGeneric proposals get skipped. If your answers are good, I'll send a small paid test task.",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": true,
+  "engagementDurationWeeks": 52,
+  "clientHasFinancialPrivacy": false
+}

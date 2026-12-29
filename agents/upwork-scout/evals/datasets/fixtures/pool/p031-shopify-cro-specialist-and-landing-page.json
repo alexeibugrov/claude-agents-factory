@@ -1,0 +1,80 @@
+{
+  "url": "https://www.upwork.com/jobs/~022115555805492579099",
+  "jobId": "2115555805492579099",
+  "title": "Shopify CRO Specialist and Landing Page Builder (Claude Code, AI-native) | Ongoing, 4 to 6 hrs/week",
+  "skills": [
+    "Shopify",
+    "Landing Page",
+    "Conversion Rate Optimization",
+    "Claude Code"
+  ],
+  "source": "upwork.com",
+  "jobType": "HOURLY",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022115555805492579099",
+  "salaryMax": 25,
+  "salaryMin": 15,
+  "scrapedAt": "2026-10-28T21:32:03.187Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-28T21:26:24.247Z",
+  "lastSeenAt": "2026-10-28T21:32:03.187Z",
+  "repostOfId": null,
+  "salaryType": "HOURLY",
+  "contentHash": "fda4079c75022acf4c4f7ead14626d432c887a18b80714af33e4ad495750258b",
+  "description": "About us\n\nWe make music equipment for professional and hobbyist musicians. We sell DTC on Shopify, with paid traffic from Meta and Google. Small remote team, heavy AI users.\n\nThe role\n\nOwn conversion on our Shopify store:\n\nLanding pages for paid traffic, matched to specific ad angles\nStore CRO: find funnel leaks, ship tests, report results\n\nOngoing, 4 to 6 hours per week.\n\nWhat we’re looking for\n\nDaily Claude Code user who builds Shopify sections and pages fast and clean (Liquid, Shopify CLI, Git)\nA real marketer, not just a builder. Our customers can smell fluff. You start from reviews, objections, and real use cases, write specific claims over adjectives, and can spot generic AI output and fix it.\nProven Shopify CRO results with before/after numbers\nA/B testing experience (Shoplift, Intelligems, or similar) and an expert grasp of significance\nGA4 and heatmap tools (Clarity, Hotjar)\n\nHow we’ll measure you\n\nShort weekly update every Monday covering:\n\nStore conversion rate and revenue per visitor\nLanding page conversion vs. the page it replaces\nAdd-to-cart and checkout completion rates\nTests launched (target: 2+ per month) and lift from winners\nNew landing pages launched (2+ per week)\n\nEngagement\n\nHourly, 4 to 6 hrs/week, ongoing.\n\nTo apply\n\nLink 2 landing pages or CRO projects you built, with the result and what you personally did.\nIn 3 to 5 sentences, describe how you use Claude Code on a Shopify build and where you don’t trust it. Be detailed and in the weeds with your description.\nStart your proposal with the word “Soundcheck.”",
+  "firstSeenAt": "2026-10-28T21:32:03.187Z",
+  "publishTime": "2026-10-28T21:27:10.816Z",
+  "budgetAmount": null,
+  "clientRating": 5,
+  "clientCountry": "United States",
+  "enterpriseJob": false,
+  "personsToHire": 1,
+  "budgetCurrency": null,
+  "customJobScore": 4.75,
+  "engagementType": "PART_TIME",
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "1031626779570716672",
+      "name": "Shopify",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626753276624896",
+      "name": "Landing Page",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626727209025536",
+      "name": "Conversion Rate Optimization",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "2096951345291300864",
+      "name": "Claude Code",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "ExpertLevel",
+  "hourlyBudgetMax": 25,
+  "hourlyBudgetMin": 15,
+  "totalApplicants": 5,
+  "clientTotalSpent": 151717.62,
+  "repostDetectedAt": null,
+  "clientCountryCode": "USA",
+  "clientReviewCount": 50,
+  "sourcingTimestamp": null,
+  "engagementDuration": "More than 6 months",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "About us\n\nWe make music equipment for professional and hobbyist musicians. We sell DTC on Shopify, with paid traffic from Meta and Google. Small remote team, heavy AI users.\n\nThe role\n\nOwn conversion on our Shopify store:\n\nLanding pages for paid traffic, matched to specific ad angles\nStore CRO: find funnel leaks, ship tests, report results\n\nOngoing, 4 to 6 hours per week.\n\nWhat we’re looking for\n\nDaily Claude Code user who builds Shopify sections and pages fast and clean (Liquid, Shopify CLI, Git)\nA real marketer, not just a builder. Our customers can smell fluff. You start from reviews, objections, and real use cases, write specific claims over adjectives, and can spot generic AI output and fix it.\nProven Shopify CRO results with before/after numbers\nA/B testing experience (Shoplift, Intelligems, or similar) and an expert grasp of significance\nGA4 and heatmap tools (Clarity, Hotjar)\n\nHow we’ll measure you\n\nShort weekly update every Monday covering:\n\nStore conversion rate and revenue per visitor\nLanding page conversion vs. the page it replaces\nAdd-to-cart and checkout completion rates\nTests launched (target: 2+ per month) and lift from winners\nNew landing pages launched (2+ per week)\n\nEngagement\n\nHourly, 4 to 6 hrs/week, ongoing.\n\nTo apply\n\nLink 2 landing pages or CRO projects you built, with the result and what you personally did.\nIn 3 to 5 sentences, describe how you use Claude Code on a Shopify build and where you don’t trust it. Be detailed and in the weeds with your description.\nStart your proposal with the word “Soundcheck.”",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": true,
+  "engagementDurationWeeks": 52,
+  "clientHasFinancialPrivacy": false
+}

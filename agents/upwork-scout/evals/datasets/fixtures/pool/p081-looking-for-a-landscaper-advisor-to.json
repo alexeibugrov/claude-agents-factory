@@ -1,0 +1,101 @@
+{
+  "url": "https://www.upwork.com/jobs/~022114339823027896618",
+  "jobId": "2114339823027896618",
+  "title": "Looking for a Landscaper Advisor to help with the development of my project.",
+  "skills": [
+    "Architecture Consultation",
+    "Landscape Master Planning",
+    "3D Design",
+    "3D Rendering",
+    "3D Modeling",
+    "Residential Design",
+    "ArcGIS"
+  ],
+  "source": "upwork.com",
+  "jobType": "HOURLY",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022114339823027896618",
+  "salaryMax": 80,
+  "salaryMin": 25,
+  "scrapedAt": "2026-10-25T16:22:03.641Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-25T12:54:31.505Z",
+  "lastSeenAt": "2026-10-25T16:22:03.641Z",
+  "repostOfId": null,
+  "salaryType": "HOURLY",
+  "contentHash": "c9a90bbc0de62d072963e9a860575264be52ba19d5b9cb9c6538fc49881c57cf",
+  "description": "I'm an AI Architect and Full-Stack Developer currently working on a new technology project related to the landscaping industry.\n\nI'm looking for a friendly, reliable Landscaping Advisor based in the United States or Canada who can help me better understand the industry and provide practical advice throughout the development process.\n\nI'll handle all the technical work, including software development, AI integration, and system architecture. Your role will be to share your landscaping knowledge, offer feedback, and help ensure we're building something useful for real customers.",
+  "firstSeenAt": "2026-10-25T16:22:03.641Z",
+  "publishTime": "2026-10-25T15:54:33.120Z",
+  "budgetAmount": null,
+  "clientRating": 0,
+  "clientCountry": "Egypt",
+  "enterpriseJob": false,
+  "personsToHire": 1,
+  "budgetCurrency": null,
+  "customJobScore": 1,
+  "engagementType": "FULL_TIME",
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "1281256003132538880",
+      "name": "Architecture Consultation",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1281256069385764864",
+      "name": "Landscape Master Planning",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626786432598016",
+      "name": "3D Design",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626786491318272",
+      "name": "3D Rendering",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626786457763840",
+      "name": "3D Modeling",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1110580681493696512",
+      "name": "Residential Design",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626715477557248",
+      "name": "ArcGIS",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "IntermediateLevel",
+  "hourlyBudgetMax": 80,
+  "hourlyBudgetMin": 25,
+  "totalApplicants": 0,
+  "clientTotalSpent": 0,
+  "repostDetectedAt": null,
+  "clientCountryCode": "EGY",
+  "clientReviewCount": 0,
+  "sourcingTimestamp": null,
+  "engagementDuration": "More than 6 months",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "I'm an AI Architect and Full-Stack Developer currently working on a new technology project related to the landscaping industry.\n\nI'm looking for a friendly, reliable Landscaping Advisor based in the United States or Canada who can help me better understand the industry and provide practical advice throughout the development process.\n\nI'll handle all the technical work, including software development, AI integration, and system architecture. Your role will be to share your landscaping knowledge, offer feedback, and help ensure we're building something useful for real customers.",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": true,
+  "engagementDurationWeeks": 52,
+  "clientHasFinancialPrivacy": false
+}

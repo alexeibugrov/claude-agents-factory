@@ -1,0 +1,80 @@
+{
+  "url": "https://www.upwork.com/jobs/~022114441417690892373",
+  "jobId": "2114441417690892373",
+  "title": "Fast Full-Stack Developer (Next.js / Node / MongoDB), AI-Native (Claude Code / Codex)",
+  "skills": [
+    "Node.js",
+    "JavaScript",
+    "MongoDB",
+    "React"
+  ],
+  "source": "upwork.com",
+  "jobType": "HOURLY",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022114441417690892373",
+  "salaryMax": 85,
+  "salaryMin": 40,
+  "scrapedAt": "2026-10-25T19:52:57.035Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-25T19:38:13.482Z",
+  "lastSeenAt": "2026-10-25T19:52:57.035Z",
+  "repostOfId": null,
+  "salaryType": "HOURLY",
+  "contentHash": "242166eab46cd22917587ea617da29f7ef4894906caa3dc062a291d42732a5ba",
+  "description": "Description:\n\nPAAW (paaw.co) is an AI-powered pet adoption marketplace live in the US and France, with 145K+ monthly visitors and 3,600+ shelter partners.\n\nSpeed is our #1 criterion. We’re looking for a developer who ships fixes and changes in hours, not days, by working daily with Claude Code, Codex or Cursor. If AI agents aren’t at the core of how you code, this isn’t the right fit.\n\nOur stack:\n\nFrontend: Next.js (App Router, SSR/ISR), React\nBackend: Node.js, Firebase (Auth + Cloud Functions), AWS\nDatabase: MongoDB Atlas\nPayments: Stripe (checkout, paid contacts)\nTransactional email: Postmark; marketing email: Brevo\nMaps & location: Google Maps API, LocationIQ / Stadia Maps\nAI: OpenAI / Claude APIs (Oscar, our matching engine)\nAnalytics: Google Analytics, Looker Studio\n\nWhat we need:\n\nVery fast turnaround on bugs and site changes\nAn AI-native workflow: Claude Code, Codex or Cursor, every day\nSpeed with care: you test before shipping, especially emails and Stripe flows\nSame-day communication when something breaks\n\nNice to have: marketplace experience, Postmark or Stripe webhooks, SEO on Next.js.\n\nThe detailed task list will be shared with shortlisted candidates.\n\nTo apply, answer:\n\n- Describe your AI coding workflow (Claude Code, Codex, Cursor): what you delegate to agents, and what you check yourself.\n- What is the fastest you’ve shipped a production fix? Walk us through it.\n- A production incident you handled: how you found it and how you prevented it from happening again.\n- Your experience with Stripe checkout and webhooks.\n- Your availability this week and your hourly rate.",
+  "firstSeenAt": "2026-10-25T19:52:57.035Z",
+  "publishTime": "2026-10-25T19:39:30.716Z",
+  "budgetAmount": null,
+  "clientRating": 0,
+  "clientCountry": "United States",
+  "enterpriseJob": false,
+  "personsToHire": 1,
+  "budgetCurrency": null,
+  "customJobScore": 0,
+  "engagementType": "PART_TIME",
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "1031626762999021568",
+      "name": "Node.js",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "996364628025274383",
+      "name": "JavaScript",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "996364627995914245",
+      "name": "MongoDB",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626773660942336",
+      "name": "React",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "ExpertLevel",
+  "hourlyBudgetMax": 85,
+  "hourlyBudgetMin": 40,
+  "totalApplicants": 5,
+  "clientTotalSpent": 0,
+  "repostDetectedAt": null,
+  "clientCountryCode": "USA",
+  "clientReviewCount": 0,
+  "sourcingTimestamp": null,
+  "engagementDuration": "More than 6 months",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "Description:\n\nPAAW (paaw.co) is an AI-powered pet adoption marketplace live in the US and France, with 145K+ monthly visitors and 3,600+ shelter partners.\n\nSpeed is our #1 criterion. We’re looking for a developer who ships fixes and changes in hours, not days, by working daily with Claude Code, Codex or Cursor. If AI agents aren’t at the core of how you code, this isn’t the right fit.\n\nOur stack:\n\nFrontend: Next.js (App Router, SSR/ISR), React\nBackend: Node.js, Firebase (Auth + Cloud Functions), AWS\nDatabase: MongoDB Atlas\nPayments: Stripe (checkout, paid contacts)\nTransactional email: Postmark; marketing email: Brevo\nMaps & location: Google Maps API, LocationIQ / Stadia Maps\nAI: OpenAI / Claude APIs (Oscar, our matching engine)\nAnalytics: Google Analytics, Looker Studio\n\nWhat we need:\n\nVery fast turnaround on bugs and site changes\nAn AI-native workflow: Claude Code, Codex or Cursor, every day\nSpeed with care: you test before shipping, especially emails and Stripe flows\nSame-day communication when something breaks\n\nNice to have: marketplace experience, Postmark or Stripe webhooks, SEO on Next.js.\n\nThe detailed task list will be shared with shortlisted candidates.\n\nTo apply, answer:\n\n- Describe your AI coding workflow (Claude Code, Codex, Cursor): what you delegate to agents, and what you check yourself.\n- What is the fastest you’ve shipped a production fix? Walk us through it.\n- A production incident you handled: how you found it and how you prevented it from happening again.\n- Your experience with Stripe checkout and webhooks.\n- Your availability this week and your hourly rate.",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": null,
+  "engagementDurationWeeks": 52,
+  "clientHasFinancialPrivacy": false
+}

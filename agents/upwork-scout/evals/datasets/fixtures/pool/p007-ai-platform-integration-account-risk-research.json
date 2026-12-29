@@ -1,0 +1,122 @@
+{
+  "url": "https://www.upwork.com/jobs/~022114233276906784853",
+  "jobId": "2114233276906784853",
+  "title": "AI Platform Integration & Account Risk Research Engineer (Claude)",
+  "skills": [
+    "API Integration",
+    "Golang",
+    "Back-End Development",
+    "API Development",
+    "Redis",
+    "PostgreSQL",
+    "Docker",
+    "Troubleshooting",
+    "OAuth",
+    "Software Architecture"
+  ],
+  "source": "upwork.com",
+  "jobType": "FIXED",
+  "premium": true,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022114233276906784853",
+  "salaryMax": 5000,
+  "salaryMin": 5000,
+  "scrapedAt": "2026-10-25T06:22:16.221Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-25T05:51:08.865Z",
+  "lastSeenAt": "2026-10-25T06:22:16.221Z",
+  "repostOfId": null,
+  "salaryType": "FIXED",
+  "contentHash": "c6dbf324f0e0cb08b557f61cf97f3e31b4fb82f7baa9b5e8c7248e83f866486a",
+  "description": "Job Description\nWe operate a live AI gateway built with Go, PostgreSQL, Redis, and Docker, with real production traffic and request logs. Our current integration includes Claude subscription accounts.\nWe are looking for an experienced engineer to investigate account suspensions and account-level restrictions, develop a systematic improvement plan, and lead its implementation.\nOur reported incidents include accounts becoming restricted during use, restrictions discovered immediately after authorization or login, and restrictions discovered when no users were actively chatting. The underlying causes have not yet been confirmed.\nResponsibilities\n- Investigate account suspensions, account-level restrictions, and related authorization issues using incident timelines, platform notices, request logs, and system behavior.\n- Distinguish confirmed findings from hypotheses, integration defects, and upstream platform limitations.\n- Develop an overall plan covering investigation priorities, alternative approaches, implementation stages, resource requirements, and evaluation methods.\n- Lead relevant changes to code, configuration, and integration workflows, and follow through on incident recovery and results.\n- Improve logging, monitoring, alerting, testing, rollback procedures, and operational documentation.\n- Recommend further gateway, protocol compatibility, capacity, isolation, and security improvements based on evidence and business priorities.\nRequired Experience\n- Hands-on experience investigating actual account suspensions, deactivations, or account-level restrictions and implementing improvements. Experience limited to routine token expiration, refresh failures, or session expiry should be identified separately.\n- Direct experience with Claude subscription integrations is preferred. Relevant experience with comparable platforms is also welcome, provided you can explain its applicability and limitations.\n- Ability to describe your personal contribution, the evidence you examined, changes you implemented, observed results, and follow-up period.\n- Strong backend debugging and implementation skills, with the ability to work in our existing Go, PostgreSQL, Redis, and Docker environment.\n- Understanding of reverse proxies, HTTP request flows, OAuth, credential lifecycle management, network troubleshooting, and production incident investigation.\n- Ability to propose a coherent solution, explain trade-offs, and identify which tasks you can deliver independently and where collaboration is needed.\nPreferred Experience\n- Production maintenance of AI gateways or similar integration services.\n- Source-code analysis or practical modifications involving Sub2API, Claude Relay Service, New API, or One API. Familiarity with every project is not required.\n- Observability, protocol compatibility testing, incident recovery, and reliability engineering.\nInterview Process\nWe will discuss one of your previous cases and five incidents from our own system. We will assess your practical experience, independent judgment, overall approach, and implementation ability.\nWe do not prescribe a particular tool or algorithm. Candidates who meet the requirements and agree on the engagement terms can be hired directly. Detailed investigation and implementation take place after hiring; unpaid production fixes or complete implementation plans are not required during the interview.\nWork is limited to company-owned systems, authorized accounts, and approved environments. The role does not involve identity spoofing, KYC bypasses, or circumventing third-party platform protections.\nHow to Apply\nPlease briefly describe one relevant account-suspension or restriction case, your personal role, the integration method, the actions you took, and the outcome. You may discuss sanitized evidence or explain the process without disclosing confidential information.",
+  "firstSeenAt": "2026-10-25T06:22:16.221Z",
+  "publishTime": "2026-10-25T05:52:28.333Z",
+  "budgetAmount": 5000,
+  "clientRating": 4.99,
+  "clientCountry": "Malaysia",
+  "enterpriseJob": false,
+  "personsToHire": 2,
+  "budgetCurrency": "USD",
+  "customJobScore": 4,
+  "engagementType": null,
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "1110580482566246400",
+      "name": "API Integration",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626741679374336",
+      "name": "Golang",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1484275089232547840",
+      "name": "Back-End Development",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626714051493888",
+      "name": "API Development",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626774218784768",
+      "name": "Redis",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "996364628000108546",
+      "name": "PostgreSQL",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626732393185280",
+      "name": "Docker",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1110580725244481536",
+      "name": "Troubleshooting",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626763590418432",
+      "name": "OAuth",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1640760586567528448",
+      "name": "Software Architecture",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "ExpertLevel",
+  "hourlyBudgetMax": null,
+  "hourlyBudgetMin": null,
+  "totalApplicants": 9,
+  "clientTotalSpent": 7346.41,
+  "repostDetectedAt": null,
+  "clientCountryCode": "MYS",
+  "clientReviewCount": 20,
+  "sourcingTimestamp": "2026-10-25T05:51:25.388Z",
+  "engagementDuration": "3 to 6 months",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "Job Description\nWe operate a live AI gateway built with Go, PostgreSQL, Redis, and Docker, with real production traffic and request logs. Our current integration includes Claude subscription accounts.\nWe are looking for an experienced engineer to investigate account suspensions and account-level restrictions, develop a systematic improvement plan, and lead its implementation.\nOur reported incidents include accounts becoming restricted during use, restrictions discovered immediately after authorization or login, and restrictions discovered when no users were actively chatting. The underlying causes have not yet been confirmed.\nResponsibilities\n- Investigate account suspensions, account-level restrictions, and related authorization issues using incident timelines, platform notices, request logs, and system behavior.\n- Distinguish confirmed findings from hypotheses, integration defects, and upstream platform limitations.\n- Develop an overall plan covering investigation priorities, alternative approaches, implementation stages, resource requirements, and evaluation methods.\n- Lead relevant changes to code, configuration, and integration workflows, and follow through on incident recovery and results.\n- Improve logging, monitoring, alerting, testing, rollback procedures, and operational documentation.\n- Recommend further gateway, protocol compatibility, capacity, isolation, and security improvements based on evidence and business priorities.\nRequired Experience\n- Hands-on experience investigating actual account suspensions, deactivations, or account-level restrictions and implementing improvements. Experience limited to routine token expiration, refresh failures, or session expiry should be identified separately.\n- Direct experience with Claude subscription integrations is preferred. Relevant experience with comparable platforms is also welcome, provided you can explain its applicability and limitations.\n- Ability to describe your personal contribution, the evidence you examined, changes you implemented, observed results, and follow-up period.\n- Strong backend debugging and implementation skills, with the ability to work in our existing Go, PostgreSQL, Redis, and Docker environment.\n- Understanding of reverse proxies, HTTP request flows, OAuth, credential lifecycle management, network troubleshooting, and production incident investigation.\n- Ability to propose a coherent solution, explain trade-offs, and identify which tasks you can deliver independently and where collaboration is needed.\nPreferred Experience\n- Production maintenance of AI gateways or similar integration services.\n- Source-code analysis or practical modifications involving Sub2API, Claude Relay Service, New API, or One API. Familiarity with every project is not required.\n- Observability, protocol compatibility testing, incident recovery, and reliability engineering.\nInterview Process\nWe will discuss one of your previous cases and five incidents from our own system. We will assess your practical experience, independent judgment, overall approach, and implementation ability.\nWe do not prescribe a particular tool or algorithm. Candidates who meet the requirements and agree on the engagement terms can be hired directly. Detailed investigation and implementation take place after hiring; unpaid production fixes or complete implementation plans are not required during the interview.\nWork is limited to company-owned systems, authorized accounts, and approved environments. The role does not involve identity spoofing, KYC bypasses, or circumventing third-party platform protections.\nHow to Apply\nPlease briefly describe one relevant account-suspension or restriction case, your personal role, the integration method, the actions you took, and the outcome. You may discuss sanitized evidence or explain the process without disclosing confidential information.",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": true,
+  "engagementDurationWeeks": 18,
+  "clientHasFinancialPrivacy": false
+}

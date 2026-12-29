@@ -1,0 +1,101 @@
+{
+  "url": "https://www.upwork.com/jobs/~022115465499750952689",
+  "jobId": "2115465499750952689",
+  "title": "AI Data Architect",
+  "skills": [
+    "Database Architecture",
+    "Data Engineering",
+    "Data Integration",
+    "SQL",
+    "Python",
+    "Artificial Intelligence",
+    "Data Modeling"
+  ],
+  "source": "upwork.com",
+  "jobType": "FIXED",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022115465499750952689",
+  "salaryMax": 32000,
+  "salaryMin": 32000,
+  "scrapedAt": "2026-10-28T16:02:53.453Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-28T15:27:33.697Z",
+  "lastSeenAt": "2026-10-28T16:02:53.453Z",
+  "repostOfId": null,
+  "salaryType": "FIXED",
+  "contentHash": "221613da50283bf72bb9cae890452ae0546c6c4387bfb8188744521429fc5429",
+  "description": "About the Project\n\nIRB Assist is an NIH-funded startup developing an AI-powered platform to streamline Institutional Review Board (IRB) reviews through regulatory guidance, document analysis, and decision support.\n\nOur goal is to help IRB professionals review research more efficiently and consistently while maintaining the high standards necessary to protect human research participants.\n\nWe recently received an NIH NCATS SBIR Phase I award and are assembling a small, experienced technical team to build and evaluate our initial prototype. This is an opportunity to help shape a new product from the ground up, with the potential for continued development and commercialization through future NIH funding.\n\nPosition Details\n\n- Position: Data Architect\n- Employment Type:Part-time\n- Compensation: ~$50/hour\n- Time Commitment: Approximately 500 hours, with a flexible schedule\n- Project Duration:Through Fall 2027\n- Location: Remote (U.S.-based)\n- Start Date: November 2026\n\nThere may be opportunities for continued work, expanded responsibilities, and increased compensation if we successfully secure Phase II funding.\n\nRole Overview\n\nWe are seeking an experienced Data Architect to design and help implement the underlying data infrastructure for the IRB Assist platform.\n\nThis role will focus on establishing a secure, scalable, and well-organized data foundation that supports document processing, AI-generated review feedback, regulatory knowledge integration, and user interactions.\n\nThe Data Architect will work closely with our Director of Software Engineering, Full-Stack Developer, and AI/NLP Engineer to ensure the platform's data systems are properly structured and integrated.\n\nBecause this is an early-stage project, we are looking for someone who can balance sound architectural decisions with practical, efficient implementation.\n\n Key Responsibilities\n\n- Design the platform's data architecture, including data models, database schemas, storage structures, and integration requirements.\n- Define how research documents, extracted information, regulatory references, AI-generated feedback, and user interactions are stored, organized, and retrieved.\n- Establish appropriate data access controls, security practices, and data integrity measures.\n- Collaborate with the AI/NLP Engineer to support document extraction, retrieval-augmented generation (RAG), and structured AI outputs.\n- Work with the Full-Stack Developer and Director of Software Engineering to integrate data systems with platform functionality.\n- Support the selection and configuration of appropriate cloud-based databases and storage solutions.\n- Document architectural decisions, data structures, and integration requirements to support future development.\n- Design with scalability and maintainability in mind while keeping Phase I development lean and within scope.\n\nIdeal Candidate\n\n- 5+ years of experience in data architecture, data engineering, database design, or backend systems development.\n- Strong experience designing relational and/or non-relational databases.\n- Experience with cloud infrastructure such as AWS\n- Understanding of secure data storage, access controls, APIs, and system integrations.\n- Familiarity with document processing, unstructured data, or AI/ML data pipelines.\n- Experience with retrieval-augmented generation (RAG) or AI-enabled applications is a plus.\n- Healthcare, clinical research, or HIPAA-related experience is preferred but not required.\n- Comfortable working independently, collaborating with a small remote team, and making practical technical recommendations.\n- Able to develop scalable solutions without unnecessary complexity or overengineering.\n\nWhat We're Looking For\n\nWe're looking for someone who can take ownership of the data architecture while working collaboratively with other experienced technical professionals.\n\nOur team operates with flexible schedules, clearly defined deliverables, and an emphasis on independent work rather than excessive meetings or oversight.\n\nThe immediate priority is building a functional, reliable Phase I prototype, with the long-term goal of developing IRB Assist into a commercially viable platform for research institutions.",
+  "firstSeenAt": "2026-10-28T16:02:53.453Z",
+  "publishTime": "2026-10-28T15:31:31.624Z",
+  "budgetAmount": 32000,
+  "clientRating": 5,
+  "clientCountry": "United States",
+  "enterpriseJob": false,
+  "personsToHire": 1,
+  "budgetCurrency": "USD",
+  "customJobScore": 3.35,
+  "engagementType": null,
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "1110580541408137216",
+      "name": "Database Architecture",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1559203830655479808",
+      "name": "Data Engineering",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1253342873194737664",
+      "name": "Data Integration",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626782364123136",
+      "name": "SQL",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "996364628025274386",
+      "name": "Python",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626716094119936",
+      "name": "Artificial Intelligence",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626730296033280",
+      "name": "Data Modeling",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "ExpertLevel",
+  "hourlyBudgetMax": null,
+  "hourlyBudgetMin": null,
+  "totalApplicants": 43,
+  "clientTotalSpent": 13555.75,
+  "repostDetectedAt": null,
+  "clientCountryCode": "USA",
+  "clientReviewCount": 2,
+  "sourcingTimestamp": null,
+  "engagementDuration": "3 to 6 months",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "About the Project\n\nIRB Assist is an NIH-funded startup developing an AI-powered platform to streamline Institutional Review Board (IRB) reviews through regulatory guidance, document analysis, and decision support.\n\nOur goal is to help IRB professionals review research more efficiently and consistently while maintaining the high standards necessary to protect human research participants.\n\nWe recently received an NIH NCATS SBIR Phase I award and are assembling a small, experienced technical team to build and evaluate our initial prototype. This is an opportunity to help shape a new product from the ground up, with the potential for continued development and commercialization through future NIH funding.\n\nPosition Details\n\n- Position: Data Architect\n- Employment Type:Part-time\n- Compensation: ~$50/hour\n- Time Commitment: Approximately 500 hours, with a flexible schedule\n- Project Duration:Through Fall 2027\n- Location: Remote (U.S.-based)\n- Start Date: November 2026\n\nThere may be opportunities for continued work, expanded responsibilities, and increased compensation if we successfully secure Phase II funding.\n\nRole Overview\n\nWe are seeking an experienced Data Architect to design and help implement the underlying data infrastructure for the IRB Assist platform.\n\nThis role will focus on establishing a secure, scalable, and well-organized data foundation that supports document processing, AI-generated review feedback, regulatory knowledge integration, and user interactions.\n\nThe Data Architect will work closely with our Director of Software Engineering, Full-Stack Developer, and AI/NLP Engineer to ensure the platform's data systems are properly structured and integrated.\n\nBecause this is an early-stage project, we are looking for someone who can balance sound architectural decisions with practical, efficient implementation.\n\n Key Responsibilities\n\n- Design the platform's data architecture, including data models, database schemas, storage structures, and integration requirements.\n- Define how research documents, extracted information, regulatory references, AI-generated feedback, and user interactions are stored, organized, and retrieved.\n- Establish appropriate data access controls, security practices, and data integrity measures.\n- Collaborate with the AI/NLP Engineer to support document extraction, retrieval-augmented generation (RAG), and structured AI outputs.\n- Work with the Full-Stack Developer and Director of Software Engineering to integrate data systems with platform functionality.\n- Support the selection and configuration of appropriate cloud-based databases and storage solutions.\n- Document architectural decisions, data structures, and integration requirements to support future development.\n- Design with scalability and maintainability in mind while keeping Phase I development lean and within scope.\n\nIdeal Candidate\n\n- 5+ years of experience in data architecture, data engineering, database design, or backend systems development.\n- Strong experience designing relational and/or non-relational databases.\n- Experience with cloud infrastructure such as AWS\n- Understanding of secure data storage, access controls, APIs, and system integrations.\n- Familiarity with document processing, unstructured data, or AI/ML data pipelines.\n- Experience with retrieval-augmented generation (RAG) or AI-enabled applications is a plus.\n- Healthcare, clinical research, or HIPAA-related experience is preferred but not required.\n- Comfortable working independently, collaborating with a small remote team, and making practical technical recommendations.\n- Able to develop scalable solutions without unnecessary complexity or overengineering.\n\nWhat We're Looking For\n\nWe're looking for someone who can take ownership of the data architecture while working collaboratively with other experienced technical professionals.\n\nOur team operates with flexible schedules, clearly defined deliverables, and an emphasis on independent work rather than excessive meetings or oversight.\n\nThe immediate priority is building a functional, reliable Phase I prototype, with the long-term goal of developing IRB Assist into a commercially viable platform for research institutions.",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": true,
+  "engagementDurationWeeks": 18,
+  "clientHasFinancialPrivacy": false
+}

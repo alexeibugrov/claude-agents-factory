@@ -1,0 +1,1560 @@
+# Screener historical evaluation: 100 jobs sampled from production Postgres (history.jsonl),
+# stratified by search, outcome, budget, client, theme (seed 2028). Labels: evals/labels/pool.yaml.
+# metadata.outcome is what happened in production: context, never a label.
+dataset:
+  id: pool
+  version: 1
+  split: tuning
+  description: 100 historical jobs for screener calibration, sampled with seed 2028.
+cases:
+- id: p001-ai-automation-developer-airbnb-operations-ai
+  job_file: fixtures/pool/p001-ai-automation-developer-airbnb-operations-ai.json
+  metadata:
+    title: AI Automation Developer | Airbnb Operations, AI Agents & Workflow Integrations
+    source: history
+    search: ai-agents-automation
+    outcome: offered-ignored
+    budget: hourly-unstated
+    client: established
+    theme: S2
+    searches:
+    - ai-agents-automation
+    - ai-llm-claude
+    status: offered
+    reason: null
+    applied: false
+- id: p002-backend-engineer-to-build-a-ci
+  job_file: fixtures/pool/p002-backend-engineer-to-build-a-ci.json
+  metadata:
+    title: Backend engineer to build a CI regression service for AI coding agents (.NET / Python / Azure
+      / AWS)
+    source: history
+    search: ai-llm-claude
+    outcome: rejected-min_hourly_rate
+    budget: hourly-<60
+    client: new
+    theme: S5
+    searches:
+    - ai-llm-claude
+    - devops-cloud
+    status: prefiltered
+    reason: 'min_hourly_rate: 45 < 70'
+    applied: false
+- id: p003-senior-integration-developer-apache-camel-java
+  job_file: fixtures/pool/p003-senior-integration-developer-apache-camel-java.json
+  metadata:
+    title: Senior Integration Developer (Apache Camel, Java & Azure)
+    source: history
+    search: devops-cloud
+    outcome: rejected-include_client_country_codes
+    budget: fixed-1000+
+    client: mixed
+    theme: S6
+    searches:
+    - devops-cloud
+    status: prefiltered
+    reason: 'include_client_country_codes: IND not in allowed regions'
+    applied: false
+- id: p004-senior-node-js-backend-engineer-defi
+  job_file: fixtures/pool/p004-senior-node-js-backend-engineer-defi.json
+  metadata:
+    title: Senior Node.js Backend Engineer – DeFi Indexers, APIs & Liquidation Bots
+    source: history
+    search: devops-cloud
+    outcome: offered-ignored
+    budget: hourly-60-99
+    client: new
+    theme: other
+    searches:
+    - devops-cloud
+    status: offered
+    reason: null
+    applied: false
+- id: p005-ai-model-training-and-evaluation-specialist
+  job_file: fixtures/pool/p005-ai-model-training-and-evaluation-specialist.json
+  metadata:
+    title: AI Model Training and Evaluation Specialist
+    source: history
+    search: ai-agents-automation
+    outcome: offered-ignored
+    budget: hourly-100+
+    client: mixed
+    theme: S4
+    searches:
+    - ai-agents-automation
+    status: offered
+    reason: null
+    applied: false
+- id: p006-b2b-review-generation-reputation-management-specialist
+  job_file: fixtures/pool/p006-b2b-review-generation-reputation-management-specialist.json
+  metadata:
+    title: B2B Review Generation & Reputation Management Specialist (Clutch, GoodFirms, DesignRush etc.)
+    source: history
+    search: ai-llm-claude
+    outcome: rejected-min_hourly_rate
+    budget: hourly-<60
+    client: established
+    theme: S1
+    searches:
+    - ai-llm-claude
+    status: prefiltered
+    reason: 'min_hourly_rate: 10 < 70'
+    applied: false
+- id: p007-ai-platform-integration-account-risk-research
+  job_file: fixtures/pool/p007-ai-platform-integration-account-risk-research.json
+  metadata:
+    title: AI Platform Integration & Account Risk Research Engineer (Claude)
+    source: history
+    search: devops-cloud
+    outcome: rejected-include_client_country_codes
+    budget: fixed-1000+
+    client: established
+    theme: S3
+    searches:
+    - devops-cloud
+    status: prefiltered
+    reason: 'include_client_country_codes: MYS not in allowed regions'
+    applied: false
+- id: p008-senior-ai-ml-technical-advisor-vision
+  job_file: fixtures/pool/p008-senior-ai-ml-technical-advisor-vision.json
+  metadata:
+    title: Senior AI/ML Technical Advisor – Vision Optimization, Security & Scaling
+    source: history
+    search: ai-agents-automation
+    outcome: rejected-include_client_country_codes
+    budget: hourly-unstated
+    client: new
+    theme: S7
+    searches:
+    - ai-agents-automation
+    - ai-llm-claude
+    status: prefiltered
+    reason: 'include_client_country_codes: IND not in allowed regions'
+    applied: false
+- id: p009-claude-automation-developer-complete-invoicing-migrate
+  job_file: fixtures/pool/p009-claude-automation-developer-complete-invoicing-migrate.json
+  metadata:
+    title: '**Claude Automation Developer — Complete Invoicing, Migrate AI Workflows & Build Dashboard**'
+    source: history
+    search: ai-llm-claude
+    outcome: rejected-min_hourly_rate
+    budget: hourly-60-99
+    client: mixed
+    theme: S2
+    searches:
+    - ai-llm-claude
+    status: prefiltered
+    reason: 'min_hourly_rate: 60 < 70'
+    applied: false
+- id: p010-title-full-stack-developer-for-ai
+  job_file: fixtures/pool/p010-title-full-stack-developer-for-ai.json
+  metadata:
+    title: 'Title: Full-Stack Developer for AI SaaS Platform — Initial Paid Task, Potential Long-Term
+      Work'
+    source: history
+    search: ai-agents-automation
+    outcome: rejected-include_client_country_codes
+    budget: hourly-100+
+    client: new
+    theme: S6
+    searches:
+    - ai-agents-automation
+    - ai-llm-claude
+    - devops-cloud
+    status: prefiltered
+    reason: 'include_client_country_codes: CHN not in allowed regions'
+    applied: false
+- id: p011-ai-data-architect
+  job_file: fixtures/pool/p011-ai-data-architect.json
+  metadata:
+    title: AI Data Architect
+    source: history
+    search: ai-llm-claude
+    outcome: offered-ignored
+    budget: fixed-1000+
+    client: established
+    theme: S1
+    searches:
+    - ai-llm-claude
+    - devops-cloud
+    status: offered
+    reason: null
+    applied: false
+- id: p012-senior-flutter-full-stack-engineer-long
+  job_file: fixtures/pool/p012-senior-flutter-full-stack-engineer-long.json
+  metadata:
+    title: Senior Flutter Full Stack Engineer (Long-Term Product Position)
+    source: history
+    search: devops-cloud
+    outcome: rejected-min_hourly_rate
+    budget: hourly-<60
+    client: mixed
+    theme: other
+    searches:
+    - devops-cloud
+    status: prefiltered
+    reason: 'min_hourly_rate: 30 < 70'
+    applied: false
+- id: p013-copilot-ai-agent-programming
+  job_file: fixtures/pool/p013-copilot-ai-agent-programming.json
+  metadata:
+    title: Copilot AI Agent Programming
+    source: history
+    search: ai-agents-automation
+    outcome: rejected-min_hourly_rate
+    budget: hourly-60-99
+    client: new
+    theme: S3
+    searches:
+    - ai-agents-automation
+    status: prefiltered
+    reason: 'min_hourly_rate: 60 < 70'
+    applied: false
+- id: p014-fractional-cto-infrastructure-security-design-us
+  job_file: fixtures/pool/p014-fractional-cto-infrastructure-security-design-us.json
+  metadata:
+    title: Fractional CTO, Infrastructure & Security Design (US-based)
+    source: history
+    search: ai-llm-claude
+    outcome: offered-ignored
+    budget: hourly-100+
+    client: established
+    theme: S7
+    searches:
+    - ai-llm-claude
+    - devops-cloud
+    status: offered
+    reason: null
+    applied: false
+- id: p015-multi-rail-power-supply-pcb-compact
+  job_file: fixtures/pool/p015-multi-rail-power-supply-pcb-compact.json
+  metadata:
+    title: 'Multi-Rail Power-Supply PCB: Compact Redesign, Robust, Low Noise and Production Readiness'
+    source: history
+    search: ai-llm-claude
+    outcome: rejected-include_client_country_codes
+    budget: hourly-unstated
+    client: new
+    theme: S4
+    searches:
+    - ai-llm-claude
+    status: prefiltered
+    reason: 'include_client_country_codes: IND not in allowed regions'
+    applied: false
+- id: p016-web-developer-using-claude-code-indonesia
+  job_file: fixtures/pool/p016-web-developer-using-claude-code-indonesia.json
+  metadata:
+    title: Web developer using Claude Code (Indonesia or Philippines), part-time trial then full-time
+    source: history
+    search: ai-agents-automation
+    outcome: rejected-min_hourly_rate
+    budget: hourly-<60
+    client: mixed
+    theme: S5
+    searches:
+    - ai-agents-automation
+    - ai-llm-claude
+    - devops-cloud
+    status: prefiltered
+    reason: 'min_hourly_rate: 5 < 70'
+    applied: false
+- id: p017-freelance-cloud-finops-trainer-consultant
+  job_file: fixtures/pool/p017-freelance-cloud-finops-trainer-consultant.json
+  metadata:
+    title: Freelance Cloud FinOps Trainer & Consultant
+    source: history
+    search: devops-cloud
+    outcome: offered-ignored
+    budget: hourly-unstated
+    client: established
+    theme: S1
+    searches:
+    - devops-cloud
+    status: offered
+    reason: null
+    applied: false
+- id: p018-senior-salesforce-developer
+  job_file: fixtures/pool/p018-senior-salesforce-developer.json
+  metadata:
+    title: Senior Salesforce Developer
+    source: history
+    search: devops-cloud
+    outcome: rejected-include_client_country_codes
+    budget: fixed-1000+
+    client: new
+    theme: other
+    searches:
+    - devops-cloud
+    status: prefiltered
+    reason: 'include_client_country_codes: COL not in allowed regions'
+    applied: false
+- id: p019-senior-python-ai-engineer-to-build
+  job_file: fixtures/pool/p019-senior-python-ai-engineer-to-build.json
+  metadata:
+    title: Senior Python / AI Engineer to build AI platform for real estate agencies (RAG, API integrations)
+    source: history
+    search: ai-llm-claude
+    outcome: offered-ignored
+    budget: hourly-60-99
+    client: mixed
+    theme: S3
+    searches:
+    - ai-llm-claude
+    - devops-cloud
+    status: offered
+    reason: null
+    applied: false
+- id: p020-full-stack-shopify-ai-operator-for
+  job_file: fixtures/pool/p020-full-stack-shopify-ai-operator-for.json
+  metadata:
+    title: Full-Stack Shopify + AI Operator for Multi-Brand DTC Company (Long-Term)
+    source: history
+    search: ai-agents-automation
+    outcome: rejected-include_client_country_codes
+    budget: hourly-100+
+    client: established
+    theme: S2
+    searches:
+    - ai-agents-automation
+    - ai-llm-claude
+    status: prefiltered
+    reason: 'include_client_country_codes: THA not in allowed regions'
+    applied: false
+- id: p021-licensed-cpa-firm-to-conduct-soc
+  job_file: fixtures/pool/p021-licensed-cpa-firm-to-conduct-soc.json
+  metadata:
+    title: Licensed CPA Firm to conduct SOC 2 Type 1 Examination and Issue Signed Attestation Report.
+    source: history
+    search: devops-cloud
+    outcome: rejected-min_hourly_rate
+    budget: hourly-60-99
+    client: mixed
+    theme: S7
+    searches:
+    - devops-cloud
+    status: prefiltered
+    reason: 'min_hourly_rate: 60 < 70'
+    applied: false
+- id: p022-qa-agent-evals-engineer-prototype-to
+  job_file: fixtures/pool/p022-qa-agent-evals-engineer-prototype-to.json
+  metadata:
+    title: QA / Agent Evals Engineer — Prototype to Production
+    source: history
+    search: ai-agents-automation
+    outcome: rejected-min_hourly_rate
+    budget: hourly-<60
+    client: new
+    theme: S4
+    searches:
+    - ai-agents-automation
+    - ai-llm-claude
+    - devops-cloud
+    status: prefiltered
+    reason: 'min_hourly_rate: 10 < 70'
+    applied: false
+- id: p023-senior-it-systems-infrastructure-specialist
+  job_file: fixtures/pool/p023-senior-it-systems-infrastructure-specialist.json
+  metadata:
+    title: Senior IT Systems & Infrastructure Specialist
+    source: history
+    search: devops-cloud
+    outcome: offered-ignored
+    budget: hourly-unstated
+    client: mixed
+    theme: S6
+    searches:
+    - devops-cloud
+    status: offered
+    reason: null
+    applied: false
+- id: p024-bilingual-en-es-ai-video-toolkit
+  job_file: fixtures/pool/p024-bilingual-en-es-ai-video-toolkit.json
+  metadata:
+    title: Bilingual (EN/ES) AI Video Toolkit Developer for Claude Code
+    source: history
+    search: ai-llm-claude
+    outcome: offered-ignored
+    budget: fixed-1000+
+    client: mixed
+    theme: S5
+    searches:
+    - ai-llm-claude
+    status: offered
+    reason: null
+    applied: false
+- id: p025-data-engineer-microsoft-fabric-tracking-business
+  job_file: fixtures/pool/p025-data-engineer-microsoft-fabric-tracking-business.json
+  metadata:
+    title: Data Engineer (Microsoft Fabric, Tracking, Business Central), remote, deutschsprachig bevorzugt
+    source: history
+    search: devops-cloud
+    outcome: offered-ignored
+    budget: hourly-100+
+    client: established
+    theme: other
+    searches:
+    - devops-cloud
+    status: offered
+    reason: null
+    applied: false
+- id: p026-kotlin-android-developer-ai-assisted-development
+  job_file: fixtures/pool/p026-kotlin-android-developer-ai-assisted-development.json
+  metadata:
+    title: Kotlin Android Developer | AI-Assisted Development & Google Play Launches
+    source: history
+    search: ai-llm-claude
+    outcome: rejected-include_client_country_codes
+    budget: hourly-unstated
+    client: established
+    theme: S2
+    searches:
+    - ai-llm-claude
+    status: prefiltered
+    reason: 'include_client_country_codes: SGP not in allowed regions'
+    applied: false
+- id: p027-creative-strategist-for-e-commerce-brands
+  job_file: fixtures/pool/p027-creative-strategist-for-e-commerce-brands.json
+  metadata:
+    title: Creative Strategist for E-Commerce Brands (Health/Wellness)
+    source: history
+    search: ai-agents-automation
+    outcome: rejected-min_hourly_rate
+    budget: hourly-<60
+    client: new
+    theme: S1
+    searches:
+    - ai-agents-automation
+    status: prefiltered
+    reason: 'min_hourly_rate: 24 < 70'
+    applied: false
+- id: p028-pre-sales-engineer-kubernetes-cloud-native
+  job_file: fixtures/pool/p028-pre-sales-engineer-kubernetes-cloud-native.json
+  metadata:
+    title: Pre-sales Engineer, Kubernetes & Cloud Native (OpenShift / PaaS) | Egypt, Algeria, Kenya or
+      Nigeria
+    source: history
+    search: devops-cloud
+    outcome: rejected-include_client_country_codes
+    budget: fixed-1000+
+    client: new
+    theme: S6
+    searches:
+    - devops-cloud
+    status: prefiltered
+    reason: 'include_client_country_codes: KEN not in allowed regions'
+    applied: false
+- id: p029-ai-engineer-optimize-cost-latency-of
+  job_file: fixtures/pool/p029-ai-engineer-optimize-cost-latency-of.json
+  metadata:
+    title: 'AI Engineer: Optimize Cost & Latency of a Multi-Stage Agentic Pipeline (Medical SaaS / Clinical
+      RAG)'
+    source: history
+    search: ai-agents-automation
+    outcome: rejected-min_hourly_rate
+    budget: hourly-60-99
+    client: mixed
+    theme: S3
+    searches:
+    - ai-agents-automation
+    - ai-llm-claude
+    status: prefiltered
+    reason: 'min_hourly_rate: 60 < 70'
+    applied: false
+- id: p030-technical-advisory-consultant-it-cybersecurity-sme
+  job_file: fixtures/pool/p030-technical-advisory-consultant-it-cybersecurity-sme.json
+  metadata:
+    title: Technical Advisory Consultant / IT & Cybersecurity SME
+    source: history
+    search: devops-cloud
+    outcome: offered-ignored
+    budget: hourly-100+
+    client: new
+    theme: S7
+    searches:
+    - devops-cloud
+    status: offered
+    reason: null
+    applied: false
+- id: p031-shopify-cro-specialist-and-landing-page
+  job_file: fixtures/pool/p031-shopify-cro-specialist-and-landing-page.json
+  metadata:
+    title: Shopify CRO Specialist and Landing Page Builder (Claude Code, AI-native) | Ongoing, 4 to 6
+      hrs/week
+    source: history
+    search: ai-llm-claude
+    outcome: rejected-min_hourly_rate
+    budget: hourly-<60
+    client: established
+    theme: S5
+    searches:
+    - ai-llm-claude
+    status: prefiltered
+    reason: 'min_hourly_rate: 25 < 70'
+    applied: false
+- id: p032-ai-agent-development-and-deployment
+  job_file: fixtures/pool/p032-ai-agent-development-and-deployment.json
+  metadata:
+    title: AI agent development and deployment
+    source: history
+    search: ai-agents-automation
+    outcome: rejected-include_client_country_codes
+    budget: hourly-unstated
+    client: established
+    theme: S4
+    searches:
+    - ai-agents-automation
+    - ai-llm-claude
+    status: prefiltered
+    reason: 'include_client_country_codes: IND not in allowed regions'
+    applied: false
+- id: p033-full-stack-node-js-engineer-to
+  job_file: fixtures/pool/p033-full-stack-node-js-engineer-to.json
+  metadata:
+    title: Full-Stack Node.js Engineer to Migrate Node.js Media App from Windows to Ubuntu
+    source: history
+    search: ai-llm-claude
+    outcome: offered-ignored
+    budget: fixed-1000+
+    client: mixed
+    theme: other
+    searches:
+    - ai-llm-claude
+    status: offered
+    reason: null
+    applied: false
+- id: p034-fractional-cto-it-support-services
+  job_file: fixtures/pool/p034-fractional-cto-it-support-services.json
+  metadata:
+    title: Fractional CTO & IT Support Services
+    source: history
+    search: ai-llm-claude
+    outcome: rejected-include_client_country_codes
+    budget: hourly-60-99
+    client: new
+    theme: S1
+    searches:
+    - ai-llm-claude
+    status: prefiltered
+    reason: 'include_client_country_codes: SGP not in allowed regions'
+    applied: false
+- id: p035-backend-automation-engineer-needed-for-ai
+  job_file: fixtures/pool/p035-backend-automation-engineer-needed-for-ai.json
+  metadata:
+    title: Backend & Automation Engineer needed for AI-Agent MVP (Playwright + LLM)
+    source: history
+    search: ai-agents-automation
+    outcome: offered-ignored
+    budget: hourly-100+
+    client: mixed
+    theme: S2
+    searches:
+    - ai-agents-automation
+    - ai-llm-claude
+    status: offered
+    reason: null
+    applied: false
+- id: p036-senior-azure-cloud-engineer-fhir-experience
+  job_file: fixtures/pool/p036-senior-azure-cloud-engineer-fhir-experience.json
+  metadata:
+    title: Senior Azure Cloud Engineer – FHIR Experience Mandatory (Terraform/Python/AHDS) - 6 months
+      contract
+    source: history
+    search: devops-cloud
+    outcome: rejected-min_hourly_rate
+    budget: hourly-60-99
+    client: established
+    theme: S6
+    searches:
+    - devops-cloud
+    status: prefiltered
+    reason: 'min_hourly_rate: 60 < 70'
+    applied: false
+- id: p037-data-reallm-lead-research
+  job_file: fixtures/pool/p037-data-reallm-lead-research.json
+  metadata:
+    title: Data ReaLLM Lead Research
+    source: history
+    search: ai-llm-claude
+    outcome: rejected-include_client_country_codes
+    budget: hourly-unstated
+    client: new
+    theme: S3
+    searches:
+    - ai-llm-claude
+    status: prefiltered
+    reason: 'include_client_country_codes: ZAF not in allowed regions'
+    applied: false
+- id: p038-docker-and-php-security-and-audit
+  job_file: fixtures/pool/p038-docker-and-php-security-and-audit.json
+  metadata:
+    title: Docker and PHP - Security and Audit
+    source: history
+    search: devops-cloud
+    outcome: rejected-min_hourly_rate
+    budget: hourly-<60
+    client: established
+    theme: S7
+    searches:
+    - devops-cloud
+    status: prefiltered
+    reason: 'min_hourly_rate: 35 < 70'
+    applied: false
+- id: p039-applied-ai-engineer-for-ai-evaluation
+  job_file: fixtures/pool/p039-applied-ai-engineer-for-ai-evaluation.json
+  metadata:
+    title: Applied AI Engineer for AI Evaluation
+    source: history
+    search: ai-agents-automation
+    outcome: offered-ignored
+    budget: hourly-100+
+    client: new
+    theme: S4
+    searches:
+    - ai-agents-automation
+    - ai-llm-claude
+    - devops-cloud
+    status: offered
+    reason: null
+    applied: false
+- id: p040-ai-prompt-engineer-claude-code-operator
+  job_file: fixtures/pool/p040-ai-prompt-engineer-claude-code-operator.json
+  metadata:
+    title: 'AI Prompt Engineer: Claude Code Operator (Hourly, 20+ hrs/wk)'
+    source: history
+    search: ai-agents-automation
+    outcome: rejected-min_hourly_rate
+    budget: hourly-60-99
+    client: mixed
+    theme: S5
+    searches:
+    - ai-agents-automation
+    - ai-llm-claude
+    status: prefiltered
+    reason: 'min_hourly_rate: 60 < 70'
+    applied: false
+- id: p041-hiring-cold-email-operators-paid-per
+  job_file: fixtures/pool/p041-hiring-cold-email-operators-paid-per.json
+  metadata:
+    title: 'Hiring Cold Email Operators: Paid Per Attended Meeting, No Cap'
+    source: history
+    search: ai-llm-claude
+    outcome: rejected-include_client_country_codes
+    budget: fixed-1000+
+    client: established
+    theme: other
+    searches:
+    - ai-llm-claude
+    status: prefiltered
+    reason: 'include_client_country_codes: MAR not in allowed regions'
+    applied: false
+- id: p042-ti-com-inventory-monitoring-checkout-automation
+  job_file: fixtures/pool/p042-ti-com-inventory-monitoring-checkout-automation.json
+  metadata:
+    title: TI.com Inventory Monitoring & Checkout Automation Developer
+    source: history
+    search: devops-cloud
+    outcome: rejected-include_client_country_codes
+    budget: hourly-unstated
+    client: mixed
+    theme: S2
+    searches:
+    - devops-cloud
+    status: prefiltered
+    reason: 'include_client_country_codes: HKG not in allowed regions'
+    applied: false
+- id: p043-build-our-ai-platform-v1-specs
+  job_file: fixtures/pool/p043-build-our-ai-platform-v1-specs.json
+  metadata:
+    title: 'Build our AI platform V1 (specs + React UI code ready): RAG & LLM agents, NestJS - 8-12k EUR'
+    source: history
+    search: ai-agents-automation
+    outcome: offered-ignored
+    budget: fixed-1000+
+    client: new
+    theme: S3
+    searches:
+    - ai-agents-automation
+    - ai-llm-claude
+    - devops-cloud
+    status: offered
+    reason: null
+    applied: false
+- id: p044-mid-level-aws-engineer-for-bedrock
+  job_file: fixtures/pool/p044-mid-level-aws-engineer-for-bedrock.json
+  metadata:
+    title: Mid-Level AWS Engineer for Bedrock
+    source: history
+    search: ai-llm-claude
+    outcome: rejected-min_hourly_rate
+    budget: hourly-<60
+    client: mixed
+    theme: S6
+    searches:
+    - ai-llm-claude
+    - devops-cloud
+    status: prefiltered
+    reason: 'min_hourly_rate: 40 < 70'
+    applied: false
+- id: p045-senior-c-developer-software-architect-or
+  job_file: fixtures/pool/p045-senior-c-developer-software-architect-or.json
+  metadata:
+    title: Senior C++ Developer, Software Architect, or Technical Instructor
+    source: history
+    search: devops-cloud
+    outcome: offered-ignored
+    budget: hourly-100+
+    client: established
+    theme: S1
+    searches:
+    - devops-cloud
+    status: offered
+    reason: null
+    applied: false
+- id: p046-compact-stereo-i-s-audio-pcb
+  job_file: fixtures/pool/p046-compact-stereo-i-s-audio-pcb.json
+  metadata:
+    title: Compact Stereo I²S Audio PCB- Premium Sound, Low Noise and Production Readiness
+    source: history
+    search: ai-llm-claude
+    outcome: rejected-include_client_country_codes
+    budget: hourly-unstated
+    client: new
+    theme: S4
+    searches:
+    - ai-llm-claude
+    status: prefiltered
+    reason: 'include_client_country_codes: IND not in allowed regions'
+    applied: false
+- id: p047-claude-code-codex-expert-to-run
+  job_file: fixtures/pool/p047-claude-code-codex-expert-to-run.json
+  metadata:
+    title: Claude Code, Codex expert to run SEO, AEO, GEO across multiple projects
+    source: history
+    search: ai-agents-automation
+    outcome: rejected-min_hourly_rate
+    budget: hourly-<60
+    client: established
+    theme: S5
+    searches:
+    - ai-agents-automation
+    - ai-llm-claude
+    status: prefiltered
+    reason: 'min_hourly_rate: 27 < 70'
+    applied: false
+- id: p048-vectis-security-hardening-and-handover
+  job_file: fixtures/pool/p048-vectis-security-hardening-and-handover.json
+  metadata:
+    title: VECTIS Security Hardening and Handover
+    source: history
+    search: devops-cloud
+    outcome: offered-ignored
+    budget: fixed-1000+
+    client: new
+    theme: S7
+    searches:
+    - devops-cloud
+    status: offered
+    reason: null
+    applied: false
+- id: p049-gohighlevel-account-setup-and-automation
+  job_file: fixtures/pool/p049-gohighlevel-account-setup-and-automation.json
+  metadata:
+    title: GoHighLevel Account Setup and Automation
+    source: history
+    search: ai-agents-automation
+    outcome: rejected-include_client_country_codes
+    budget: hourly-60-99
+    client: mixed
+    theme: S2
+    searches:
+    - ai-agents-automation
+    status: prefiltered
+    reason: 'include_client_country_codes: NGA not in allowed regions'
+    applied: false
+- id: p050-senior-data-engineer-with-big-data
+  job_file: fixtures/pool/p050-senior-data-engineer-with-big-data.json
+  metadata:
+    title: Senior Data Engineer with Big Data and Azure Cloud Expertise
+    source: history
+    search: devops-cloud
+    outcome: offered-ignored
+    budget: hourly-100+
+    client: established
+    theme: S6
+    searches:
+    - devops-cloud
+    status: offered
+    reason: null
+    applied: false
+- id: p051-swedish-audio-caption-evaluation-specialist
+  job_file: fixtures/pool/p051-swedish-audio-caption-evaluation-specialist.json
+  metadata:
+    title: Swedish Audio Caption Evaluation Specialist
+    source: history
+    search: ai-llm-claude
+    outcome: rejected-min_hourly_rate
+    budget: hourly-<60
+    client: mixed
+    theme: S4
+    searches:
+    - ai-llm-claude
+    status: prefiltered
+    reason: 'min_hourly_rate: 26 < 70'
+    applied: false
+- id: p052-subject-proposal-2-week-paid-pilot
+  job_file: fixtures/pool/p052-subject-proposal-2-week-paid-pilot.json
+  metadata:
+    title: 'Subject: Proposal: 2-Week Paid Pilot Project & Full System Handover/Training for D2C Scaling'
+    source: history
+    search: ai-agents-automation
+    outcome: rejected-include_client_country_codes
+    budget: hourly-unstated
+    client: new
+    theme: other
+    searches:
+    - ai-agents-automation
+    status: prefiltered
+    reason: 'include_client_country_codes: BGD not in allowed regions'
+    applied: false
+- id: p053-ai-architect-required-for-multi-agent
+  job_file: fixtures/pool/p053-ai-architect-required-for-multi-agent.json
+  metadata:
+    title: AI Architect required for Multi-Agent Workflow, Tenant Isolation & Cost Optimization
+    source: history
+    search: ai-llm-claude
+    outcome: rejected-include_client_country_codes
+    budget: hourly-60-99
+    client: established
+    theme: S1
+    searches:
+    - ai-llm-claude
+    - ai-agents-automation
+    status: prefiltered
+    reason: 'include_client_country_codes: IND not in allowed regions'
+    applied: false
+- id: p054-ai-agent-specialist-intelligent-autonomous-property
+  job_file: fixtures/pool/p054-ai-agent-specialist-intelligent-autonomous-property.json
+  metadata:
+    title: AI Agent Specialist – Intelligent Autonomous Property Search Agent
+    source: history
+    search: ai-agents-automation
+    outcome: offered-ignored
+    budget: hourly-100+
+    client: mixed
+    theme: S3
+    searches:
+    - ai-agents-automation
+    status: offered
+    reason: null
+    applied: false
+- id: p055-senior-platform-engineer-security-focused
+  job_file: fixtures/pool/p055-senior-platform-engineer-security-focused.json
+  metadata:
+    title: Senior Platform Engineer (Security-Focused)
+    source: history
+    search: devops-cloud
+    outcome: rejected-min_hourly_rate
+    budget: hourly-<60
+    client: new
+    theme: S7
+    searches:
+    - devops-cloud
+    status: prefiltered
+    reason: 'min_hourly_rate: 27 < 70'
+    applied: false
+- id: p056-german-speaking-product-generalist-ux-ai
+  job_file: fixtures/pool/p056-german-speaking-product-generalist-ux-ai.json
+  metadata:
+    title: 'German-Speaking Product Generalist: UX + AI Coding Agents, Not a Classic Full-Stack Role'
+    source: history
+    search: ai-llm-claude
+    outcome: offered-ignored
+    budget: hourly-60-99
+    client: established
+    theme: S5
+    searches:
+    - ai-llm-claude
+    - ai-agents-automation
+    status: offered
+    reason: null
+    applied: false
+- id: p057-claude-gateway-integration-stability-engineer-proven
+  job_file: fixtures/pool/p057-claude-gateway-integration-stability-engineer-proven.json
+  metadata:
+    title: Claude Gateway Integration & Stability Engineer - Proven Hands-on Experience
+    source: history
+    search: devops-cloud
+    outcome: rejected-include_client_country_codes
+    budget: fixed-1000+
+    client: established
+    theme: other
+    searches:
+    - devops-cloud
+    status: prefiltered
+    reason: 'include_client_country_codes: MYS not in allowed regions'
+    applied: false
+- id: p058-gtm-engineer-revops-mentor-clay-make
+  job_file: fixtures/pool/p058-gtm-engineer-revops-mentor-clay-make.json
+  metadata:
+    title: GTM Engineer / RevOps Mentor (Clay, Make, n8n, HubSpot) for One-on-One Training
+    source: history
+    search: ai-agents-automation
+    outcome: rejected-include_client_country_codes
+    budget: hourly-unstated
+    client: mixed
+    theme: S2
+    searches:
+    - ai-agents-automation
+    status: prefiltered
+    reason: 'include_client_country_codes: MEX not in allowed regions'
+    applied: false
+- id: p059-fixed-fee-scoping-document-ai-scheduling
+  job_file: fixtures/pool/p059-fixed-fee-scoping-document-ai-scheduling.json
+  metadata:
+    title: Fixed-fee Scoping Document; AI Scheduling Agent for Chicago Water Taxi Fleet
+    source: history
+    search: ai-llm-claude
+    outcome: offered-ignored
+    budget: fixed-1000+
+    client: new
+    theme: S3
+    searches:
+    - ai-llm-claude
+    status: offered
+    reason: null
+    applied: false
+- id: p060-microsoft-365-engineer-exchange-online-entra
+  job_file: fixtures/pool/p060-microsoft-365-engineer-exchange-online-entra.json
+  metadata:
+    title: 'Microsoft 365 Engineer: Exchange Online, Entra ID, Intune, SharePoint, Teams & Security'
+    source: history
+    search: devops-cloud
+    outcome: rejected-min_hourly_rate
+    budget: hourly-<60
+    client: mixed
+    theme: S7
+    searches:
+    - devops-cloud
+    status: prefiltered
+    reason: 'min_hourly_rate: 10 < 70'
+    applied: false
+- id: p061-direct-response-creative-strategist-for-7
+  job_file: fixtures/pool/p061-direct-response-creative-strategist-for-7.json
+  metadata:
+    title: Direct Response Creative Strategist for 7-Fig Ecom Brand
+    source: history
+    search: ai-agents-automation
+    outcome: offered-ignored
+    budget: hourly-100+
+    client: established
+    theme: S1
+    searches:
+    - ai-agents-automation
+    status: offered
+    reason: null
+    applied: false
+- id: p062-aws-developer-needed-for-api-development
+  job_file: fixtures/pool/p062-aws-developer-needed-for-api-development.json
+  metadata:
+    title: AWS Developer Needed for API Development & Integration
+    source: history
+    search: devops-cloud
+    outcome: rejected-min_hourly_rate
+    budget: hourly-60-99
+    client: new
+    theme: S6
+    searches:
+    - devops-cloud
+    status: prefiltered
+    reason: 'min_hourly_rate: 66 < 70'
+    applied: false
+- id: p063-audio-caption-evaluation-specialists
+  job_file: fixtures/pool/p063-audio-caption-evaluation-specialists.json
+  metadata:
+    title: Audio Caption Evaluation Specialists
+    source: history
+    search: ai-llm-claude
+    outcome: rejected-min_hourly_rate
+    budget: hourly-<60
+    client: mixed
+    theme: S4
+    searches:
+    - ai-llm-claude
+    status: prefiltered
+    reason: 'min_hourly_rate: 17 < 70'
+    applied: false
+- id: p064-build-ai-powered-website-with-claude
+  job_file: fixtures/pool/p064-build-ai-powered-website-with-claude.json
+  metadata:
+    title: Build AI-Powered Website with Claude Code + n8n Lead Automation, AI Chatbot & Email Follow-Ups
+    source: history
+    search: ai-agents-automation
+    outcome: offered-ignored
+    budget: hourly-unstated
+    client: new
+    theme: S5
+    searches:
+    - ai-agents-automation
+    - ai-llm-claude
+    status: offered
+    reason: null
+    applied: false
+- id: p065-llm-gateway-engineer-existing-solution-proven
+  job_file: fixtures/pool/p065-llm-gateway-engineer-existing-solution-proven.json
+  metadata:
+    title: LLM Gateway Engineer — Existing Solution & Proven Risk Management
+    source: history
+    search: ai-llm-claude
+    outcome: rejected-include_client_country_codes
+    budget: fixed-1000+
+    client: established
+    theme: S2
+    searches:
+    - ai-llm-claude
+    - devops-cloud
+    status: prefiltered
+    reason: 'include_client_country_codes: MYS not in allowed regions'
+    applied: false
+- id: p066-cracked-meta-marketer-for-b2b-call
+  job_file: fixtures/pool/p066-cracked-meta-marketer-for-b2b-call.json
+  metadata:
+    title: 'Cracked Meta Marketer for B2B Call Funnels: Full Stack, Ad to Booked Call'
+    source: history
+    search: ai-llm-claude
+    outcome: rejected-min_hourly_rate
+    budget: hourly-100+
+    client: new
+    theme: other
+    searches:
+    - ai-llm-claude
+    status: prefiltered
+    reason: 'min_hourly_rate: 35 < 70'
+    applied: false
+- id: p067-pen-test-for-a-multi-tenant
+  job_file: fixtures/pool/p067-pen-test-for-a-multi-tenant.json
+  metadata:
+    title: Pen test for a multi-tenant SaaS before launch (web, API, AWS)
+    source: history
+    search: devops-cloud
+    outcome: rejected-include_client_country_codes
+    budget: fixed-1000+
+    client: established
+    theme: S6
+    searches:
+    - devops-cloud
+    status: prefiltered
+    reason: 'include_client_country_codes: IND not in allowed regions'
+    applied: false
+- id: p068-microsoft-copilot-studio-power-platform-architect
+  job_file: fixtures/pool/p068-microsoft-copilot-studio-power-platform-architect.json
+  metadata:
+    title: Microsoft Copilot Studio & Power Platform Architect | Long-Term AI Automation Consultant
+    source: history
+    search: ai-agents-automation
+    outcome: rejected-min_hourly_rate
+    budget: hourly-60-99
+    client: mixed
+    theme: S1
+    searches:
+    - ai-agents-automation
+    - ai-llm-claude
+    - devops-cloud
+    status: prefiltered
+    reason: 'min_hourly_rate: 60 < 70'
+    applied: false
+- id: p069-mcp-server-developer-to-connect-claude
+  job_file: fixtures/pool/p069-mcp-server-developer-to-connect-claude.json
+  metadata:
+    title: MCP Server Developer to Connect Claude to Our Supabase and Notion Data
+    source: history
+    search: ai-agents-automation
+    outcome: offered-ignored
+    budget: hourly-unstated
+    client: mixed
+    theme: S3
+    searches:
+    - ai-agents-automation
+    - ai-llm-claude
+    status: offered
+    reason: null
+    applied: false
+- id: p070-embedded-linux-engineer-to-productionize-a
+  job_file: fixtures/pool/p070-embedded-linux-engineer-to-productionize-a.json
+  metadata:
+    title: Embedded Linux engineer to productionize a Raspberry Pi 5 + Hailo-8 edge AI appliance
+    source: history
+    search: devops-cloud
+    outcome: offered-ignored
+    budget: hourly-100+
+    client: new
+    theme: S4
+    searches:
+    - devops-cloud
+    status: offered
+    reason: null
+    applied: false
+- id: p071-crm-development-using-claude-code
+  job_file: fixtures/pool/p071-crm-development-using-claude-code.json
+  metadata:
+    title: CRM Development Using Claude Code
+    source: history
+    search: ai-llm-claude
+    outcome: rejected-min_hourly_rate
+    budget: hourly-<60
+    client: established
+    theme: S5
+    searches:
+    - ai-llm-claude
+    status: prefiltered
+    reason: 'min_hourly_rate: 30 < 70'
+    applied: false
+- id: p072-ai-tools-for-hipaa-compliance
+  job_file: fixtures/pool/p072-ai-tools-for-hipaa-compliance.json
+  metadata:
+    title: AI Tools for HIPAA Compliance
+    source: history
+    search: ai-agents-automation
+    outcome: rejected-min_hourly_rate
+    budget: hourly-60-99
+    client: established
+    theme: S7
+    searches:
+    - ai-agents-automation
+    - ai-llm-claude
+    status: prefiltered
+    reason: 'min_hourly_rate: 60 < 70'
+    applied: false
+- id: p073-aws-certified-solutions-architect
+  job_file: fixtures/pool/p073-aws-certified-solutions-architect.json
+  metadata:
+    title: AWS Certified Solutions Architect
+    source: history
+    search: devops-cloud
+    outcome: rejected-include_client_country_codes
+    budget: hourly-unstated
+    client: new
+    theme: S1
+    searches:
+    - devops-cloud
+    status: prefiltered
+    reason: 'include_client_country_codes: TUN not in allowed regions'
+    applied: false
+- id: p074-ai-full-stack-engineer-needed-to
+  job_file: fixtures/pool/p074-ai-full-stack-engineer-needed-to.json
+  metadata:
+    title: AI Full-Stack Engineer Needed to Diagnose and Resolve Duplicate AI Job Processing
+    source: history
+    search: devops-cloud
+    outcome: offered-ignored
+    budget: hourly-100+
+    client: mixed
+    theme: S2
+    searches:
+    - devops-cloud
+    status: offered
+    reason: null
+    applied: false
+- id: p075-full-stack-cross-platform-app-developer
+  job_file: fixtures/pool/p075-full-stack-cross-platform-app-developer.json
+  metadata:
+    title: Full Stack Cross Platform App Developer
+    source: history
+    search: ai-llm-claude
+    outcome: rejected-include_client_country_codes
+    budget: fixed-1000+
+    client: new
+    theme: S6
+    searches:
+    - ai-llm-claude
+    status: prefiltered
+    reason: 'include_client_country_codes: IND not in allowed regions'
+    applied: false
+- id: p076-looking-for-an-experienced-upwork-coach
+  job_file: fixtures/pool/p076-looking-for-an-experienced-upwork-coach.json
+  metadata:
+    title: Looking for an Experienced Upwork Coach to Help Build a Reliable Client Pipeline
+    source: history
+    search: ai-agents-automation
+    outcome: rejected-include_client_country_codes
+    budget: hourly-unstated
+    client: mixed
+    theme: other
+    searches:
+    - ai-agents-automation
+    status: prefiltered
+    reason: 'include_client_country_codes: IND not in allowed regions'
+    applied: false
+- id: p077-claude-code-expert-we-build-together
+  job_file: fixtures/pool/p077-claude-code-expert-we-build-together.json
+  metadata:
+    title: Claude Code Expert - We Build Together Over Zoom
+    source: history
+    search: ai-llm-claude
+    outcome: rejected-min_hourly_rate
+    budget: hourly-<60
+    client: established
+    theme: S5
+    searches:
+    - ai-llm-claude
+    status: prefiltered
+    reason: 'min_hourly_rate: 50 < 70'
+    applied: false
+- id: p078-procall-hub-deployment
+  job_file: fixtures/pool/p078-procall-hub-deployment.json
+  metadata:
+    title: ProCall Hub Deployment
+    source: history
+    search: devops-cloud
+    outcome: offered-ignored
+    budget: fixed-1000+
+    client: new
+    theme: S4
+    searches:
+    - devops-cloud
+    status: offered
+    reason: null
+    applied: false
+- id: p079-ai-product-studio-build-a-custom
+  job_file: fixtures/pool/p079-ai-product-studio-build-a-custom.json
+  metadata:
+    title: 'AI Product Studio: Build a Custom Multi-Agent Runtime and Research Insights Product (Demo
+      to MVP)'
+    source: history
+    search: ai-agents-automation
+    outcome: offered-ignored
+    budget: hourly-100+
+    client: mixed
+    theme: S3
+    searches:
+    - ai-agents-automation
+    - ai-llm-claude
+    status: offered
+    reason: null
+    applied: false
+- id: p080-cybersecurity-and-compliance-consultant
+  job_file: fixtures/pool/p080-cybersecurity-and-compliance-consultant.json
+  metadata:
+    title: Cybersecurity and Compliance Consultant
+    source: history
+    search: devops-cloud
+    outcome: rejected-min_hourly_rate
+    budget: hourly-<60
+    client: established
+    theme: S7
+    searches:
+    - devops-cloud
+    status: prefiltered
+    reason: 'min_hourly_rate: 50 < 70'
+    applied: false
+- id: p081-looking-for-a-landscaper-advisor-to
+  job_file: fixtures/pool/p081-looking-for-a-landscaper-advisor-to.json
+  metadata:
+    title: Looking for a Landscaper Advisor to help with the development of my project.
+    source: history
+    search: ai-llm-claude
+    outcome: rejected-include_client_country_codes
+    budget: hourly-60-99
+    client: new
+    theme: S1
+    searches:
+    - ai-llm-claude
+    status: prefiltered
+    reason: 'include_client_country_codes: EGY not in allowed regions'
+    applied: false
+- id: p082-ai-workflow-automation-specialist-data-extraction
+  job_file: fixtures/pool/p082-ai-workflow-automation-specialist-data-extraction.json
+  metadata:
+    title: 'AI & Workflow Automation Specialist: Data Extraction, Automated PDF Schedules & WhatsApp Query
+      Bot'
+    source: history
+    search: ai-agents-automation
+    outcome: rejected-include_client_country_codes
+    budget: hourly-unstated
+    client: mixed
+    theme: S2
+    searches:
+    - ai-agents-automation
+    - ai-llm-claude
+    status: prefiltered
+    reason: 'include_client_country_codes: EGY not in allowed regions'
+    applied: false
+- id: p083-revcontent-automated-widget-optimization-script-python
+  job_file: fixtures/pool/p083-revcontent-automated-widget-optimization-script-python.json
+  metadata:
+    title: RevContent Automated Widget Optimization Script (Python, API)
+    source: history
+    search: ai-llm-claude
+    outcome: rejected-min_hourly_rate
+    budget: hourly-60-99
+    client: established
+    theme: other
+    searches:
+    - ai-llm-claude
+    - devops-cloud
+    status: prefiltered
+    reason: 'min_hourly_rate: 60 < 70'
+    applied: false
+- id: p084-aws-website-developer-environmental-climate
+  job_file: fixtures/pool/p084-aws-website-developer-environmental-climate.json
+  metadata:
+    title: AWS Website Developer - Environmental & Climate
+    source: history
+    search: devops-cloud
+    outcome: offered-ignored
+    budget: fixed-1000+
+    client: new
+    theme: S6
+    searches:
+    - devops-cloud
+    status: offered
+    reason: null
+    applied: false
+- id: p085-ai-engineer-rag-azure-ai-foundry
+  job_file: fixtures/pool/p085-ai-engineer-rag-azure-ai-foundry.json
+  metadata:
+    title: AI Engineer (RAG, Azure AI Foundry, lokale LLMs), remote, deutschsprachig bevorzugt
+    source: history
+    search: ai-agents-automation
+    outcome: offered-ignored
+    budget: hourly-100+
+    client: established
+    theme: S3
+    searches:
+    - ai-agents-automation
+    - ai-llm-claude
+    - devops-cloud
+    status: offered
+    reason: null
+    applied: false
+- id: p086-technical-marketing-va-seo-meta-ads
+  job_file: fixtures/pool/p086-technical-marketing-va-seo-meta-ads.json
+  metadata:
+    title: 'Technical Marketing VA: SEO, Meta Ads, and Claude Code'
+    source: history
+    search: ai-llm-claude
+    outcome: rejected-min_hourly_rate
+    budget: hourly-<60
+    client: mixed
+    theme: S5
+    searches:
+    - ai-llm-claude
+    status: prefiltered
+    reason: 'min_hourly_rate: 15 < 70'
+    applied: false
+- id: p087-austin-event-coordinator-needed-november-17
+  job_file: fixtures/pool/p087-austin-event-coordinator-needed-november-17.json
+  metadata:
+    title: Austin Event Coordinator Needed – November 17 Event Production & On-Site Management
+    source: history
+    search: ai-llm-claude
+    outcome: rejected-min_hourly_rate
+    budget: hourly-60-99
+    client: established
+    theme: S4
+    searches:
+    - ai-llm-claude
+    status: prefiltered
+    reason: 'min_hourly_rate: 60 < 70'
+    applied: false
+- id: p088-seo-aieo-geo-specialist-for-b2b
+  job_file: fixtures/pool/p088-seo-aieo-geo-specialist-for-b2b.json
+  metadata:
+    title: SEO & AIEO/GEO Specialist for B2B Cybersecurity Company
+    source: history
+    search: ai-agents-automation
+    outcome: offered-ignored
+    budget: fixed-1000+
+    client: new
+    theme: S7
+    searches:
+    - ai-agents-automation
+    status: offered
+    reason: null
+    applied: false
+- id: p089-odoo-implementation-request
+  job_file: fixtures/pool/p089-odoo-implementation-request.json
+  metadata:
+    title: Odoo Implementation Request
+    source: history
+    search: devops-cloud
+    outcome: rejected-include_client_country_codes
+    budget: hourly-unstated
+    client: new
+    theme: other
+    searches:
+    - devops-cloud
+    status: prefiltered
+    reason: 'include_client_country_codes: TTO not in allowed regions'
+    applied: false
+- id: p090-senior-ai-data-architecture-consultant
+  job_file: fixtures/pool/p090-senior-ai-data-architecture-consultant.json
+  metadata:
+    title: Senior AI & Data Architecture Consultant
+    source: history
+    search: ai-agents-automation
+    outcome: offered-ignored
+    budget: hourly-100+
+    client: mixed
+    theme: S1
+    searches:
+    - ai-agents-automation
+    - ai-llm-claude
+    - devops-cloud
+    status: offered
+    reason: null
+    applied: false
+- id: p091-looking-for-a-developer-slot-booking
+  job_file: fixtures/pool/p091-looking-for-a-developer-slot-booking.json
+  metadata:
+    title: Looking for a Developer – Slot Booking Automation
+    source: history
+    search: devops-cloud
+    outcome: rejected-include_client_country_codes
+    budget: hourly-unstated
+    client: new
+    theme: S2
+    searches:
+    - devops-cloud
+    status: prefiltered
+    reason: 'include_client_country_codes: IND not in allowed regions'
+    applied: false
+- id: p092-crm-migration-specialist-salesforce-cloud-only
+  job_file: fixtures/pool/p092-crm-migration-specialist-salesforce-cloud-only.json
+  metadata:
+    title: CRM Migration Specialist (Salesforce Cloud) -- Only Individual Freelancer
+    source: history
+    search: devops-cloud
+    outcome: rejected-min_hourly_rate
+    budget: hourly-<60
+    client: mixed
+    theme: S6
+    searches:
+    - devops-cloud
+    status: prefiltered
+    reason: 'min_hourly_rate: 25 < 70'
+    applied: false
+- id: p093-ai-native-python-developer-claude-mcp
+  job_file: fixtures/pool/p093-ai-native-python-developer-claude-mcp.json
+  metadata:
+    title: 'AI-native Python developer: Claude, MCP, ecommerce data (ongoing)'
+    source: history
+    search: ai-llm-claude
+    outcome: rejected-min_hourly_rate
+    budget: hourly-60-99
+    client: established
+    theme: S3
+    searches:
+    - ai-llm-claude
+    - devops-cloud
+    - ai-agents-automation
+    status: prefiltered
+    reason: 'min_hourly_rate: 60 < 70'
+    applied: false
+- id: p094-geo-linkbuilding-project-cybersecurity
+  job_file: fixtures/pool/p094-geo-linkbuilding-project-cybersecurity.json
+  metadata:
+    title: GEO Linkbuilding Project - Cybersecurity
+    source: history
+    search: ai-llm-claude
+    outcome: offered-ignored
+    budget: fixed-1000+
+    client: established
+    theme: S7
+    searches:
+    - ai-llm-claude
+    status: offered
+    reason: null
+    applied: false
+- id: p095-build-a-semi-autonomous-ai-sales
+  job_file: fixtures/pool/p095-build-a-semi-autonomous-ai-sales.json
+  metadata:
+    title: Build a semi-autonomous AI sales agent with Claude Code
+    source: history
+    search: ai-agents-automation
+    outcome: rejected-min_hourly_rate
+    budget: hourly-<60
+    client: mixed
+    theme: S5
+    searches:
+    - ai-agents-automation
+    - ai-llm-claude
+    status: prefiltered
+    reason: 'min_hourly_rate: 35 < 70'
+    applied: false
+- id: p096-evaluate-an-existing-web-application
+  job_file: fixtures/pool/p096-evaluate-an-existing-web-application.json
+  metadata:
+    title: Evaluate an existing web application
+    source: history
+    search: ai-agents-automation
+    outcome: offered-ignored
+    budget: hourly-unstated
+    client: new
+    theme: S4
+    searches:
+    - ai-agents-automation
+    - ai-llm-claude
+    status: offered
+    reason: null
+    applied: false
+- id: p097-claude-subscription-gateway-engineer-existing-solution
+  job_file: fixtures/pool/p097-claude-subscription-gateway-engineer-existing-solution.json
+  metadata:
+    title: Claude Subscription Gateway Engineer — Existing Solution Required
+    source: history
+    search: ai-agents-automation
+    outcome: rejected-include_client_country_codes
+    budget: fixed-1000+
+    client: established
+    theme: other
+    searches:
+    - ai-agents-automation
+    - devops-cloud
+    status: prefiltered
+    reason: 'include_client_country_codes: MYS not in allowed regions'
+    applied: false
+- id: p098-senior-software-engineer-technical-consultant-role
+  job_file: fixtures/pool/p098-senior-software-engineer-technical-consultant-role.json
+  metadata:
+    title: Senior Software Engineer - Technical Consultant Role
+    source: history
+    search: devops-cloud
+    outcome: offered-ignored
+    budget: hourly-100+
+    client: new
+    theme: S1
+    searches:
+    - devops-cloud
+    status: offered
+    reason: null
+    applied: false
+- id: p099-ux-ui-designer-for-macos-personal
+  job_file: fixtures/pool/p099-ux-ui-designer-for-macos-personal.json
+  metadata:
+    title: UX/UI Designer for macOS Personal AI Agent
+    source: history
+    search: ai-agents-automation
+    outcome: rejected-include_client_country_codes
+    budget: hourly-60-99
+    client: new
+    theme: S2
+    searches:
+    - ai-agents-automation
+    status: prefiltered
+    reason: 'include_client_country_codes: MAR not in allowed regions'
+    applied: false
+- id: p100-digital-marketing-creative-production-specialist
+  job_file: fixtures/pool/p100-digital-marketing-creative-production-specialist.json
+  metadata:
+    title: Digital Marketing & Creative Production Specialist
+    source: history
+    search: ai-llm-claude
+    outcome: rejected-min_hourly_rate
+    budget: hourly-<60
+    client: mixed
+    theme: S4
+    searches:
+    - ai-llm-claude
+    status: prefiltered
+    reason: 'min_hourly_rate: 25 < 70'
+    applied: false

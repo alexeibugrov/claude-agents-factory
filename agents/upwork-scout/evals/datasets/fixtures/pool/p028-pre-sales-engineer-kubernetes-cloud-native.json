@@ -1,0 +1,115 @@
+{
+  "url": "https://www.upwork.com/jobs/~022115029472776158917",
+  "jobId": "2115029472776158917",
+  "title": "Pre-sales Engineer, Kubernetes & Cloud Native (OpenShift / PaaS) | Egypt, Algeria, Kenya or Nigeria",
+  "skills": [
+    "Linux",
+    "Kubernetes",
+    "OpenShift",
+    "Docker",
+    "Cloud Computing",
+    "DevOps",
+    "Solution Architecture",
+    "Technical Writing",
+    "Customer Support"
+  ],
+  "source": "upwork.com",
+  "jobType": "FIXED",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022115029472776158917",
+  "salaryMax": 3000,
+  "salaryMin": 3000,
+  "scrapedAt": "2026-10-27T14:04:41.868Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-27T10:34:56.764Z",
+  "lastSeenAt": "2026-10-27T14:04:41.868Z",
+  "repostOfId": null,
+  "salaryType": "FIXED",
+  "contentHash": "fb518d05325e2f0ef102ba9cb03161cf2bf4fdfd796174bd7c7eb6009d17fcf3",
+  "description": "We are recruiting a Pre-sales Engineer for a cloud native and container platform vendor. You will be the technical voice in front of customers, helping them evaluate, trial and adopt Kubernetes and container platform solutions.\n\nWHAT YOU WILL DO\n• Guide customers on-site through product trials and training, and help them solve technical problems\n• Act as the technical bridge between customers and the company, and maintain strong customer relationships\n• Work with the sales team to identify business opportunities and provide pre-sales technical solutions\n• Prepare project proposals, bids, test reports, implementation plans and other technical documents\n• Collect customer and market needs and pass accurate, timely feedback to product and R&D\n• Take part in marketing activities and keynote talks\n• Hold technical exchanges and cooperate with partners\n\nREQUIREMENTS\n• Bachelor's degree in Computer Science, Computer Engineering or a related field\n• Hands-on experience with Kubernetes and container platforms\n• OpenShift (OCP) or other PaaS experience is required\n• Experience across infrastructure, networking, storage, monitoring, logging and automation\n• Background in pre-sales, R&D, or operations and maintenance of medium-sized projects\n• Excellent communication: able to explain technical topics to both technical and non-technical audiences\n• Strong problem-solving and analytical skills; able to work independently and in a team\n• Familiarity with mainstream cloud computing products is a plus\n\nIf you are passionate about cloud native technologies, DevOps practices, Kubernetes and container platforms, we would like to hear from you.",
+  "firstSeenAt": "2026-10-27T14:04:41.868Z",
+  "publishTime": "2026-10-27T13:36:19.319Z",
+  "budgetAmount": 3000,
+  "clientRating": 0,
+  "clientCountry": "Kenya",
+  "enterpriseJob": false,
+  "personsToHire": 1,
+  "budgetCurrency": "USD",
+  "customJobScore": 0,
+  "engagementType": null,
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "1031626754568470528",
+      "name": "Linux",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626753024966656",
+      "name": "Kubernetes",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626764848709632",
+      "name": "OpenShift",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626732393185280",
+      "name": "Docker",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626724986044416",
+      "name": "Cloud Computing",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626731499798528",
+      "name": "DevOps",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626781638508544",
+      "name": "Solution Architecture",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626785442742272",
+      "name": "Technical Writing",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626729113239552",
+      "name": "Customer Support",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "IntermediateLevel",
+  "hourlyBudgetMax": null,
+  "hourlyBudgetMin": null,
+  "totalApplicants": 0,
+  "clientTotalSpent": 0,
+  "repostDetectedAt": null,
+  "clientCountryCode": "KEN",
+  "clientReviewCount": 0,
+  "sourcingTimestamp": null,
+  "engagementDuration": "More than 6 months",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "We are recruiting a Pre-sales Engineer for a cloud native and container platform vendor. You will be the technical voice in front of customers, helping them evaluate, trial and adopt Kubernetes and container platform solutions.\n\nWHAT YOU WILL DO\n• Guide customers on-site through product trials and training, and help them solve technical problems\n• Act as the technical bridge between customers and the company, and maintain strong customer relationships\n• Work with the sales team to identify business opportunities and provide pre-sales technical solutions\n• Prepare project proposals, bids, test reports, implementation plans and other technical documents\n• Collect customer and market needs and pass accurate, timely feedback to product and R&D\n• Take part in marketing activities and keynote talks\n• Hold technical exchanges and cooperate with partners\n\nREQUIREMENTS\n• Bachelor's degree in Computer Science, Computer Engineering or a related field\n• Hands-on experience with Kubernetes and container platforms\n• OpenShift (OCP) or other PaaS experience is required\n• Experience across infrastructure, networking, storage, monitoring, logging and automation\n• Background in pre-sales, R&D, or operations and maintenance of medium-sized projects\n• Excellent communication: able to explain technical topics to both technical and non-technical audiences\n• Strong problem-solving and analytical skills; able to work independently and in a team\n• Familiarity with mainstream cloud computing products is a plus\n\nIf you are passionate about cloud native technologies, DevOps practices, Kubernetes and container platforms, we would like to hear from you.",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": null,
+  "engagementDurationWeeks": 52,
+  "clientHasFinancialPrivacy": false
+}

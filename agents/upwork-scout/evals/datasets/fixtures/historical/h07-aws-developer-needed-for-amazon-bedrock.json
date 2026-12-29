@@ -1,0 +1,94 @@
+{
+  "url": "https://www.upwork.com/jobs/~022114703447777846379",
+  "jobId": "2114703447777846379",
+  "title": "AWS Developer Needed for Amazon Bedrock Integration",
+  "skills": [
+    "Amazon Web Services",
+    "Amazon API Gateway",
+    "Amazon EC2",
+    "AWS Development",
+    "AWS CodeBuild",
+    "AWS Application"
+  ],
+  "source": "upwork.com",
+  "jobType": "HOURLY",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022114703447777846379",
+  "salaryMax": 55,
+  "salaryMin": 12,
+  "scrapedAt": "2026-10-26T13:22:53.613Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-26T12:59:26.393Z",
+  "lastSeenAt": "2026-10-26T13:22:53.613Z",
+  "repostOfId": null,
+  "salaryType": "HOURLY",
+  "contentHash": "63a20fb722482cd2bb4d82dfc4d3cadedb5c5900c8a63618e91b2b2ea24fbbc6",
+  "description": "We’re looking for an experienced AWS Developer with hands-on Amazon Bedrock experience to help us improve and maintain our existing cloud environment and AI integrations.\n\nThe project is already underway, so we need someone who can work with the current infrastructure, understand how everything is connected, and identify opportunities to improve performance, reliability, security, and cost efficiency.\n\nWe’re looking for a developer who can combine practical AWS knowledge with experience building and maintaining AI-powered applications.\n\nMain Areas of Work\n\nReview and optimize our existing AWS environment\n\nConfigure and maintain Amazon Bedrock integrations\n\nWork with foundation models and AI inference APIs\n\nBuild and improve backend services connecting applications to Bedrock\n\nConfigure AWS Lambda and API Gateway where appropriate\n\nImprove API response handling, error management, and reliability\n\nReview IAM roles, permissions, and security policies\n\nMonitor application logs, API usage, and infrastructure performance\n\nOptimize inference costs and resource utilization\n\nTroubleshoot integration issues and deployment errors\n\nImprove request processing, latency, and scalability\n\nConnect Bedrock with existing APIs, databases, and application workflows\n\nReview the current architecture and recommend practical improvements\n\nDocument configurations and important technical decisions\n\nWhat We’re Looking For\n\nWe need someone with solid experience in AWS, Amazon Bedrock, REST APIs, and backend development.\n\nExperience with Python or Node.js, AWS Lambda, API Gateway, IAM, CloudWatch, and production AI integrations would be a strong advantage.\n\nYou should be comfortable working independently, investigating technical issues, and proposing solutions without needing detailed instructions for every task.\n\nWe value developers who understand how to build reliable AI integrations, manage cloud resources responsibly, and keep sensitive credentials and application data secure.\n\nProject Objective\n\nOur goal is to maintain a secure, reliable, and cost-effective AWS environment with properly integrated AI capabilities.\n\nWe want someone who can assess the existing setup, resolve current limitations, and help us build a more stable foundation for future development.\n\nIf you have practical experience with Amazon Bedrock and enjoy improving existing cloud infrastructure, we’d be happy to discuss the project and potential long-term collaboration.",
+  "firstSeenAt": "2026-10-26T13:22:53.613Z",
+  "publishTime": "2026-10-26T12:59:29.548Z",
+  "budgetAmount": null,
+  "clientRating": 0,
+  "clientCountry": "France",
+  "enterpriseJob": false,
+  "personsToHire": 1,
+  "budgetCurrency": null,
+  "customJobScore": 0,
+  "engagementType": "PART_TIME",
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "996364628012691471",
+      "name": "Amazon Web Services",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1192876958690066432",
+      "name": "Amazon API Gateway",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626711912398848",
+      "name": "Amazon EC2",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1623716864006164480",
+      "name": "AWS Development",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1606277149808123904",
+      "name": "AWS CodeBuild",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626718187077632",
+      "name": "AWS Application",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "IntermediateLevel",
+  "hourlyBudgetMax": 55,
+  "hourlyBudgetMin": 12,
+  "totalApplicants": 27,
+  "clientTotalSpent": 0,
+  "repostDetectedAt": null,
+  "clientCountryCode": "FRA",
+  "clientReviewCount": 0,
+  "sourcingTimestamp": null,
+  "engagementDuration": "1 to 3 months",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "We’re looking for an experienced AWS Developer with hands-on Amazon Bedrock experience to help us improve and maintain our existing cloud environment and AI integrations.\n\nThe project is already underway, so we need someone who can work with the current infrastructure, understand how everything is connected, and identify opportunities to improve performance, reliability, security, and cost efficiency.\n\nWe’re looking for a developer who can combine practical AWS knowledge with experience building and maintaining AI-powered applications.\n\nMain Areas of Work\n\nReview and optimize our existing AWS environment\n\nConfigure and maintain Amazon Bedrock integrations\n\nWork with foundation models and AI inference APIs\n\nBuild and improve backend services connecting applications to Bedrock\n\nConfigure AWS Lambda and API Gateway where appropriate\n\nImprove API response handling, error management, and reliability\n\nReview IAM roles, permissions, and security policies\n\nMonitor application logs, API usage, and infrastructure performance\n\nOptimize inference costs and resource utilization\n\nTroubleshoot integration issues and deployment errors\n\nImprove request processing, latency, and scalability\n\nConnect Bedrock with existing APIs, databases, and application workflows\n\nReview the current architecture and recommend practical improvements\n\nDocument configurations and important technical decisions\n\nWhat We’re Looking For\n\nWe need someone with solid experience in AWS, Amazon Bedrock, REST APIs, and backend development.\n\nExperience with Python or Node.js, AWS Lambda, API Gateway, IAM, CloudWatch, and production AI integrations would be a strong advantage.\n\nYou should be comfortable working independently, investigating technical issues, and proposing solutions without needing detailed instructions for every task.\n\nWe value developers who understand how to build reliable AI integrations, manage cloud resources responsibly, and keep sensitive credentials and application data secure.\n\nProject Objective\n\nOur goal is to maintain a secure, reliable, and cost-effective AWS environment with properly integrated AI capabilities.\n\nWe want someone who can assess the existing setup, resolve current limitations, and help us build a more stable foundation for future development.\n\nIf you have practical experience with Amazon Bedrock and enjoy improving existing cloud infrastructure, we’d be happy to discuss the project and potential long-term collaboration.",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": null,
+  "engagementDurationWeeks": 9,
+  "clientHasFinancialPrivacy": false
+}

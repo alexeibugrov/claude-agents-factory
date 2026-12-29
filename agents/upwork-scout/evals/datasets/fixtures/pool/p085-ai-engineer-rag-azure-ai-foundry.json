@@ -1,0 +1,101 @@
+{
+  "url": "https://www.upwork.com/jobs/~022115514329547944699",
+  "jobId": "2115514329547944699",
+  "title": "AI Engineer (RAG, Azure AI Foundry, lokale LLMs), remote, deutschsprachig bevorzugt",
+  "skills": [
+    "AI Agent Development",
+    "AI Architecture",
+    "Microsoft Foundry",
+    "Microsoft Azure",
+    "Artificial Intelligence",
+    "Python",
+    "LLM Tooling"
+  ],
+  "source": "upwork.com",
+  "jobType": "HOURLY",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022115514329547944699",
+  "salaryMax": 115,
+  "salaryMin": 105,
+  "scrapedAt": "2026-10-28T19:02:51.966Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-28T18:41:35.609Z",
+  "lastSeenAt": "2026-10-28T19:02:51.966Z",
+  "repostOfId": null,
+  "salaryType": "HOURLY",
+  "contentHash": "00d0b2c57cad8e2d0049b0d3ba30972eecc9354ffcdf48e696e1dbf85590e549",
+  "description": "ENGLISH VERSION BELOW:\nWir sind eine Data- und KI-Beratung aus Nürnberg und suchen einen freiberuflichen AI Engineer für projektbezogene Einsätze im deutschen Mittelstand.\n\nAufgaben\n\nRAG-Lösungen in Azure AI Foundry auf Basis bestehender Fabric-Datenplattformen\nLokale KI-Umgebungen mit Open-Source-Modellen für Dokumente aus SharePoint/OneDrive\nEnge Abstimmung mit unserem Data Engineering zu Datenaufbereitung und Berechtigungen\n\nDas bringst du mit\n\nMindestens ein RAG-System, das du selbst produktiv gebracht hast\nErfahrung mit Azure AI Foundry und/oder lokalen Modellen (z. B. Ollama, vLLM)\nGespür für Datenschutz und Berechtigungen bei sensiblen Dokumenten\nDeutsch fließend (bevorzugt) oder sehr gutes Englisch\nAntwort innerhalb von 24 Stunden und verbindlich zugesagte Tage\n\nRahmen: remote, nach Bedarf, NDA erforderlich.\n\nBitte beschreib in deiner Bewerbung kurz ein RAG-Projekt von dir: welche Datenquellen, welches Modell, wie du die Qualität der Antworten geprüft hast. Und nenn deinen Tagessatz.\n\nENGLISH: \nWe are a data and AI consultancy based in Nuremberg and are looking for a freelance AI Engineer for project-based assignments in the German SME sector.\n\nResponsibilities\n\nDeveloping RAG solutions in Azure AI Foundry based on existing Fabric data platforms\nDeveloping local AI environments with open-source models for documents from SharePoint/OneDrive\nClose collaboration with our Data Engineering team regarding data preparation and permissions\n\nWhat you bring to the table\n\nAt least one RAG system that you have successfully deployed\nExperience with Azure AI Foundry and/or local models (e.g., Ollama, vLLM)\nAwareness of data protection and permissions for sensitive documents\nFluent German (preferred) or very good English\nResponse within 24 hours and a firm commitment to specific days\n\nWork arrangements: remote, on-demand, NDA required\n\nPlease briefly describe one of your RAG projects in your application: which data sources, which model, and how you verified the quality of the responses. Please also state your daily rate.",
+  "firstSeenAt": "2026-10-28T19:02:51.966Z",
+  "publishTime": "2026-10-28T18:41:48.749Z",
+  "budgetAmount": null,
+  "clientRating": 5,
+  "clientCountry": "Germany",
+  "enterpriseJob": false,
+  "personsToHire": 1,
+  "budgetCurrency": null,
+  "customJobScore": 4.5,
+  "engagementType": "AS_NEEDED",
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "1691099314245873665",
+      "name": "AI Agent Development",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "2098024662051311616",
+      "name": "AI Architecture",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "2098024788647989248",
+      "name": "Microsoft Foundry",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626795962056704",
+      "name": "Microsoft Azure",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626716094119936",
+      "name": "Artificial Intelligence",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "996364628025274386",
+      "name": "Python",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "2098024693726695424",
+      "name": "LLM Tooling",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "ExpertLevel",
+  "hourlyBudgetMax": 115,
+  "hourlyBudgetMin": 105,
+  "totalApplicants": 30,
+  "clientTotalSpent": 50662.96,
+  "repostDetectedAt": null,
+  "clientCountryCode": "DEU",
+  "clientReviewCount": 25,
+  "sourcingTimestamp": null,
+  "engagementDuration": "1 to 3 months",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "ENGLISH VERSION BELOW:\nWir sind eine Data- und KI-Beratung aus Nürnberg und suchen einen freiberuflichen AI Engineer für projektbezogene Einsätze im deutschen Mittelstand.\n\nAufgaben\n\nRAG-Lösungen in Azure AI Foundry auf Basis bestehender Fabric-Datenplattformen\nLokale KI-Umgebungen mit Open-Source-Modellen für Dokumente aus SharePoint/OneDrive\nEnge Abstimmung mit unserem Data Engineering zu Datenaufbereitung und Berechtigungen\n\nDas bringst du mit\n\nMindestens ein RAG-System, das du selbst produktiv gebracht hast\nErfahrung mit Azure AI Foundry und/oder lokalen Modellen (z. B. Ollama, vLLM)\nGespür für Datenschutz und Berechtigungen bei sensiblen Dokumenten\nDeutsch fließend (bevorzugt) oder sehr gutes Englisch\nAntwort innerhalb von 24 Stunden und verbindlich zugesagte Tage\n\nRahmen: remote, nach Bedarf, NDA erforderlich.\n\nBitte beschreib in deiner Bewerbung kurz ein RAG-Projekt von dir: welche Datenquellen, welches Modell, wie du die Qualität der Antworten geprüft hast. Und nenn deinen Tagessatz.\n\nENGLISH: \nWe are a data and AI consultancy based in Nuremberg and are looking for a freelance AI Engineer for project-based assignments in the German SME sector.\n\nResponsibilities\n\nDeveloping RAG solutions in Azure AI Foundry based on existing Fabric data platforms\nDeveloping local AI environments with open-source models for documents from SharePoint/OneDrive\nClose collaboration with our Data Engineering team regarding data preparation and permissions\n\nWhat you bring to the table\n\nAt least one RAG system that you have successfully deployed\nExperience with Azure AI Foundry and/or local models (e.g., Ollama, vLLM)\nAwareness of data protection and permissions for sensitive documents\nFluent German (preferred) or very good English\nResponse within 24 hours and a firm commitment to specific days\n\nWork arrangements: remote, on-demand, NDA required\n\nPlease briefly describe one of your RAG projects in your application: which data sources, which model, and how you verified the quality of the responses. Please also state your daily rate.",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": true,
+  "engagementDurationWeeks": 9,
+  "clientHasFinancialPrivacy": false
+}

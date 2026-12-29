@@ -1,0 +1,87 @@
+{
+  "url": "https://www.upwork.com/jobs/~022113723693675291755",
+  "jobId": "2113723693675291755",
+  "title": "SQL Server / Azure Consultant --- Build Customer Controlled Backup & Reporting Environment",
+  "skills": [
+    "SQL",
+    "Microsoft Azure",
+    "Microsoft Azure SQL Database",
+    "SQL Server Integration Services",
+    "Microsoft SQL Server"
+  ],
+  "source": "upwork.com",
+  "jobType": "HOURLY",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022113723693675291755",
+  "salaryMax": null,
+  "salaryMin": null,
+  "scrapedAt": "2026-10-23T22:04:18.168Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-23T20:06:14.655Z",
+  "lastSeenAt": "2026-10-23T22:04:18.168Z",
+  "repostOfId": null,
+  "salaryType": "HOURLY",
+  "contentHash": "c193bbe5053496a93983b151fee767a193d8991f12c417275a1a5b5eb49d50bb",
+  "description": "We are looking for an experienced SQL Server consultant to design and implement a customer-controlled database backup and reporting environment.\n\nOur primary software vendor can provide recurring Microsoft SQL Server database backups. We need someone to architect, implement, and document a secure solution that receives those backups, restores them automatically, and maintains a read-only reporting database.\n\nThe primary goal is business continuity and disaster recovery. A secondary goal is to create a reporting environment that can support Power BI, internal dashboards, AI, and future analytics without impacting production systems.\n\nResponsibilities\nReview our existing environment and vendor capabilities.\nRecommend the overall architecture and implementation approach.\nDesign a secure SQL Server environment (Azure preferred, but open to recommendations).\nConfigure SQL Server and restore database backups.\nAutomate recurring database restores.\nConfigure backup retention and disaster recovery procedures.\nImplement appropriate security and access controls.\nDocument the entire solution for future maintenance.\nCoordinate technical discussions with our software vendor as needed.\nExplain technical concepts in clear, non-technical language.\nPreferred Experience\nMicrosoft SQL Server Administration\nSQL Server Backup & Restore\nSQL Server Agent\nWindows Server\nMicrosoft Azure\nAzure Virtual Machines\nAzure Storage\nBackup Automation\nDisaster Recovery Planning\nPower BI\nDatabase Performance Tuning\nETL / Data Warehousing\nCurrent State\n\nOur software vendor has confirmed:\n\nRecurring SQL Server database backups are technically possible.\nDatabase backups can be delivered to a customer-controlled environment.\nAdditional implementation will be required to automate the process.\nFiles and attachments are stored separately from the SQL database and may require a separate solution.\n\nWe are looking for someone to evaluate the available options and recommend the most practical long-term architecture.\n\nDeliverables\n\nThe completed project should include:\n\nRecommended architecture and implementation plan.\nSecure SQL Server environment.\nAutomated process for receiving and restoring recurring database backups.\nRead-only reporting database.\nBackup retention strategy.\nDisaster recovery documentation.\nComplete technical documentation.\nKnowledge transfer session at project completion.\nFuture Opportunities\n\nIf the initial project is successful, additional work may include:\n\nBuilding Power BI dashboards.\nDatabase optimization.\nData warehouse design.\nAPI integrations.\nAutomation and reporting projects.\nProposal Requirements\n\nPlease include:\n\nSimilar SQL Server backup or disaster recovery projects you have completed.\nYour recommended architecture and why.\nWhether you recommend Azure, AWS, or another platform.\nEstimated timeline.\nAny assumptions or concerns you have based on this project description.\n\nWe are looking for someone who can take ownership of the project, communicate clearly, and deliver a maintainable, well-documented solution rather than simply completing isolated technical tasks.",
+  "firstSeenAt": "2026-10-23T22:04:18.168Z",
+  "publishTime": "2026-10-23T20:06:19.273Z",
+  "budgetAmount": null,
+  "clientRating": 4.93,
+  "clientCountry": "United States",
+  "enterpriseJob": false,
+  "personsToHire": 1,
+  "budgetCurrency": null,
+  "customJobScore": 4.73,
+  "engagementType": "PART_TIME",
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "1031626782364123136",
+      "name": "SQL",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626795962056704",
+      "name": "Microsoft Azure",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626782389288960",
+      "name": "Microsoft Azure SQL Database",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626782544478208",
+      "name": "SQL Server Integration Services",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "996364627995914246",
+      "name": "Microsoft SQL Server",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "IntermediateLevel",
+  "hourlyBudgetMax": null,
+  "hourlyBudgetMin": null,
+  "totalApplicants": 30,
+  "clientTotalSpent": 511696.83,
+  "repostDetectedAt": null,
+  "clientCountryCode": "USA",
+  "clientReviewCount": 76,
+  "sourcingTimestamp": null,
+  "engagementDuration": "1 to 3 months",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "We are looking for an experienced SQL Server consultant to design and implement a customer-controlled database backup and reporting environment.\n\nOur primary software vendor can provide recurring Microsoft SQL Server database backups. We need someone to architect, implement, and document a secure solution that receives those backups, restores them automatically, and maintains a read-only reporting database.\n\nThe primary goal is business continuity and disaster recovery. A secondary goal is to create a reporting environment that can support Power BI, internal dashboards, AI, and future analytics without impacting production systems.\n\nResponsibilities\nReview our existing environment and vendor capabilities.\nRecommend the overall architecture and implementation approach.\nDesign a secure SQL Server environment (Azure preferred, but open to recommendations).\nConfigure SQL Server and restore database backups.\nAutomate recurring database restores.\nConfigure backup retention and disaster recovery procedures.\nImplement appropriate security and access controls.\nDocument the entire solution for future maintenance.\nCoordinate technical discussions with our software vendor as needed.\nExplain technical concepts in clear, non-technical language.\nPreferred Experience\nMicrosoft SQL Server Administration\nSQL Server Backup & Restore\nSQL Server Agent\nWindows Server\nMicrosoft Azure\nAzure Virtual Machines\nAzure Storage\nBackup Automation\nDisaster Recovery Planning\nPower BI\nDatabase Performance Tuning\nETL / Data Warehousing\nCurrent State\n\nOur software vendor has confirmed:\n\nRecurring SQL Server database backups are technically possible.\nDatabase backups can be delivered to a customer-controlled environment.\nAdditional implementation will be required to automate the process.\nFiles and attachments are stored separately from the SQL database and may require a separate solution.\n\nWe are looking for someone to evaluate the available options and recommend the most practical long-term architecture.\n\nDeliverables\n\nThe completed project should include:\n\nRecommended architecture and implementation plan.\nSecure SQL Server environment.\nAutomated process for receiving and restoring recurring database backups.\nRead-only reporting database.\nBackup retention strategy.\nDisaster recovery documentation.\nComplete technical documentation.\nKnowledge transfer session at project completion.\nFuture Opportunities\n\nIf the initial project is successful, additional work may include:\n\nBuilding Power BI dashboards.\nDatabase optimization.\nData warehouse design.\nAPI integrations.\nAutomation and reporting projects.\nProposal Requirements\n\nPlease include:\n\nSimilar SQL Server backup or disaster recovery projects you have completed.\nYour recommended architecture and why.\nWhether you recommend Azure, AWS, or another platform.\nEstimated timeline.\nAny assumptions or concerns you have based on this project description.\n\nWe are looking for someone who can take ownership of the project, communicate clearly, and deliver a maintainable, well-documented solution rather than simply completing isolated technical tasks.",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": true,
+  "engagementDurationWeeks": 9,
+  "clientHasFinancialPrivacy": false
+}

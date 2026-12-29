@@ -1,0 +1,73 @@
+{
+  "url": "https://www.upwork.com/jobs/~022115388556190321435",
+  "jobId": "2115388556190321435",
+  "title": "German-Speaking Product Generalist: UX + AI Coding Agents, Not a Classic Full-Stack Role",
+  "skills": [
+    "UX & UI",
+    "Vercel AI SDK",
+    "Claude Code"
+  ],
+  "source": "upwork.com",
+  "jobType": "HOURLY",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022115388556190321435",
+  "salaryMax": 80,
+  "salaryMin": 40,
+  "scrapedAt": "2026-10-28T12:02:02.158Z",
+  "changeType": "UPDATED",
+  "createTime": "2026-10-28T10:21:48.769Z",
+  "lastSeenAt": "2026-10-28T12:02:02.158Z",
+  "repostOfId": null,
+  "salaryType": "HOURLY",
+  "contentHash": "6eac2364b61ba354d8aa93fae5c969a22dc5e1cc8be35d35a5d3296c3fc9dbb5",
+  "description": "About us\nWe’re running an AI innovation platform for food and beverage brands. It researches a brand and its market, spots trends, generates new product concepts with packshots and validates them with a range of testing methods to find the winners. Everything runs on a visual, durable AI workflow builder that agents can operate end to end.\n\nWho we’re looking for\nA communicative generalist with a strong sense for UX, who builds with AI coding agents and always starts from the client’s needs. This is not a classic full-stack developer role. We care more about how well you understand users, communicate and turn ideas into great product experiences than about deep engineering expertise. You do need to understand the product, the user and the tech well enough to plan a feature, ship it on your own with coding agents and suggest what we should build next.\n\nWhat you’ll do\n\nPlan and ship features end to end, mostly by directing coding agents\nPut yourself in the client’s shoes and turn their needs into clear features and good UX\nJoin client and team calls in German\nQuickly learn the food & beverage and consumer goods domain\nBring new ideas for where the product should go next\n\nMust-haves\n\nFluent German. You’ll regularly join calls held in German.\nVery good English\nStrong communication skills: you explain ideas clearly and enjoy working with clients\nA good feel for UX and a client-first mindset: you think about the user before the code\nHands-on experience with coding agents like Claude Code and Codex. Tell us how you work with them.\nA generalist profile: you’re comfortable moving between product, UX and tech\nYou learn fast, solve problems creatively and work independently\n\nOur stack (familiarity helps, depth not required):\nNext.js 16, React 19, TypeScript, Tailwind v4, shadcn/ui, React Flow · Vercel AI SDK and AI Gateway (OpenAI, Anthropic, Google) · MCP servers · Vercel Workflow DevKit · Vercel (Blob, Sandbox) · Neon Python, Zyte, Qdrant, RAG",
+  "firstSeenAt": "2026-10-28T10:32:19.194Z",
+  "publishTime": "2026-10-28T10:25:15.119Z",
+  "budgetAmount": null,
+  "clientRating": 4.93,
+  "clientCountry": "Germany",
+  "enterpriseJob": false,
+  "personsToHire": 1,
+  "budgetCurrency": null,
+  "customJobScore": 3.43,
+  "engagementType": "FULL_TIME",
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "1110580726997700608",
+      "name": "UX & UI",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "2098024636667383808",
+      "name": "Vercel AI SDK",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "2096951345291300864",
+      "name": "Claude Code",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "IntermediateLevel",
+  "hourlyBudgetMax": 80,
+  "hourlyBudgetMin": 40,
+  "totalApplicants": 9,
+  "clientTotalSpent": 5158.35,
+  "repostDetectedAt": null,
+  "clientCountryCode": "DEU",
+  "clientReviewCount": 4,
+  "sourcingTimestamp": null,
+  "engagementDuration": "More than 6 months",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "About us\nWe’re running an AI innovation platform for food and beverage brands. It researches a brand and its market, spots trends, generates new product concepts with packshots and validates them with a range of testing methods to find the winners. Everything runs on a visual, durable AI workflow builder that agents can operate end to end.\n\nWho we’re looking for\nA communicative generalist with a strong sense for UX, who builds with AI coding agents and always starts from the client’s needs. This is not a classic full-stack developer role. We care more about how well you understand users, communicate and turn ideas into great product experiences than about deep engineering expertise. You do need to understand the product, the user and the tech well enough to plan a feature, ship it on your own with coding agents and suggest what we should build next.\n\nWhat you’ll do\n\nPlan and ship features end to end, mostly by directing coding agents\nPut yourself in the client’s shoes and turn their needs into clear features and good UX\nJoin client and team calls in German\nQuickly learn the food & beverage and consumer goods domain\nBring new ideas for where the product should go next\n\nMust-haves\n\nFluent German. You’ll regularly join calls held in German.\nVery good English\nStrong communication skills: you explain ideas clearly and enjoy working with clients\nA good feel for UX and a client-first mindset: you think about the user before the code\nHands-on experience with coding agents like Claude Code and Codex. Tell us how you work with them.\nA generalist profile: you’re comfortable moving between product, UX and tech\nYou learn fast, solve problems creatively and work independently\n\nOur stack (familiarity helps, depth not required):\nNext.js 16, React 19, TypeScript, Tailwind v4, shadcn/ui, React Flow · Vercel AI SDK and AI Gateway (OpenAI, Anthropic, Google) · MCP servers · Vercel Workflow DevKit · Vercel (Blob, Sandbox) · Neon Python, Zyte, Qdrant, RAG",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": true,
+  "engagementDurationWeeks": 52,
+  "clientHasFinancialPrivacy": false
+}

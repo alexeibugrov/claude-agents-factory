@@ -1,0 +1,94 @@
+{
+  "url": "https://www.upwork.com/jobs/~022115143518804447540",
+  "jobId": "2115143518804447540",
+  "title": "Senior Platform Engineer (Security-Focused)",
+  "skills": [
+    "Kubernetes",
+    "Azure DevOps",
+    "Cloud Security",
+    "CI/CD",
+    "Information Security",
+    "Infrastructure as Code"
+  ],
+  "source": "upwork.com",
+  "jobType": "HOURLY",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022115143518804447540",
+  "salaryMax": 27,
+  "salaryMin": 20,
+  "scrapedAt": "2026-10-27T19:02:49.177Z",
+  "changeType": "UPDATED",
+  "createTime": "2026-10-27T18:08:07.445Z",
+  "lastSeenAt": "2026-10-27T19:02:49.177Z",
+  "repostOfId": null,
+  "salaryType": "HOURLY",
+  "contentHash": "cf56c39d61268776b1466a870129007b767850a4bd300f516039bae6e65be699",
+  "description": "We need a Senior Platform Engineer for a long-term, full-time engagement (ASAP) to cover for a permanent team member. The role is security-focused.\n\nRate: up to €25/hour.\n\nLocation: candidates must be in EU countries, Balkans, CIS, or Ukraine.\n\nMust be able to work on British time zone.\n\nPayment period: 30–40 days.\n\nDetailed requirements are under NDA — we will share them after initial screening.\n\nIMPORTANT: Mandatory video calls are required. It is not possible to work around this. Daily stand-ups on everything are expected.\n\nPlease apply only if you have a Senior Platform Engineer profile (security-focused) and can send today ASAP your profile/CV. CV should be revised/reworked with clear client projects related to Senior Platform Engineering and security-focused work.\n\nPlease attach your revised CV/resume to your proposal (required). The CV must clearly show client projects related to Senior Platform Engineering and security-focused work.\n\nPlease answer in your proposal:\n1. Level of English (B2, C1, C2…)?\n2. Number of years of experience as Senior Platform Engineer?\n3. Location / country?\n4. Citizenship?\n5. Can you work on British time zone? (Yes/No)\n6. Available date to join / start date?\n7. Full-time mission OK? (Yes/No)\n8. Do you have a CV revised with clear client projects related to Senior Platform Engineering and security-focused work?",
+  "firstSeenAt": "2026-10-27T18:33:13.886Z",
+  "publishTime": "2026-10-27T18:09:24.237Z",
+  "budgetAmount": null,
+  "clientRating": 0,
+  "clientCountry": "Lithuania",
+  "enterpriseJob": false,
+  "personsToHire": 1,
+  "budgetCurrency": null,
+  "customJobScore": 1,
+  "engagementType": "FULL_TIME",
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "1031626753024966656",
+      "name": "Kubernetes",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1204836445183918080",
+      "name": "Azure DevOps",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1270387307190665216",
+      "name": "Cloud Security",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1110580518297522176",
+      "name": "CI/CD",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626747945664512",
+      "name": "Information Security",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1192876976884957184",
+      "name": "Infrastructure as Code",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "ExpertLevel",
+  "hourlyBudgetMax": 27,
+  "hourlyBudgetMin": 20,
+  "totalApplicants": 9,
+  "clientTotalSpent": 0,
+  "repostDetectedAt": null,
+  "clientCountryCode": "LTU",
+  "clientReviewCount": 0,
+  "sourcingTimestamp": null,
+  "engagementDuration": "3 to 6 months",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "We need a Senior Platform Engineer for a long-term, full-time engagement (ASAP) to cover for a permanent team member. The role is security-focused.\n\nRate: up to €25/hour.\n\nLocation: candidates must be in EU countries, Balkans, CIS, or Ukraine.\n\nMust be able to work on British time zone.\n\nPayment period: 30–40 days.\n\nDetailed requirements are under NDA — we will share them after initial screening.\n\nIMPORTANT: Mandatory video calls are required. It is not possible to work around this. Daily stand-ups on everything are expected.\n\nPlease apply only if you have a Senior Platform Engineer profile (security-focused) and can send today ASAP your profile/CV. CV should be revised/reworked with clear client projects related to Senior Platform Engineering and security-focused work.\n\nPlease attach your revised CV/resume to your proposal (required). The CV must clearly show client projects related to Senior Platform Engineering and security-focused work.\n\nPlease answer in your proposal:\n1. Level of English (B2, C1, C2…)?\n2. Number of years of experience as Senior Platform Engineer?\n3. Location / country?\n4. Citizenship?\n5. Can you work on British time zone? (Yes/No)\n6. Available date to join / start date?\n7. Full-time mission OK? (Yes/No)\n8. Do you have a CV revised with clear client projects related to Senior Platform Engineering and security-focused work?",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": true,
+  "engagementDurationWeeks": 18,
+  "clientHasFinancialPrivacy": false
+}

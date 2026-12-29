@@ -1,0 +1,122 @@
+{
+  "url": "https://www.upwork.com/jobs/~022115473069505981585",
+  "jobId": "2115473069505981585",
+  "title": "Technical Advisory Consultant / IT & Cybersecurity SME",
+  "skills": [
+    "Information Security",
+    "Vulnerability Assessment",
+    "Tech & IT",
+    "Certified Information Systems Security Professional",
+    "Penetration Testing",
+    "Network Security",
+    "Security Analysis",
+    "Cybersecurity Management",
+    "Cyber Threat Intelligence",
+    "Security Framework"
+  ],
+  "source": "upwork.com",
+  "jobType": "HOURLY",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022115473069505981585",
+  "salaryMax": 125,
+  "salaryMin": 80,
+  "scrapedAt": "2026-10-28T16:02:53.453Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-28T15:57:38.516Z",
+  "lastSeenAt": "2026-10-28T16:02:53.453Z",
+  "repostOfId": null,
+  "salaryType": "HOURLY",
+  "contentHash": "7954c01a15a3dad825f255cad8f7cddc7e7afa06a91c4a91029d24de01e1ac75",
+  "description": "Sabalinks Inc. is seeking an experienced Technical Advisory Consultant / IT & Cybersecurity Subject Matter Expert (SME) to provide senior-level technical advisory support on an ad hoc, as-needed basis. This is not a full-time or part-time staff position. The consultant will be engaged only when Sabalinks requires technical expertise for specific procurement, business development, partnership, proposal, client, or internal technology activities.\nThe ideal consultant combines broad technical knowledge with strong client-facing communication and can translate business, procurement, and contractual requirements into practical technical approaches. The consultant should be comfortable representing technical capabilities in meetings, advising leadership and proposal teams, reviewing technical requirements, and helping Sabalinks develop credible, implementable solutions across cybersecurity, cloud, infrastructure, applications, GRC, AI, and IT modernization.",
+  "firstSeenAt": "2026-10-28T16:02:53.453Z",
+  "publishTime": "2026-10-28T16:00:44.468Z",
+  "budgetAmount": null,
+  "clientRating": 0,
+  "clientCountry": "United States",
+  "enterpriseJob": false,
+  "personsToHire": 1,
+  "budgetCurrency": null,
+  "customJobScore": 1,
+  "engagementType": "PART_TIME",
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "1031626747945664512",
+      "name": "Information Security",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626794527604736",
+      "name": "Vulnerability Assessment",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1110580710606360576",
+      "name": "Tech & IT",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626723480289280",
+      "name": "Certified Information Systems Security Professional",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626768158015488",
+      "name": "Penetration Testing",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626762466344960",
+      "name": "Network Security",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626778538917888",
+      "name": "Security Analysis",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626729180348416",
+      "name": "Cybersecurity Management",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1484275318631616512",
+      "name": "Cyber Threat Intelligence",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1484275193507139584",
+      "name": "Security Framework",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "ExpertLevel",
+  "hourlyBudgetMax": 125,
+  "hourlyBudgetMin": 80,
+  "totalApplicants": 0,
+  "clientTotalSpent": 0,
+  "repostDetectedAt": null,
+  "clientCountryCode": "USA",
+  "clientReviewCount": 0,
+  "sourcingTimestamp": null,
+  "engagementDuration": "More than 6 months",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "Sabalinks Inc. is seeking an experienced Technical Advisory Consultant / IT & Cybersecurity Subject Matter Expert (SME) to provide senior-level technical advisory support on an ad hoc, as-needed basis. This is not a full-time or part-time staff position. The consultant will be engaged only when Sabalinks requires technical expertise for specific procurement, business development, partnership, proposal, client, or internal technology activities.\nThe ideal consultant combines broad technical knowledge with strong client-facing communication and can translate business, procurement, and contractual requirements into practical technical approaches. The consultant should be comfortable representing technical capabilities in meetings, advising leadership and proposal teams, reviewing technical requirements, and helping Sabalinks develop credible, implementable solutions across cybersecurity, cloud, infrastructure, applications, GRC, AI, and IT modernization.",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": true,
+  "engagementDurationWeeks": 52,
+  "clientHasFinancialPrivacy": false
+}

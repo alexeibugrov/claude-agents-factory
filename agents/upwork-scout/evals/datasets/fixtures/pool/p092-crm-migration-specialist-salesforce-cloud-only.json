@@ -1,0 +1,87 @@
+{
+  "url": "https://www.upwork.com/jobs/~022115096509699526964",
+  "jobId": "2115096509699526964",
+  "title": "CRM Migration Specialist (Salesforce Cloud) -- Only Individual Freelancer",
+  "skills": [
+    "Salesforce CRM",
+    "Salesforce Development Skills",
+    "Salesforce Service Cloud",
+    "Salesforce Marketing Cloud",
+    "Salesforce Sales Cloud"
+  ],
+  "source": "upwork.com",
+  "jobType": "HOURLY",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022115096509699526964",
+  "salaryMax": 25,
+  "salaryMin": 10,
+  "scrapedAt": "2026-10-27T15:32:38.688Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-27T15:01:19.613Z",
+  "lastSeenAt": "2026-10-27T15:32:38.688Z",
+  "repostOfId": null,
+  "salaryType": "HOURLY",
+  "contentHash": "db20c0d46c1f436a265a2581929f2b7f64f57477a12659f00510d4f17a87e994",
+  "description": "We’re looking for an experienced CRM specialist to support a nonprofit CRM migration.\nPlease briefly describe your experience with Salesforce Cloud, and nonprofit CRM migrations, including a relevant project you have supported. Project details will be shared with selected candidates.",
+  "firstSeenAt": "2026-10-27T15:32:38.688Z",
+  "publishTime": "2026-10-27T15:04:45.882Z",
+  "budgetAmount": null,
+  "clientRating": 4.9,
+  "clientCountry": "United States",
+  "enterpriseJob": false,
+  "personsToHire": 1,
+  "budgetCurrency": null,
+  "customJobScore": 2.93,
+  "engagementType": "FULL_TIME",
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "1031626776555012096",
+      "name": "Salesforce CRM",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1270387390678286336",
+      "name": "Salesforce Development Skills",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626776596955136",
+      "name": "Salesforce Service Cloud",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626776575983616",
+      "name": "Salesforce Marketing Cloud",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626776588566528",
+      "name": "Salesforce Sales Cloud",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "ExpertLevel",
+  "hourlyBudgetMax": 25,
+  "hourlyBudgetMin": 10,
+  "totalApplicants": 20,
+  "clientTotalSpent": 762.31,
+  "repostDetectedAt": null,
+  "clientCountryCode": "USA",
+  "clientReviewCount": 4,
+  "sourcingTimestamp": null,
+  "engagementDuration": "3 to 6 months",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "We’re looking for an experienced CRM specialist to support a nonprofit CRM migration.\nPlease briefly describe your experience with Salesforce Cloud, and nonprofit CRM migrations, including a relevant project you have supported. Project details will be shared with selected candidates.",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": true,
+  "engagementDurationWeeks": 18,
+  "clientHasFinancialPrivacy": false
+}

@@ -1,0 +1,80 @@
+{
+  "url": "https://www.upwork.com/jobs/~022114497924797220949",
+  "jobId": "2114497924797220949",
+  "title": "Mid-Level AWS Engineer for Bedrock",
+  "skills": [
+    "Amazon Web Services",
+    "DevOps",
+    "Amazon EC2",
+    "Amazon S3"
+  ],
+  "source": "upwork.com",
+  "jobType": "HOURLY",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022114497924797220949",
+  "salaryMax": 40,
+  "salaryMin": 15,
+  "scrapedAt": "2026-10-25T23:52:42.324Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-25T23:22:45.812Z",
+  "lastSeenAt": "2026-10-25T23:52:42.324Z",
+  "repostOfId": null,
+  "salaryType": "HOURLY",
+  "contentHash": "ebd8309ffa31504cbfaf07650af43c9aad2113dc03e40a59f8d595717013b8fe",
+  "description": "Abartys Health, an AWS Advanced Tier Services Partner based in San Juan, Puerto Rico, builds data, analytics, and generative AI platforms on AWS for health plans, laboratories, hospital systems, and nonprofits across the Americas. We are seeking a mid-level engineer to support client projects by building serverless backends, generative AI features on Amazon Bedrock, PostgreSQL data models on Aurora Serverless v2, and React front ends on AWS Amplify. You will also take over existing AWS builds, document them, and harden them before extending them. Projects are fixed-scope, 8 to 12 weeks, led by a senior architect, with human review built into every AI workflow. You will document your work and hand it over to client teams.",
+  "firstSeenAt": "2026-10-25T23:52:42.324Z",
+  "publishTime": "2026-10-25T23:22:51.857Z",
+  "budgetAmount": null,
+  "clientRating": 5,
+  "clientCountry": "Puerto Rico",
+  "enterpriseJob": false,
+  "personsToHire": 1,
+  "budgetCurrency": null,
+  "customJobScore": 2.95,
+  "engagementType": "FULL_TIME",
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "996364628012691471",
+      "name": "Amazon Web Services",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626731499798528",
+      "name": "DevOps",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626711912398848",
+      "name": "Amazon EC2",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626712239554560",
+      "name": "Amazon S3",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": null,
+  "experienceLevel": "IntermediateLevel",
+  "hourlyBudgetMax": 40,
+  "hourlyBudgetMin": 15,
+  "totalApplicants": 25,
+  "clientTotalSpent": 236.95,
+  "repostDetectedAt": null,
+  "clientCountryCode": "PRI",
+  "clientReviewCount": 4,
+  "sourcingTimestamp": null,
+  "engagementDuration": "More than 6 months",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "Abartys Health, an AWS Advanced Tier Services Partner based in San Juan, Puerto Rico, builds data, analytics, and generative AI platforms on AWS for health plans, laboratories, hospital systems, and nonprofits across the Americas. We are seeking a mid-level engineer to support client projects by building serverless backends, generative AI features on Amazon Bedrock, PostgreSQL data models on Aurora Serverless v2, and React front ends on AWS Amplify. You will also take over existing AWS builds, document them, and harden them before extending them. Projects are fixed-scope, 8 to 12 weeks, led by a senior architect, with human review built into every AI workflow. You will document your work and hand it over to client teams.",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": true,
+  "engagementDurationWeeks": 52,
+  "clientHasFinancialPrivacy": false
+}

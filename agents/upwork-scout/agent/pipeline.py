@@ -1,12 +1,15 @@
 """The cycle and the poll.
 
-``cycle`` (every interval): scrape every search → ingest (dedup) → prefilter → [screen] → offer:
-one Telegram message per job, with the screener's 0-5 match when ``pipeline.screening_enabled``.
+``cycle`` (every interval): scrape every search (in parallel) → ingest (dedup; every job stored) →
+hard filters + soft signals (recorded) → [screen] → offer: one Telegram message per job, with the
+screener's 0-5 relevance and specialization when ``pipeline.screening_enabled``. In ``filtering``
+mode a score below ``min_publish_score`` is kept as ``below_threshold`` instead of being posted.
 
 ``poll`` (woken by a reply event, at least every ``telegram.poll_interval_s``): read the group
 after the stored cursor; a reply to an offer that opens with a trigger requests a proposal →
 writer run → plain-text reply with the vacancy link and the proposal. A reply to a delivered
-proposal is the operator's comments on it: the writer edits that proposal, round after round.
+proposal is the operator's comments on it: the writer edits that proposal, round after round. A
+reply of exactly ``sent`` (``telegram.submit_commands``) to either registers the job as submitted.
 
 Dependencies are injected (:class:`Deps`) so tests drive a real Postgres with fake Apify, agent and
 Telegram stand-ins. Each stage is bounded by config caps; a backlog stays queued and nothing is
@@ -15,6 +18,7 @@ dropped. One failing search, run or send never stops the rest.
 
 from __future__ import annotations
 
+import asyncio
 import logging
 import uuid
 from collections.abc import Awaitable, Callable
@@ -54,6 +58,7 @@ class CycleSummary:
     failed_searches: int = 0
     prefiltered: int = 0
     screened: int = 0
+    below_threshold: int = 0
     offered: int = 0
     suppressed: int = 0
     errors: list[str] = field(default_factory=list)
@@ -62,7 +67,7 @@ class CycleSummary:
         return (
             f"cycle summary: fetched={self.fetched} new={self.new} known={self.known} invalid={self.invalid}"
             f" failed_searches={self.failed_searches} prefiltered={self.prefiltered} screened={self.screened}"
-            f" offered={self.offered} suppressed={self.suppressed}"
+            f" below_threshold={self.below_threshold} offered={self.offered} suppressed={self.suppressed}"
         )
 
 
@@ -72,6 +77,7 @@ class PollSummary:
     requested: int = 0
     drafted: int = 0
     delivered: int = 0
+    submitted: int = 0
 
 
 def _is_rate_limit(error: str | None) -> bool:
@@ -80,13 +86,24 @@ def _is_rate_limit(error: str | None) -> bool:
 
 
 async def _scrape(conn: Conn, cfg: AgentConfig, deps: Deps, summary: CycleSummary) -> None:
+    """The actor runs go in parallel (each takes ~30 s, so in series they add up to the discovery
+    latency); their results are stored one search at a time, in config order."""
     cycle_started = datetime.now(timezone.utc)
-    for search in cfg.apify.searches:
-        run_id = await store.start_scrape_run(conn, search.name, cycle_started, build_run_input(search))
-        result = await deps.run_search(deps.apify_client, cfg.apify, search)
+    run_ids = [
+        await store.start_scrape_run(conn, search.name, cycle_started, build_run_input(search))
+        for search in cfg.apify.searches
+    ]
+    slots = asyncio.Semaphore(cfg.apify.max_parallel_searches)
+
+    async def one(search: Any) -> ScrapeResult:
+        async with slots:
+            return await deps.run_search(deps.apify_client, cfg.apify, search)
+
+    results = await asyncio.gather(*(one(search) for search in cfg.apify.searches))
+    for search, run_id, result in zip(cfg.apify.searches, run_ids, results, strict=True):
         counts = {"new": 0, "known": 0, "invalid": 0}
         for record in result.items:
-            outcome = await store.ingest(conn, record, run_id=run_id, search_name=search.name, cfg=cfg.pipeline)
+            outcome = await store.ingest(conn, record, run_id=run_id, search_name=search.name)
             counts[outcome] += 1
         await store.finish_scrape_run(conn, run_id, result, counts)
         summary.fetched += len(result.items)
@@ -127,12 +144,21 @@ async def _screen(conn: Conn, cfg: AgentConfig, deps: Deps, summary: CycleSummar
             conn, job["job_id"], prompt_sha=cfg.screener.prompt_sha, run=run, verdict=ctx.result
         )
         summary.screened += 1
-        logger.info("screened job=%s score=%s reason=%s", job["job_id"], ctx.result["score"], ctx.result["reason"])
+        logger.info(
+            "screened job=%s score=%s specialization=%s reason=%s",
+            job["job_id"],
+            ctx.result["score"],
+            ctx.result.get("specialization"),
+            ctx.result["reason"],
+        )
     return True
 
 
 async def _offer(conn: Conn, cfg: AgentConfig, deps: Deps, summary: CycleSummary) -> None:
-    from_status = "screened" if cfg.pipeline.screening_enabled else "pending"
+    p = cfg.pipeline
+    if p.screening_enabled and p.screening_mode == "filtering":
+        summary.below_threshold = await store.hold_below_threshold(conn, p.min_publish_score)
+    from_status = "screened" if p.screening_enabled else "pending"
     queue = await store.offer_queue(conn, from_status, cfg.pipeline.max_offers_per_cycle)
     if not queue:
         return
@@ -177,6 +203,9 @@ async def _read_replies(conn: Conn, cfg: AgentConfig, chat: Chat, summary: PollS
         summary.read += 1
         if msg.own or msg.reply_to is None:
             continue
+        if is_submit_command(msg.text, cfg.telegram.submit_commands):
+            await _register_submission(conn, chat, msg, summary)
+            continue
         offer = await store.offer_by_message(conn, chat.chat_id, msg.reply_to)
         if offer is not None:
             await _request_draft(conn, cfg, chat, msg, offer, summary)
@@ -186,6 +215,30 @@ async def _read_replies(conn: Conn, cfg: AgentConfig, chat: Chat, summary: PollS
             await _request_revision(conn, cfg, chat, msg, proposal, summary)
     if messages:
         await store.set_cursor(conn, chat.chat_id, messages[-1].id)
+
+
+def is_submit_command(text: str, commands: tuple[str, ...]) -> bool:
+    """The whole reply is a submit command ("sent", "Sent", "sent!"); "sent it twice" is not."""
+    return text.strip().rstrip(".!").strip().lower() in commands
+
+
+async def _register_submission(conn: Conn, chat: Chat, msg: Incoming, summary: PollSummary) -> None:
+    """A "sent" reply to an offer or to any part of a proposal: the job was submitted on Upwork."""
+    assert msg.reply_to is not None
+    target = await store.offer_by_message(conn, chat.chat_id, msg.reply_to) or await store.proposal_by_message(
+        conn, chat.chat_id, msg.reply_to
+    )
+    if target is None:
+        await chat.reply(msg.id, ["Not registered: reply sent to the job's offer or to its proposal."])
+        return
+    created, at = await store.record_submission(conn, target["job_id"], msg.sender_id, chat.chat_id, msg.id)
+    when = at.astimezone().strftime("%Y-%m-%d %H:%M %Z")
+    if created:
+        logger.info("submission registered job=%s by=%s message=%s", target["job_id"], msg.sender_id, msg.id)
+        summary.submitted += 1
+        await chat.reply(msg.id, [f"Registered as submitted ({when})."])
+    else:
+        await chat.reply(msg.id, [f"Already registered as submitted on {when}."])
 
 
 async def _request_draft(
@@ -295,7 +348,13 @@ async def _deliver(conn: Conn, cfg: AgentConfig, chat: Chat, summary: PollSummar
         try:
             ids = await chat.reply(
                 item["request_message_id"] or item["offer_message_id"],
-                render.proposal_messages(item["job"], {"proposal": item["body"]}),
+                render.proposal_messages(
+                    item["job"],
+                    {
+                        "proposal": item["body"],
+                        "ignored_instructions": (item.get("notes_for_operator") or "").split("\n"),
+                    },
+                ),
             )
         except FloodWait as exc:
             logger.warning("telegram flood wait; delivery resumes next poll: %s", exc)
@@ -312,13 +371,14 @@ async def poll(conn: Conn, cfg: AgentConfig, deps: Deps) -> PollSummary:
     await _read_replies(conn, cfg, deps.chat, summary)
     await _draft_requested(conn, cfg, deps, deps.chat, summary)
     await _deliver(conn, cfg, deps.chat, summary)
-    if summary.requested or summary.drafted or summary.delivered:
+    if summary.requested or summary.drafted or summary.delivered or summary.submitted:
         logger.info(
-            "poll summary: read=%d requested=%d drafted=%d delivered=%d",
+            "poll summary: read=%d requested=%d drafted=%d delivered=%d submitted=%d",
             summary.read,
             summary.requested,
             summary.drafted,
             summary.delivered,
+            summary.submitted,
         )
     return summary
 
@@ -326,7 +386,7 @@ async def poll(conn: Conn, cfg: AgentConfig, deps: Deps) -> PollSummary:
 async def cycle(conn: Conn, cfg: AgentConfig, deps: Deps) -> CycleSummary:
     summary = CycleSummary()
     await _scrape(conn, cfg, deps, summary)
-    summary.prefiltered = await store.apply_prefilters(conn, cfg.prefilter)
+    summary.prefiltered = await store.apply_prefilters(conn, cfg)
     if cfg.pipeline.screening_enabled:
         await _screen(conn, cfg, deps, summary)
     await _offer(conn, cfg, deps, summary)
