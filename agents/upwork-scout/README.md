@@ -199,7 +199,8 @@ a run takes 33 s (p90 52 s), and a job was first seen 17 min after publishing (p
   searches and the $1,000 floor; expect more with `amount=200-` and the new search). Searches
   overlap (315 of 899 jobs came from 2+ searches) and Apify bills each copy.
 - **Screener:** one Sonnet run per job past the hard filters, on the subscription (no per-call
-  charge, but it uses rate limit). A rate limit requeues the batch without spending attempts.
+  charge, but it uses rate limit). On the subscription limit a run fails and spends an attempt;
+  after `max_attempts` the job is posted unrated (see [Known gaps](#known-gaps)).
 
 ## Qualification
 
@@ -367,9 +368,9 @@ at once.
 - `allow_writes: false` (the default) suppresses every offer and logs
   `WRITE GATE: delivery suppressed job=<id>`. The Telegram client is not started, so nothing is
   read and no proposal is written.
-- The model tools change nothing; a failed run is safe to retry (up to `max_attempts`). A
-  subscription rate limit requeues the batch without spending attempts and skips the cycle's
-  remaining agent stages.
+- The model tools change nothing; a failed run is safe to retry (up to `max_attempts`). An error
+  containing "rate limit" or "usage limit" requeues the batch without spending attempts and
+  skips the cycle's remaining agent stages.
 - Per-cycle caps: `max_screen_per_cycle`, `max_draft_per_cycle`. A backlog waits; nothing is
   dropped.
 - Apify: $0.001 per run plus $0.001 per job, at most 10 jobs per run, and Apify enforces
@@ -670,6 +671,11 @@ Restore: `docker compose exec -T db pg_restore -U upwork_scout -d <scratch_db> <
 - Filtering mode is on at `min_publish_score: 3` (operator's choice, 2026-12-22; v5 missed none of
   the operator's 3+ jobs on the historical labels). Jobs below it are only in Postgres as
   `below_threshold`; re-check the threshold against `sent` data after a few weeks.
+- The subscription limit arrives as `You've hit your session limit · resets <time>`, which the
+  rate-limit check (`_is_rate_limit` in [agent/pipeline.py](agent/pipeline.py)) does not match.
+  So each failed screening spends an attempt, and after 3 attempts (~30 min) the job is posted
+  unrated, which is the intended outcome: a screener outage never hides a job (seen live
+  2026-12-22). Matching it would instead hold jobs back until the limit resets.
 - The extra client attributes (hires, hire rate, invites, interviewing, last activity) need
   `enrichDetails` and the operator's Upwork session token; not enabled (see [Apify data](#apify-data)).
 - Unresolved: whether a job's `totalApplicants` at first sight (used for the `applicants_below`
