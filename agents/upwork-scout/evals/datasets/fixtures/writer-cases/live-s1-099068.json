@@ -1,0 +1,73 @@
+{
+  "url": "https://www.upwork.com/jobs/~022135411299892099068",
+  "jobId": "2135411299892099068",
+  "title": "Principal Microsoft Azure Architect for Cloud and .NET Architecture",
+  "skills": [
+    "Website Builder",
+    "Website",
+    "Personal Website"
+  ],
+  "source": "upwork.com",
+  "jobType": "HOURLY",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022135411299892099068",
+  "salaryMax": 90,
+  "salaryMin": 50,
+  "scrapedAt": "2026-12-22T16:39:06.302Z",
+  "changeType": "NEW",
+  "createTime": "2026-12-22T16:25:03.001Z",
+  "lastSeenAt": "2026-12-22T16:39:06.302Z",
+  "repostOfId": null,
+  "salaryType": "HOURLY",
+  "contentHash": "3c847d96d6cd942b9b28ae90909f6584a1ea68a717a838477e69b83816266942",
+  "description": "We're looking for a principal-level Microsoft architect to join our company on a full-time contract basis. You'll guide the design of our Azure platform and the applications that run on it, working directly with our developers and leadership.\n\nWhat you'll do\n- Review our current architecture and identify risks, gaps, and cost savings\n- Design the target Azure architecture and a practical roadmap\n- Set standards for security, identity, reliability, and deployment\n- Guide our developers and review key technical decisions\n- Explain options and tradeoffs clearly to leadership\n\nFirst deliverables\n- Written architecture assessment\n- Target architecture diagram\n- Prioritized roadmap with estimated effort and cost\n\nWhat we need\n- Experience leading architecture across multiple teams\n- Deep hands-on work with production Azure systems\n- Strong .NET, API, and distributed systems knowledge\n- Experience with Entra ID, networking, and cloud security\n- Bicep or Terraform, plus CI/CD\n- Clear written and spoken English\n\nDetails\n- 40 hours per week, hourly contract\n- 6+ months expected, based on performance and fit\n- At least 4 hours of daily overlap with US Eastern business hours\n\nStart your proposal with the word \"Blueprint\" so we know you read the full post.\n\nScreening questions\n1. Describe an Azure architecture you led. What was your specific role?\n2. Which architecture decision would you reverse today, and why?\n3. What would you look at first in your first two weeks with us?\n4. Are you available 40 hours per week, and when could you start?",
+  "firstSeenAt": "2026-12-22T16:39:06.302Z",
+  "publishTime": "2026-12-22T16:25:05.152Z",
+  "budgetAmount": null,
+  "clientRating": null,
+  "clientCountry": "United States",
+  "enterpriseJob": null,
+  "personsToHire": 0,
+  "budgetCurrency": null,
+  "customJobScore": 1,
+  "engagementType": "NOT_SURE",
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "1484275088473378816",
+      "name": "Website Builder",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1052162208978227201",
+      "name": "Website",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1484275066650415104",
+      "name": "Personal Website",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": "We're looking for a principal-level Microsoft architect to join our company on a full-time contract basis. You'll guide the design of our Azure platform and the applications that run on it, working directly with our developers and leadership.\n\nWhat you'll do\n- Review our current architecture and identify risks, gaps, and cost savings\n- Design the target Azure architecture and a practical roadmap\n- Set standards for security, identity, reliability, and deployment\n- Guide our developers and review key technical decisions\n- Explain options and tradeoffs clearly to leadership\n\nFirst deliverables\n- Written architecture assessment\n- Target architecture diagram\n- Prioritized roadmap with estimated effort and cost\n\nWhat we need\n- Experience leading architecture across multiple teams\n- Deep hands-on work with production Azure systems\n- Strong .NET, API, and distributed systems knowledge\n- Experience with Entra ID, networking, and cloud security\n- Bicep or Terraform, plus CI/CD\n- Clear written and spoken English\n\nDetails\n- 40 hours per week, hourly contract\n- 6+ months expected, based on performance and fit\n- At least 4 hours of daily overlap with US Eastern business hours\n\nStart your proposal with the word &quot;Blueprint&quot; so we know you read the full post.\n\nScreening questions\n1. Describe an Azure architecture you led. What was your specific role?\n2. Which architecture decision would you reverse today, and why?\n3. What would you look at first in your first two weeks with us?\n4. Are you available 40 hours per week, and when could you start?",
+  "experienceLevel": "IntermediateLevel",
+  "hourlyBudgetMax": 90,
+  "hourlyBudgetMin": 50,
+  "totalApplicants": 7,
+  "clientTotalSpent": 0,
+  "repostDetectedAt": null,
+  "clientCountryCode": "USA",
+  "clientReviewCount": 0,
+  "sourcingTimestamp": null,
+  "engagementDuration": "1 to 3 months",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "We're looking for a principal-level Microsoft architect to join our company on a full-time contract basis. You'll guide the design of our Azure platform and the applications that run on it, working directly with our developers and leadership.\n\nWhat you'll do\n- Review our current architecture and identify risks, gaps, and cost savings\n- Design the target Azure architecture and a practical roadmap\n- Set standards for security, identity, reliability, and deployment\n- Guide our developers and review key technical decisions\n- Explain options and tradeoffs clearly to leadership\n\nFirst deliverables\n- Written architecture assessment\n- Target architecture diagram\n- Prioritized roadmap with estimated effort and cost\n\nWhat we need\n- Experience leading architecture across multiple teams\n- Deep hands-on work with production Azure systems\n- Strong .NET, API, and distributed systems knowledge\n- Experience with Entra ID, networking, and cloud security\n- Bicep or Terraform, plus CI/CD\n- Clear written and spoken English\n\nDetails\n- 40 hours per week, hourly contract\n- 6+ months expected, based on performance and fit\n- At least 4 hours of daily overlap with US Eastern business hours\n\nStart your proposal with the word \"Blueprint\" so we know you read the full post.\n\nScreening questions\n1. Describe an Azure architecture you led. What was your specific role?\n2. Which architecture decision would you reverse today, and why?\n3. What would you look at first in your first two weeks with us?\n4. Are you available 40 hours per week, and when could you start?",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": true,
+  "engagementDurationWeeks": 9,
+  "clientHasFinancialPrivacy": null
+}

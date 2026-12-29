@@ -1,0 +1,114 @@
+{
+  "url": "https://www.upwork.com/jobs/~022114158809614623851",
+  "jobId": "2114158809614623851",
+  "title": "Python/Flask Developer for AI Platform Security & SaaS Development",
+  "skills": [
+    "OpenAI API",
+    "API Integration",
+    "DevOps",
+    "Flask",
+    "DigitalOcean",
+    "Linux System Administration",
+    "Application Security",
+    "Penetration Testing",
+    "SaaS Development"
+  ],
+  "source": "upwork.com",
+  "jobType": "HOURLY",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022114158809614623851",
+  "salaryMax": 30,
+  "salaryMin": 25,
+  "scrapedAt": "2026-10-25T01:22:21.148Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-25T00:55:14.446Z",
+  "lastSeenAt": "2026-10-25T01:22:21.148Z",
+  "repostOfId": null,
+  "salaryType": "HOURLY",
+  "contentHash": "6ff7e3de021e55158a34004fa8a94a6665e10b78d979f4cd1428a6ff85324d27",
+  "description": "We are looking for an experienced Python/Flask developer with strong application security and Linux server administration skills to help prepare an existing AI-powered video interview platform for a client pilot.\n\nAbout the Platform\n\nThe application allows candidates to record video interview responses, automatically transcribes their answers, and uses AI to suggest scores against job requirements. All hiring decisions remain with human reviewers.\n\nCurrent tech stack:\n\nPython / Flask\nDigitalOcean (Linux server)\nOpenAI API\nAnthropic API\n\nPhase 1 — Immediate Project (Fixed Price)\n\nTimeline: Approximately 1 week\nStart: ASAP\n\nWe need to prepare the existing application for a client IT security review and small pilot.\n\nScope of work:\n\n- Verify automatic 90-day deletion of all candidate data, including videos, transcripts, and result files.\n- Configure 30-day server log retention and verify backup settings.\n- Migrate the application to a DigitalOcean server in London or Frankfurt.\n- Implement a missing security header and conduct a vulnerability scan.\n- Perform a focused security review of the Flask codebase and fix critical/high-severity issues.\n- Provide a short security report, screenshots, and configuration evidence for the client's IT team.\n\nPhase 1 Deliverables\n\n- Securely configured and functioning application\n- Completed server migration\n- Verified data deletion and log retention settings\n- Vulnerability scan and security review report\n- Remediation of agreed serious security issues\n- Supporting screenshots and documentation\n- Brief technical handover",
+  "firstSeenAt": "2026-10-25T01:22:21.148Z",
+  "publishTime": "2026-10-25T00:55:28.898Z",
+  "budgetAmount": null,
+  "clientRating": 0,
+  "clientCountry": "Philippines",
+  "enterpriseJob": false,
+  "personsToHire": 1,
+  "budgetCurrency": null,
+  "customJobScore": 0,
+  "engagementType": "PART_TIME",
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "1733104400580624384",
+      "name": "OpenAI API",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1110580482566246400",
+      "name": "API Integration",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626731499798528",
+      "name": "DevOps",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626738982436864",
+      "name": "Flask",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626731873091584",
+      "name": "DigitalOcean",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626754589442048",
+      "name": "Linux System Administration",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626715037155328",
+      "name": "Application Security",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626768158015488",
+      "name": "Penetration Testing",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1577360225766813696",
+      "name": "SaaS Development",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "experienceLevel": "ExpertLevel",
+  "hourlyBudgetMax": 30,
+  "hourlyBudgetMin": 25,
+  "totalApplicants": 9,
+  "clientTotalSpent": 0,
+  "repostDetectedAt": null,
+  "clientCountryCode": "PHL",
+  "clientReviewCount": 0,
+  "sourcingTimestamp": null,
+  "engagementDuration": "1 to 3 months",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "We are looking for an experienced Python/Flask developer with strong application security and Linux server administration skills to help prepare an existing AI-powered video interview platform for a client pilot.\n\nAbout the Platform\n\nThe application allows candidates to record video interview responses, automatically transcribes their answers, and uses AI to suggest scores against job requirements. All hiring decisions remain with human reviewers.\n\nCurrent tech stack:\n\nPython / Flask\nDigitalOcean (Linux server)\nOpenAI API\nAnthropic API\n\nPhase 1 — Immediate Project (Fixed Price)\n\nTimeline: Approximately 1 week\nStart: ASAP\n\nWe need to prepare the existing application for a client IT security review and small pilot.\n\nScope of work:\n\n- Verify automatic 90-day deletion of all candidate data, including videos, transcripts, and result files.\n- Configure 30-day server log retention and verify backup settings.\n- Migrate the application to a DigitalOcean server in London or Frankfurt.\n- Implement a missing security header and conduct a vulnerability scan.\n- Perform a focused security review of the Flask codebase and fix critical/high-severity issues.\n- Provide a short security report, screenshots, and configuration evidence for the client's IT team.\n\nPhase 1 Deliverables\n\n- Securely configured and functioning application\n- Completed server migration\n- Verified data deletion and log retention settings\n- Vulnerability scan and security review report\n- Remediation of agreed serious security issues\n- Supporting screenshots and documentation\n- Brief technical handover",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": null,
+  "engagementDurationWeeks": 9,
+  "clientHasFinancialPrivacy": false
+}

@@ -335,8 +335,8 @@ async def record_proposal(
     async with conn.transaction():
         await conn.execute(
             "INSERT INTO proposals (job_id, screening_id, prompt_sha, model, body, notes_for_operator,"
-            " cost_usd, num_turns, duration_s, request_text, revises_id)"
-            " VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)",
+            " needs_input, cost_usd, num_turns, duration_s, request_text, revises_id)"
+            " VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)",
             (
                 job_id,
                 screening_id,
@@ -344,6 +344,7 @@ async def record_proposal(
                 run.get("model") or "",
                 draft["proposal"],
                 "\n".join(draft.get("ignored_instructions") or []) or None,
+                "\n".join(draft.get("needs_input") or []) or None,
                 run.get("cost_usd"),
                 run.get("num_turns"),
                 run.get("duration_s"),
@@ -461,7 +462,8 @@ async def proposal_chain(conn: Conn, proposal_id: int) -> list[dict[str, Any]]:
 async def undelivered(conn: Conn, limit: int) -> list[dict[str, Any]]:
     """The outbox: drafted proposals not yet sent, oldest first, with their job and offer."""
     cur = await conn.execute(
-        "SELECT p.id AS proposal_id, p.body, p.notes_for_operator, p.job_id, o.message_id AS offer_message_id,"
+        "SELECT p.id AS proposal_id, p.body, p.notes_for_operator, p.needs_input, p.job_id,"
+        " o.message_id AS offer_message_id,"
         " o.request_message_id FROM proposals p JOIN pipeline pl ON pl.job_id = p.job_id"
         " JOIN offers o ON o.job_id = p.job_id"
         " WHERE p.delivered_at IS NULL AND pl.status = 'drafted' ORDER BY p.created_at LIMIT %s",

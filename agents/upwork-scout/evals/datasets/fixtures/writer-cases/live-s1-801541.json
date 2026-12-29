@@ -1,0 +1,94 @@
+{
+  "url": "https://www.upwork.com/jobs/~022136986661625801541",
+  "jobId": "2136986661625801541",
+  "title": "DevOps Consultancy – Infrastructure Planning & Setup",
+  "skills": [
+    "DevOps Engineering",
+    "DevOps",
+    "DevOps Engineering Skills",
+    "AWS Development",
+    "AWS Systems Manager",
+    "API"
+  ],
+  "source": "upwork.com",
+  "jobType": "HOURLY",
+  "premium": null,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022136986661625801541",
+  "salaryMax": null,
+  "salaryMin": null,
+  "scrapedAt": "2026-12-27T00:54:02.182Z",
+  "changeType": "NEW",
+  "createTime": "2026-12-27T00:44:58.420Z",
+  "lastSeenAt": "2026-12-27T00:54:02.182Z",
+  "repostOfId": null,
+  "salaryType": "HOURLY",
+  "contentHash": "36c51f11ec9c5e29d8ead7bab7e380bc74cb0ba289c379d16deff4dbf72226a3",
+  "description": "We are looking for an experienced DevOps expert to assist with our internal infrastructure planning, technical setup, configuration, and ongoing management. Requirements are: should have strong expertise in cloud infrastructure, system administration, automation, security, and scalability. We are initially seeking a consultation to evaluate our requirements, recommend suitable solutions, and establish an efficient and cost-effective technical architecture, with the potential for long-term collaboration on implementation and maintenance.",
+  "firstSeenAt": "2026-12-27T00:54:02.182Z",
+  "publishTime": "2026-12-27T00:45:00.703Z",
+  "budgetAmount": null,
+  "clientRating": null,
+  "clientCountry": null,
+  "enterpriseJob": null,
+  "personsToHire": null,
+  "budgetCurrency": null,
+  "customJobScore": null,
+  "engagementType": "PART_TIME",
+  "salaryCurrency": null,
+  "skillsDetailed": [
+    {
+      "uid": "1559203831032967168",
+      "name": "DevOps Engineering",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626731499798528",
+      "name": "DevOps",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1110580547376631808",
+      "name": "DevOps Engineering Skills",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1623716864006164480",
+      "name": "AWS Development",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626718514233344",
+      "name": "AWS Systems Manager",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1110580482322976768",
+      "name": "API",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": "We are looking for an experienced DevOps expert to assist with our internal infrastructure planning, technical setup, configuration, and ongoing management. Requirements are: should have strong expertise in cloud infrastructure, system administration, automation, security, and scalability. We are initially seeking a consultation to evaluate our requirements, recommend suitable solutions, and establish an efficient and cost-effective technical architecture, with the potential for long-term collaboration on implementation and maintenance.",
+  "experienceLevel": "IntermediateLevel",
+  "hourlyBudgetMax": null,
+  "hourlyBudgetMin": null,
+  "totalApplicants": null,
+  "clientTotalSpent": null,
+  "repostDetectedAt": null,
+  "clientCountryCode": null,
+  "clientReviewCount": null,
+  "sourcingTimestamp": null,
+  "engagementDuration": "Less than 1 month",
+  "clientSpentCurrency": null,
+  "descriptionMarkdown": "We are looking for an experienced DevOps expert to assist with our internal infrastructure planning, technical setup, configuration, and ongoing management. Requirements are: should have strong expertise in cloud infrastructure, system administration, automation, security, and scalability. We are initially seeking a consultation to evaluate our requirements, recommend suitable solutions, and establish an efficient and cost-effective technical architecture, with the potential for long-term collaboration on implementation and maintenance.",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": null,
+  "engagementDurationWeeks": 3,
+  "clientHasFinancialPrivacy": null
+}

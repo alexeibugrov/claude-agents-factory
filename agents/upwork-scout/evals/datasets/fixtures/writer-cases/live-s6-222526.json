@@ -1,0 +1,87 @@
+{
+  "url": "https://www.upwork.com/jobs/~022135394322240222526",
+  "jobId": "2135394322240222526",
+  "title": "Azure Architect for Cloud Services",
+  "skills": [
+    "Cloud Computing",
+    "Microsoft Azure",
+    "DevOps",
+    "Docker",
+    "Software Architecture & Design"
+  ],
+  "source": "upwork.com",
+  "jobType": "HOURLY",
+  "premium": null,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022135394322240222526",
+  "salaryMax": 70,
+  "salaryMin": 40,
+  "scrapedAt": "2026-12-22T15:24:01.500Z",
+  "changeType": "NEW",
+  "createTime": "2026-12-22T15:17:35.245Z",
+  "lastSeenAt": "2026-12-22T15:24:01.500Z",
+  "repostOfId": null,
+  "salaryType": "HOURLY",
+  "contentHash": "7fef1823f84d157a863249da24f2d8e8828a3c904240f9814b23fdd9c6eaa97c",
+  "description": "We need an experienced Azure architect to design and support cloud infrastructure for a growing business. The role includes planning and implementing scalable solutions, improving reliability and performance, and helping maintain secure, efficient operations. You will work closely with our team to evaluate current systems, recommend improvements, and support ongoing cloud initiatives. Experience delivering practical cloud solutions and collaborating with technical teams is important for success in this role.",
+  "firstSeenAt": "2026-12-22T15:24:01.500Z",
+  "publishTime": "2026-12-22T15:17:37.033Z",
+  "budgetAmount": null,
+  "clientRating": null,
+  "clientCountry": null,
+  "enterpriseJob": null,
+  "personsToHire": null,
+  "budgetCurrency": null,
+  "customJobScore": null,
+  "engagementType": "FULL_TIME",
+  "salaryCurrency": null,
+  "skillsDetailed": [
+    {
+      "uid": "1031626724986044416",
+      "name": "Cloud Computing",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626795962056704",
+      "name": "Microsoft Azure",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626731499798528",
+      "name": "DevOps",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626732393185280",
+      "name": "Docker",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626781382656000",
+      "name": "Software Architecture & Design",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": "We need an experienced Azure architect to design and support cloud infrastructure for a growing business. The role includes planning and implementing scalable solutions, improving reliability and performance, and helping maintain secure, efficient operations. You will work closely with our team to evaluate current systems, recommend improvements, and support ongoing cloud initiatives. Experience delivering practical cloud solutions and collaborating with technical teams is important for success in this role.",
+  "experienceLevel": "ExpertLevel",
+  "hourlyBudgetMax": 70,
+  "hourlyBudgetMin": 40,
+  "totalApplicants": null,
+  "clientTotalSpent": null,
+  "repostDetectedAt": null,
+  "clientCountryCode": null,
+  "clientReviewCount": null,
+  "sourcingTimestamp": null,
+  "engagementDuration": "More than 6 months",
+  "clientSpentCurrency": null,
+  "descriptionMarkdown": "We need an experienced Azure architect to design and support cloud infrastructure for a growing business. The role includes planning and implementing scalable solutions, improving reliability and performance, and helping maintain secure, efficient operations. You will work closely with our team to evaluate current systems, recommend improvements, and support ongoing cloud initiatives. Experience delivering practical cloud solutions and collaborating with technical teams is important for success in this role.",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": null,
+  "engagementDurationWeeks": 52,
+  "clientHasFinancialPrivacy": null
+}

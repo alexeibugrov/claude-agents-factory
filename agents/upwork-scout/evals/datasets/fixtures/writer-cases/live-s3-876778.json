@@ -1,0 +1,94 @@
+{
+  "url": "https://www.upwork.com/jobs/~022135340543518876778",
+  "jobId": "2135340543518876778",
+  "title": "AWS Bedrock Integrations Specialist",
+  "skills": [
+    "Amazon Web Services",
+    "Amazon EC2",
+    "Amazon S3",
+    "Amazon RDS",
+    "Claude API",
+    "anthropic"
+  ],
+  "source": "upwork.com",
+  "jobType": "HOURLY",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022135340543518876778",
+  "salaryMax": 111,
+  "salaryMin": 15,
+  "scrapedAt": "2026-12-22T11:54:02.131Z",
+  "changeType": "NEW",
+  "createTime": "2026-12-22T11:43:53.386Z",
+  "lastSeenAt": "2026-12-22T11:54:02.131Z",
+  "repostOfId": null,
+  "salaryType": "HOURLY",
+  "contentHash": "758083d68628b7e0aae1e63b30d2cdf37a5b7f01385a0a526954dc25f37e8839",
+  "description": "We need a freelancer to configure and support AWS Bedrock integrations for a project. The work includes setting up the integration, ensuring it runs smoothly, and helping maintain the system over time. You should be comfortable working with AWS services and similar integration workflows. This is a part-time role with potential for ongoing support as the project evolves.",
+  "firstSeenAt": "2026-12-22T11:54:02.131Z",
+  "publishTime": "2026-12-22T11:43:57.127Z",
+  "budgetAmount": null,
+  "clientRating": 0,
+  "clientCountry": "Germany",
+  "enterpriseJob": null,
+  "personsToHire": 1,
+  "budgetCurrency": null,
+  "customJobScore": 1,
+  "engagementType": "PART_TIME",
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "996364628012691471",
+      "name": "Amazon Web Services",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626711912398848",
+      "name": "Amazon EC2",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626712239554560",
+      "name": "Amazon S3",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626712201805824",
+      "name": "Amazon RDS",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "2089297976384741376",
+      "name": "Claude API",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "2098024648176553984",
+      "name": "anthropic",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": "We need a freelancer to configure and support AWS Bedrock integrations for a project. The work includes setting up the integration, ensuring it runs smoothly, and helping maintain the system over time. You should be comfortable working with AWS services and similar integration workflows. This is a part-time role with potential for ongoing support as the project evolves.",
+  "experienceLevel": "IntermediateLevel",
+  "hourlyBudgetMax": 111,
+  "hourlyBudgetMin": 15,
+  "totalApplicants": 20,
+  "clientTotalSpent": 0,
+  "repostDetectedAt": null,
+  "clientCountryCode": "DEU",
+  "clientReviewCount": 0,
+  "sourcingTimestamp": null,
+  "engagementDuration": "1 to 3 months",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "We need a freelancer to configure and support AWS Bedrock integrations for a project. The work includes setting up the integration, ensuring it runs smoothly, and helping maintain the system over time. You should be comfortable working with AWS services and similar integration workflows. This is a part-time role with potential for ongoing support as the project evolves.",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": true,
+  "engagementDurationWeeks": 9,
+  "clientHasFinancialPrivacy": null
+}

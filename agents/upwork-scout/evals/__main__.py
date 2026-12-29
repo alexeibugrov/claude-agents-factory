@@ -30,11 +30,12 @@ def _cmd_run(a: argparse.Namespace) -> None:
         a.prompt or live_prompt(a.role),
         a.dataset,
         role=a.role,
-        about_me_path=a.about_me or live_about_me(),
+        about_me_path=a.about_me or live_about_me(a.role),
         concurrency=a.jobs,
         cache=a.reuse_cache,
         cases=a.case,
         repeat=a.repeat,
+        judge=not a.no_judge,
     )
     print(f"\nrun {m['run_id']}  eval {m['eval_id']}")
     about = f" + {m['about_me']['path']}" if m["about_me"] else ""
@@ -176,6 +177,7 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--case", action="append", help="only this case id (repeatable)")
     p.add_argument("--repeat", type=int, default=1, help="runs per case, to see variance")
     p.add_argument("--reuse-cache", action="store_true", help="reuse cached outputs (see README: caching)")
+    p.add_argument("--no-judge", action="store_true", help="skip the LLM judge (writer runs; see settings.yaml)")
     p.set_defaults(func=_cmd_run)
 
     p = sub.add_parser("view", help="open Promptfoo's viewer")

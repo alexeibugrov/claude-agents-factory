@@ -95,9 +95,9 @@ def live_prompt(role: str = "writer") -> Path:
     return AGENT_DIR / file
 
 
-def live_about_me() -> Path | None:
-    """The ABOUT ME version production appends to every role's prompt, if any."""
-    file = AgentConfig.load(AGENT_CONFIG).writer.about_me_file
+def live_about_me(role: str = "writer") -> Path | None:
+    """The ABOUT ME version production appends to ``role``'s prompt, if any."""
+    file = getattr(AgentConfig.load(AGENT_CONFIG), role).about_me_file
     return AGENT_DIR / file if file else None
 
 

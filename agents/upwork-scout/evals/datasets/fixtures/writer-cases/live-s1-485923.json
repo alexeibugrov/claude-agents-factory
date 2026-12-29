@@ -1,0 +1,115 @@
+{
+  "url": "https://www.upwork.com/jobs/~022136786852010485923",
+  "jobId": "2136786852010485923",
+  "title": "Senior AI Platform Architect | Vendor-Independent Multi-LLM Orchestration & Security",
+  "skills": [
+    "ai agent orchestration",
+    "AI Automation",
+    "AI Model Integration",
+    "AI Coding Workflows",
+    "Agentic Workflows",
+    "API Integration",
+    "API Testing",
+    "rag implementation",
+    "Software Architecture & Design"
+  ],
+  "source": "upwork.com",
+  "jobType": "HOURLY",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022136786852010485923",
+  "salaryMax": 50,
+  "salaryMin": 15,
+  "scrapedAt": "2026-12-26T11:39:04.867Z",
+  "changeType": "NEW",
+  "createTime": "2026-12-26T11:31:00.160Z",
+  "lastSeenAt": "2026-12-26T11:39:04.867Z",
+  "repostOfId": null,
+  "salaryType": "HOURLY",
+  "contentHash": "c3befe93bbb533742768e94f1ef7afc028a10771c093697802ea1746496aa936",
+  "description": "We are a German engineering company, looking for an experienced Senior AI Systems Architect to help define, design, and potentially lead the technical implementation of this framework.\n\n!!! This is not a conventional AI chatbot or frontend development project.\n\nWe are seeking someone with deep expertise in AI systems architecture, LLM orchestration, multi-model environments, security, and scalable software platforms.\n\nWe are particularly interested in candidates who have actually designed and implemented AI infrastructure or orchestration platforms, rather than only developed applications using existing AI APIs.\n\nEssential requirements:\n* Proven experience as a Senior Software Architect, AI Systems Architect, or AI Platform Architect.\n* Hands-on experience designing complex AI/LLM frameworks.\n* Strong understanding of multi-model architectures and LLM orchestration.\n* software architecture and API / MCP design skills and tool integration.\n* Experience with AI agents and agentic workflows.\n* Demonstrated ability to optimize token consumption, latency, and operational costs.\n* Experience with secure, modular, and scalable backend systems.\n* Ability to evaluate technologies objectively and make vendor-independent architectural decisions.* \n\nImportant: We are looking for architectural expertise beyond prompt engineering, frontend development, or basic integration of commercial LLM APIs.\n\n-------------------\nWe value clear communication (EN/DE/ES) and long‑term collaboration.\n\nMore details to come upon aplication",
+  "firstSeenAt": "2026-12-26T11:39:04.867Z",
+  "publishTime": "2026-12-26T11:31:01.919Z",
+  "budgetAmount": null,
+  "clientRating": 5,
+  "clientCountry": "Germany",
+  "enterpriseJob": null,
+  "personsToHire": 1,
+  "budgetCurrency": null,
+  "customJobScore": 2.85,
+  "engagementType": "NOT_SURE",
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "2098024799226023936",
+      "name": "ai agent orchestration",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "2098024691122032640",
+      "name": "AI Automation",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1623716863997775872",
+      "name": "AI Model Integration",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "2098024647253807104",
+      "name": "AI Coding Workflows",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "2098024707114913792",
+      "name": "Agentic Workflows",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1110580482566246400",
+      "name": "API Integration",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626714097631232",
+      "name": "API Testing",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "2098024632066232320",
+      "name": "rag implementation",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626781382656000",
+      "name": "Software Architecture & Design",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": "We are a German engineering company, looking for an experienced Senior AI Systems Architect to help define, design, and potentially lead the technical implementation of this framework.\n\n!!! This is not a conventional AI chatbot or frontend development project.\n\nWe are seeking someone with deep expertise in AI systems architecture, LLM orchestration, multi-model environments, security, and scalable software platforms.\n\nWe are particularly interested in candidates who have actually designed and implemented AI infrastructure or orchestration platforms, rather than only developed applications using existing AI APIs.\n\nEssential requirements:\n* Proven experience as a Senior Software Architect, AI Systems Architect, or AI Platform Architect.\n* Hands-on experience designing complex AI/LLM frameworks.\n* Strong understanding of multi-model architectures and LLM orchestration.\n* software architecture and API / MCP design skills and tool integration.\n* Experience with AI agents and agentic workflows.\n* Demonstrated ability to optimize token consumption, latency, and operational costs.\n* Experience with secure, modular, and scalable backend systems.\n* Ability to evaluate technologies objectively and make vendor-independent architectural decisions.* \n\nImportant: We are looking for architectural expertise beyond prompt engineering, frontend development, or basic integration of commercial LLM APIs.\n\n-------------------\nWe value clear communication (EN/DE/ES) and long‑term collaboration.\n\nMore details to come upon aplication",
+  "experienceLevel": "ExpertLevel",
+  "hourlyBudgetMax": 50,
+  "hourlyBudgetMin": 15,
+  "totalApplicants": 39,
+  "clientTotalSpent": 4384.02,
+  "repostDetectedAt": null,
+  "clientCountryCode": "DEU",
+  "clientReviewCount": 2,
+  "sourcingTimestamp": null,
+  "engagementDuration": "1 to 3 months",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "We are a German engineering company, looking for an experienced Senior AI Systems Architect to help define, design, and potentially lead the technical implementation of this framework.\n\n!!! This is not a conventional AI chatbot or frontend development project.\n\nWe are seeking someone with deep expertise in AI systems architecture, LLM orchestration, multi-model environments, security, and scalable software platforms.\n\nWe are particularly interested in candidates who have actually designed and implemented AI infrastructure or orchestration platforms, rather than only developed applications using existing AI APIs.\n\nEssential requirements:\n* Proven experience as a Senior Software Architect, AI Systems Architect, or AI Platform Architect.\n* Hands-on experience designing complex AI/LLM frameworks.\n* Strong understanding of multi-model architectures and LLM orchestration.\n* software architecture and API / MCP design skills and tool integration.\n* Experience with AI agents and agentic workflows.\n* Demonstrated ability to optimize token consumption, latency, and operational costs.\n* Experience with secure, modular, and scalable backend systems.\n* Ability to evaluate technologies objectively and make vendor-independent architectural decisions.* \n\nImportant: We are looking for architectural expertise beyond prompt engineering, frontend development, or basic integration of commercial LLM APIs.\n\n-------------------\nWe value clear communication (EN/DE/ES) and long‑term collaboration.\n\nMore details to come upon aplication",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": true,
+  "engagementDurationWeeks": 9,
+  "clientHasFinancialPrivacy": null
+}

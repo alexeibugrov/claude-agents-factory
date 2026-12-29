@@ -32,6 +32,8 @@ COPY pyproject.toml uv.lock ./
 RUN uv sync --locked --no-install-project --no-dev
 
 COPY agent/ ./agent/
+# The writer's portfolio case studies: the markdown only (.dockerignore drops the diagrams).
+COPY case-studies/ ./case-studies/
 RUN uv sync --locked --no-dev
 
 # Fail the BUILD, not the first live request, if the bundled CLI is missing from the wheel or the

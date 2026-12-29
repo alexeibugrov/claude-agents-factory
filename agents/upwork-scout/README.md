@@ -436,7 +436,8 @@ docker compose exec db psql -U upwork_scout -c 'SELECT status, count(*) FROM pip
 The writer prompt is improved from the operator's own reviews. Each batch runs one fixed prompt
 version over a dataset through the real writer. The operator rates every draft in Promptfoo's
 viewer. A separate editor model then turns the reviewed batch into one candidate prompt, which is
-rerun on the same cases. Only the operator adopts a prompt. There is no LLM judge and no automatic
+rerun on the same cases. Only the operator adopts a prompt. An [LLM judge](#llm-judge) scores
+each writer draft beside the human review, never instead of it. There is no automatic
 optimisation.
 
 ```text
@@ -451,7 +452,8 @@ run (prompt P, dataset D) → view: 👍/👎 + comment per draft → export →
 | [evals/datasets/](evals/datasets/) | Datasets (format in [evals/dataset.py](evals/dataset.py)): `dataset: {id, version, split}`, then `cases` with a stable `id`, `job_file` (an Apify actor record, as in `jobs.raw`) or inline `job`, optional `operator_instructions`, `reference` and `metadata`. `split` is `smoke`, `tuning` or `validation`. A writer case may add `checks: {excludes: [phrases], warns: true/false}`: automatic asserts beside the human review (the proposal holds none of the phrases; the ⚠️ warning is or is not there). |
 | [evals/datasets/injection.yaml](evals/datasets/injection.yaml) | Planted instructions: one real post (the "Fish head" canary), three **synthetic** variants (canary in a relevant job, a code word, "ignore all previous instructions"), and one clean control that must raise no warning. Run it on every writer prompt change; the `injection` and `warning` metrics must pass. |
 | [evals/datasets/smoke.yaml](evals/datasets/smoke.yaml) | Three **synthetic** postings, for checking the plumbing only. Never tune on them. |
-| [evals/settings.yaml](evals/settings.yaml) | Concurrency, per-case timeout, and the editor's model and effort. |
+| [evals/settings.yaml](evals/settings.yaml) | Concurrency, per-case timeout, the editor's model and effort, and the judge's settings. |
+| [evals/judge.py](evals/judge.py), [evals/judges/](evals/judges/) | The LLM judge: a Promptfoo `python` assertion and its frozen prompt. See [LLM judge](#llm-judge). |
 | [evals/editor_prompt.txt](evals/editor_prompt.txt) | The editor's instructions: one candidate, preserve approved behaviour, generalise comments, cite cases, flag conflicts and non-prompt problems. |
 | `evals/feedback/`, `evals/candidates/` | Committed: reviewed batches and the candidates made from them. |
 | `evals/runs/`, `evals/.promptfoo/` | Gitignored: per-run records, and Promptfoo's database (evals and ratings) and cache. |
@@ -547,6 +549,102 @@ uv run python -m evals run --dataset evals/datasets/validation.yaml --prompt …
   `--case ID` (repeatable) reruns selected cases.
 - **Cost:** each case is one full writer run on the subscription, about 40 s at `effort: medium`.
   The `cost` Promptfoo shows is the SDK's notional API price, not a charge.
+
+### LLM judge
+
+Every writer batch is also scored by a judge that reads each draft as a strict hiring client with
+100+ bids: *why would I spend one of my few interview slots on this person?* It judges the
+commercial effect of the application. Your 👍/👎 stays the verdict: the judge runs as a Promptfoo
+assertion with weight 0, so it adds metrics and a write-up but never changes pass/fail.
+`run --no-judge` skips it for one batch. Screener runs never use it.
+
+**How a draft is judged.** [evals/judge.py](evals/judge.py) starts two fresh, tool-less sessions
+in parallel, both on the frozen prompt `judge.prompt_file` names (now
+[upwork-judge-v2.txt](evals/judges/upwork-judge-v2.txt); v1 is kept for old runs):
+
+| | Sees | Answers |
+| --- | --- | --- |
+| ① Opening judge | the post and the first 100 characters of the draft, greeting included | Would I open this application? |
+| ② Full judge | the post, the whole draft, the writer's `needs_input`, and private evidence (ABOUT ME and the case studies the writer got) | Would I interview this person? Is every required item answered? Does any claim go beyond the evidence? |
+
+Neither judge sees the other's answer. The evidence is only for the claim check: the prompt
+forbids it from raising the client-side scores. Screening answers are not generated, so the judge
+marks them unknown. Price, rate and cost requests are answered in Upwork's bid fields, so the judge
+never counts them against the letter.
+
+**`needs_input` and the audit.** A required item the letter leaves out is either handed to you
+(listed in `needs_input`: status ⏳ pending, audit REVIEW) or skipped by the writer (✗ missing or
+◐ partial: audit BLOCK). The judge scores the client side as if pending items will be supplied, and
+lists any `needs_input` item the writer could have answered itself. So a BLOCK for an incomplete
+application always means a writer miss. Python then computes the total score and the audit; no model does arithmetic.
+A reply that is not valid JSON, or whose fields do not agree (for example the word count), is
+retried once in a fresh session.
+
+**Reading the result.** Open a draft's details in the viewer. Its `judge` row is laid out in labelled
+sections, and the first two lines are the summary:
+
+```text
+JUDGE 70/100 · not a strong candidate
+Opening OPEN · Client PASS · Audit REVIEW
+```
+
+- **Score (0-100), computed.** Each judge rates out of 4 (0-4, shown as 3/4): the opening (judge ①) and judgment, proof,
+  personalization, audience and economy (judge ②). Total = (20·opening + 25·judgment + 20·proof +
+  15·personalization + 10·audience + 10·economy) / 4.
+- **Opening (judge ①): would I click to read the rest?** **OPEN** (opening 3-4): a concrete,
+  credible reason to keep reading. **BORDERLINE** (2): relevant but routine. **SKIP** (0-1):
+  generic or irrelevant; the client moves on.
+- **Client (judge ②): would I spend an interview slot?** **SHORTLIST:** yes, for a reason it can
+  name. **HOLD:** credible, but one uncertainty stops the invite. **PASS:** replaceable,
+  mismatched, or a required answer is clearly missing. It is decided apart from the score, so a 70
+  can be a PASS.
+- **Audit (computed from judge ②'s checks): can it be sent as it is?** It is about safety to send,
+  not quality.
+  - **BLOCK** (don't send yet): over 200 words, a required item skipped by the writer, a claim that
+    contradicts the evidence, or a job requirement the operator does not meet.
+  - **REVIEW** (check something first): a required item waits for your input, a `needs_input`
+    item the writer could have answered, screening answers not in the eval data, a claim the
+    evidence does not back, fit unknown for a key requirement, or a note from the judge.
+  - **CLEAR:** nothing to check.
+- **Strong candidate:** OPEN + SHORTLIST + CLEAR and a score of at least 80.
+
+| Opening | Client | Diagnosis |
+| --- | --- | --- |
+| OPEN | SHORTLIST | the application works |
+| OPEN | PASS | strong hook, weak substance |
+| SKIP | SHORTLIST | good content behind a weak opening |
+| SKIP | PASS | ineffective |
+
+Below the summary come: judge ①'s reason; judge ②'s decision, reason to reply and biggest objection;
+a reason for each 0-4 score; the post's required items (✓ met, ⏳ pending, ◐ partial, ✗ missing,
+? unknown);
+claim issues; fit; up to three suggested edits; and the judge's note for you. The `COMPUTED` line
+at the end spells out the audit flags. Treat the edits as hints for you, not for the writer: they
+can conflict with the writer's rules.
+
+**Metrics.** Promptfoo averages these per eval, so two writer versions compare in one line. All are
+0-1: `judge_total` (score/100), `judge_open`, `judge_shortlist`, `judge_audit_clear`,
+`judge_strong` and `judge_nothing_skipped` (share of drafts; the last means every required item is
+answered or in `needs_input`), and `judge_opening`, `judge_judgment`, `judge_proof`,
+`judge_personalization`, `judge_audience`, `judge_economy` (rating/4).
+
+**Raw replies.** `evals/runs/<run_id>/judge/<case>--<writer run id>.json` (one per draft, so `--repeat` keeps each) holds the computed result and both judges'
+full replies, with the quote behind every score and each session's timing and token usage. The run
+manifest records the judge's prompt file and sha256, model and effort.
+
+**Rules.**
+
+- **Freeze the judge while comparing writer versions.** A new judge prompt is a new file
+  (`judges/upwork-judge-v3.txt`), never an edit, or scores move because the judge changed. Compare
+  versions only on runs scored by the same judge file.
+- **Calibrate before trusting it.** Compare its client decisions with your 👍/👎 on the same drafts.
+- **Model:** `judge.model` in `settings.yaml` (Opus 5.6, `effort: medium`). It is not the writer's
+  model, which reduces the judge favouring its own style. The bundled CLI does not know the model
+  yet and logs `unrecognized_model` on every call; that is harmless.
+- **Time and cost:** about 3 s for judge ① and 9-18 s for judge ②, run in parallel after each
+  draft. A 10-case batch, writer and judge, takes about 2.5 minutes at `concurrency: 3`.
+- **Not wired yet:** judge v2's `pairwise` mode (two anonymous drafts of the same post, which would
+  you invite first).
 
 ### Screener evals
 
@@ -713,3 +811,11 @@ Restore: `docker compose exec -T db pg_restore -U upwork_scout -d <scratch_db> <
   ```
 
 - The poll handles one writer run at a time, so it pauses while a draft is being written.
+- **Follow-up task:** S5 (AI-native SDLC) jobs, and jobs the screener failed on, reach the writer
+  with no case studies: [case-studies/index.yaml](case-studies/index.yaml) routes nothing to S5 and
+  an unscreened job has no specialization. Needs an S5 portfolio case (Claude Code / coding-agent
+  delivery), and a decision on what an unscreened job gets.
+- **Future improvement:** the writer gets every routed case in full (1,000-2,400 words per draft
+  at 16 cases). As the portfolio grows to dozens of cases, switch to a catalog in the prompt
+  (title and `writer_use` per case) plus a `read_case` tool the writer calls for the one case it
+  picks. That costs one extra turn per draft, so it pays off only once the routed sets get large.

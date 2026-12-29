@@ -55,7 +55,7 @@ def test_proposal_length_bounds():
     ctx = _ctx("writer")
     assert _submit_proposal(ctx, proposal="too short")["success"] is False
     assert _submit_proposal(ctx, proposal="x" * 400)["success"] is True
-    assert ctx.result == {"proposal": "x" * 400, "ignored_instructions": []}
+    assert ctx.result == {"proposal": "x" * 400, "ignored_instructions": [], "needs_input": []}
 
 
 def test_proposal_records_the_post_instructions_it_ignored():
@@ -65,11 +65,18 @@ def test_proposal_records_the_post_instructions_it_ignored():
     assert _submit_proposal(ctx, proposal="x" * 400, ignored_instructions=["a"] * 6)["success"] is False
 
 
-def test_proposal_must_stay_below_350_words():
-    ctx = _ctx("writer")
-    result = _submit_proposal(ctx, proposal="word " * 350)
-    assert result["success"] is False and "got 350" in result["error"]
-    assert _submit_proposal(ctx, proposal="word " * 349)["success"] is True
+def test_proposal_is_at_most_200_words():
+    ctx = RunContext(run_id="r", job_id="j", role="writer")
+    assert _submit_proposal(ctx, proposal="word " * 200)["success"]
+    result = _submit_proposal(ctx, proposal="word " * 201)
+    assert result["success"] is False and "got 201" in result["error"]
+
+
+def test_needs_input_is_recorded_for_the_operator():
+    ctx = RunContext(run_id="r", job_id="j", role="writer")
+    assert _submit_proposal(ctx, proposal="x" * 400, needs_input=[" WhatsApp project link ", ""])["success"]
+    assert ctx.result["needs_input"] == ["WhatsApp project link"]
+    assert _submit_proposal(ctx, proposal="x" * 400, needs_input=["a"] * 6)["success"] is False
 
 
 async def test_wrapper_never_raises_on_bad_arguments():

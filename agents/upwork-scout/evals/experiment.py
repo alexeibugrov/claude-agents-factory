@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import hashlib
 import json
 import re
 from datetime import datetime, timezone
@@ -56,11 +57,14 @@ def _check_asserts(checks: dict[str, Any]) -> list[dict[str, Any]]:
     return asserts
 
 
-def _test(case: datasets.Case, ds: datasets.Dataset, role: str = "writer") -> dict[str, Any]:
+def _test(case: datasets.Case, ds: datasets.Dataset, cfg: AgentConfig, role: str = "writer") -> dict[str, Any]:
     # Vars are the viewer's columns: only what the reviewer reads. The raw record rides in metadata.
     shown = {"case_id": case.id, "job": _job_display(case)}
     if role == "writer":
         shown["operator_instructions"] = case.operator_instructions or ""
+        spec = case.metadata.get("specialization")
+        routed = [case_id for case_id, _ in cfg.case_studies.for_specialization(spec)]
+        shown["case_studies"] = f"{spec or 'unscreened'}: {', '.join(routed) or 'none'}"
     return {
         "description": case.id,
         "vars": shown,
@@ -75,6 +79,17 @@ def _test(case: datasets.Case, ds: datasets.Dataset, role: str = "writer") -> di
             "reference": case.reference or "",
         },
     }
+
+
+def _case_studies_manifest(cfg: AgentConfig) -> dict[str, Any] | None:
+    """The routing table and every case.md it reads, hashed: the writer's portfolio this batch ran on."""
+    if not cfg.case_studies_index:
+        return None
+    index = AGENT_CONFIG.parent / cfg.case_studies_index
+    digest = hashlib.sha256(index.read_bytes())
+    for case_id in sorted(cfg.case_studies.texts):
+        digest.update((index.parent / case_id / "case.md").read_bytes())
+    return {"index": rel(index), "case_ids": sorted(cfg.case_studies.texts), "sha256": digest.hexdigest()}
 
 
 def manifest(
@@ -100,6 +115,7 @@ def manifest(
             "sha256": file_sha256(prompt_path),
         },
         "about_me": {"path": rel(about_me_path), "sha256": file_sha256(about_me_path)} if about_me_path else None,
+        "case_studies": _case_studies_manifest(cfg),
         "dataset": ds.manifest(),
         "agent": {
             "config_path": rel(AGENT_CONFIG),
@@ -118,9 +134,34 @@ def manifest(
     }
 
 
+def _judge_manifest(run_id: str) -> dict[str, Any]:
+    """The judge this batch is scored with: its frozen prompt, hashed, and its model."""
+    j = settings()["judge"]
+    path = EVALS_DIR / j["prompt_file"]
+    return {**j, "prompt_file": rel(path), "sha256": file_sha256(path), "out_dir": rel(RUNS_DIR / run_id / "judge")}
+
+
+def _judge_assert(m: dict[str, Any], about_me: dict[str, Any] | None) -> dict[str, Any]:
+    # Weight 0: named metrics beside the human review; Promptfoo forces the assertion to pass.
+    j = m["judge"]
+    return {
+        "type": "python",
+        "metric": "judge",
+        "weight": 0,
+        "value": f"file://{(EVALS_DIR / 'judge.py').resolve()}",
+        "config": {
+            "agent_config": str(AGENT_CONFIG.resolve()),
+            "about_me_file": str((EVALS_DIR.parent / about_me["path"]).resolve()) if about_me else None,
+            "out_dir": str((EVALS_DIR.parent / j["out_dir"]).resolve()),
+            "judge": {**j, "prompt_file": str((EVALS_DIR.parent / j["prompt_file"]).resolve())},
+        },
+    }
+
+
 def build_config(m: dict[str, Any], prompt_text: str, ds: datasets.Dataset, concurrency: int) -> dict[str, Any]:
     s = settings().get("provider") or {}
     p, d, role = m["prompt"], m["dataset"], m["role"]
+    cfg = AgentConfig.load(AGENT_CONFIG)
     about_me = m.get("about_me")
     return {
         "description": f"{role} {p['path']}@{p['sha']} on {d['id']}@{d['version']} ({d['split']}) {m['run_id']}",
@@ -148,8 +189,11 @@ def build_config(m: dict[str, Any], prompt_text: str, ds: datasets.Dataset, conc
                 },
             }
         ],
-        "defaultTest": {"assert": [{"type": "javascript", "metric": REVIEW_METRIC, "value": PENDING_REVIEW}]},
-        "tests": [_test(c, ds, role) for c in ds.cases],
+        "defaultTest": {
+            "assert": [{"type": "javascript", "metric": REVIEW_METRIC, "value": PENDING_REVIEW}]
+            + ([_judge_assert(m, about_me)] if m.get("judge") else [])
+        },
+        "tests": [_test(c, ds, cfg, role) for c in ds.cases],
         "evaluateOptions": {"maxConcurrency": concurrency, "cache": m["promptfoo"]["cache"]},
         "sharing": False,
     }
@@ -165,6 +209,7 @@ def run(
     cache: bool = False,
     cases: list[str] | None = None,
     repeat: int = 1,
+    judge: bool = True,
 ) -> dict[str, Any]:
     prompt_text = load_prompt(prompt_path)
     ds = datasets.load(dataset_path)
@@ -190,6 +235,8 @@ def run(
     m = manifest(run_id, prompt_path, prompt_text, ds, cache, role, about_me_path)
     m["filter_cases"] = cases or None
     m["repeat"] = repeat
+    # Writer drafts only; settings.yaml judge.enabled is the default, --no-judge the per-run opt-out.
+    m["judge"] = _judge_manifest(run_id) if judge and role == "writer" and settings()["judge"]["enabled"] else None
     manifest_path = run_dir / "manifest.json"
     manifest_path.write_text(json.dumps(m, indent=2) + "\n")
     config_path = run_dir / "promptfooconfig.yaml"

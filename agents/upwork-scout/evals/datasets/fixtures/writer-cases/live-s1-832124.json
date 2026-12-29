@@ -1,0 +1,73 @@
+{
+  "url": "https://www.upwork.com/jobs/~022135447713092832124",
+  "jobId": "2135447713092832124",
+  "title": "Principal Software Engineer for an Independent Portal Launch Review",
+  "skills": [
+    "Code Review",
+    "Web Development",
+    "API"
+  ],
+  "source": "upwork.com",
+  "jobType": "HOURLY",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022135447713092832124",
+  "salaryMax": null,
+  "salaryMin": null,
+  "scrapedAt": "2026-12-22T18:54:02.336Z",
+  "changeType": "NEW",
+  "createTime": "2026-12-22T18:49:44.569Z",
+  "lastSeenAt": "2026-12-22T18:54:02.336Z",
+  "repostOfId": null,
+  "salaryType": "HOURLY",
+  "contentHash": "65a46cd41a586d2445239d2017e8efae83b4c3a054dc4b34b04ceae4d34e6134",
+  "description": "We’re looking for an independent principal software engineer to assess whether a customer portal is ready for a limited pilot. The portal was built with substantial AI assistance. We need a hands-on review of the application code, cloud configuration, and operational safeguards, with findings tied to business impact.\n\nRequired\n• At least 20 years of professional software engineering experience.\n• Hands-on cloud engineering and experience operating production web applications.\n• Prior independent architecture or launch-readiness reviews covering application security, third-party integrations, and recovery.\n\nReview scope\n• Assess Monday.com integration permissions, what portal workflows can change, how writes handle retries and partial failures, and how the team can disable writebacks quickly.\n• Review Supabase/PostgreSQL client-data isolation and row-level security, server-side authorization, and Microsoft sign-in and role mapping.\n• Review deployment safeguards, monitoring and audit logs, and the evidence for rolling back a release and recovering data.\n\nDeliverables\n• Give us a one-page recommendation on whether to proceed with a limited pilot, plus a prioritized findings list with evidence, business impact, and recommended fixes.\n• Start with a read-only code and configuration review. Validate controls in an isolated staging environment using synthetic data. Quote verification of release-blocking fixes as a separate milestone.\n\nPlease include your earliest start date, estimated turnaround, fixed-price quote, and a redacted sample or brief example of a comparable review. Describe how you’ve assessed a business-critical integration that writes to another system.",
+  "firstSeenAt": "2026-12-22T18:54:02.336Z",
+  "publishTime": "2026-12-22T18:49:50.804Z",
+  "budgetAmount": null,
+  "clientRating": 0,
+  "clientCountry": "United States",
+  "enterpriseJob": null,
+  "personsToHire": 1,
+  "budgetCurrency": null,
+  "customJobScore": 2.5,
+  "engagementType": "PART_TIME",
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "1031626725422252032",
+      "name": "Code Review",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626795211276288",
+      "name": "Web Development",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1110580482322976768",
+      "name": "API",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": "We’re looking for an independent principal software engineer to assess whether a customer portal is ready for a limited pilot. The portal was built with substantial AI assistance. We need a hands-on review of the application code, cloud configuration, and operational safeguards, with findings tied to business impact.\n\nRequired\n• At least 20 years of professional software engineering experience.\n• Hands-on cloud engineering and experience operating production web applications.\n• Prior independent architecture or launch-readiness reviews covering application security, third-party integrations, and recovery.\n\nReview scope\n• Assess Monday.com integration permissions, what portal workflows can change, how writes handle retries and partial failures, and how the team can disable writebacks quickly.\n• Review Supabase/PostgreSQL client-data isolation and row-level security, server-side authorization, and Microsoft sign-in and role mapping.\n• Review deployment safeguards, monitoring and audit logs, and the evidence for rolling back a release and recovering data.\n\nDeliverables\n• Give us a one-page recommendation on whether to proceed with a limited pilot, plus a prioritized findings list with evidence, business impact, and recommended fixes.\n• Start with a read-only code and configuration review. Validate controls in an isolated staging environment using synthetic data. Quote verification of release-blocking fixes as a separate milestone.\n\nPlease include your earliest start date, estimated turnaround, fixed-price quote, and a redacted sample or brief example of a comparable review. Describe how you’ve assessed a business-critical integration that writes to another system.",
+  "experienceLevel": "ExpertLevel",
+  "hourlyBudgetMax": null,
+  "hourlyBudgetMin": null,
+  "totalApplicants": 1,
+  "clientTotalSpent": 16094.64,
+  "repostDetectedAt": null,
+  "clientCountryCode": "USA",
+  "clientReviewCount": 0,
+  "sourcingTimestamp": null,
+  "engagementDuration": "Less than 1 month",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "We’re looking for an independent principal software engineer to assess whether a customer portal is ready for a limited pilot. The portal was built with substantial AI assistance. We need a hands-on review of the application code, cloud configuration, and operational safeguards, with findings tied to business impact.\n\nRequired\n• At least 20 years of professional software engineering experience.\n• Hands-on cloud engineering and experience operating production web applications.\n• Prior independent architecture or launch-readiness reviews covering application security, third-party integrations, and recovery.\n\nReview scope\n• Assess Monday.com integration permissions, what portal workflows can change, how writes handle retries and partial failures, and how the team can disable writebacks quickly.\n• Review Supabase/PostgreSQL client-data isolation and row-level security, server-side authorization, and Microsoft sign-in and role mapping.\n• Review deployment safeguards, monitoring and audit logs, and the evidence for rolling back a release and recovering data.\n\nDeliverables\n• Give us a one-page recommendation on whether to proceed with a limited pilot, plus a prioritized findings list with evidence, business impact, and recommended fixes.\n• Start with a read-only code and configuration review. Validate controls in an isolated staging environment using synthetic data. Quote verification of release-blocking fixes as a separate milestone.\n\nPlease include your earliest start date, estimated turnaround, fixed-price quote, and a redacted sample or brief example of a comparable review. Describe how you’ve assessed a business-critical integration that writes to another system.",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": true,
+  "engagementDurationWeeks": 3,
+  "clientHasFinancialPrivacy": null
+}

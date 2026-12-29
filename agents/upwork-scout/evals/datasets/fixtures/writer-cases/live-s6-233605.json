@@ -1,0 +1,157 @@
+{
+  "url": "https://www.upwork.com/jobs/~022136062153939233605",
+  "jobId": "2136062153939233605",
+  "title": "GCP SaaS Saudi Arabia",
+  "skills": [
+    "Database",
+    "Administrate",
+    "Database Management",
+    "Management Skills",
+    "Business Management",
+    "Database Management System",
+    "Design Mockup",
+    "Microsoft Excel",
+    "Project Management",
+    "Microsoft Project",
+    "Cloud Run",
+    "Kubernetes",
+    "Amazon EC2",
+    "Amazon S3",
+    "Google Cloud Platform"
+  ],
+  "source": "upwork.com",
+  "jobType": "HOURLY",
+  "premium": null,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022136062153939233605",
+  "salaryMax": null,
+  "salaryMin": null,
+  "scrapedAt": "2026-12-24T11:39:02.673Z",
+  "changeType": "NEW",
+  "createTime": "2026-12-24T11:31:18.661Z",
+  "lastSeenAt": "2026-12-24T11:39:02.673Z",
+  "repostOfId": null,
+  "salaryType": "HOURLY",
+  "contentHash": "34161500eaec918ba13f8c072de30bfb642e99299eedab2694388d253249b616",
+  "description": "We need someone to help us manage the cloud service hosted on GCP",
+  "firstSeenAt": "2026-12-24T11:39:02.673Z",
+  "publishTime": "2026-12-24T11:31:21.490Z",
+  "budgetAmount": null,
+  "clientRating": null,
+  "clientCountry": null,
+  "enterpriseJob": null,
+  "personsToHire": null,
+  "budgetCurrency": null,
+  "customJobScore": null,
+  "engagementType": "PART_TIME",
+  "salaryCurrency": null,
+  "skillsDetailed": [
+    {
+      "uid": "1110580541227782144",
+      "name": "Database",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626709366456320",
+      "name": "Administrate",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626729587195904",
+      "name": "Database Management",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626756011311104",
+      "name": "Management Skills",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626722012282880",
+      "name": "Business Management",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626730702880768",
+      "name": "Database Management System",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1504884975746416641",
+      "name": "Design Mockup",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626758615973888",
+      "name": "Microsoft Excel",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1159768552024055808",
+      "name": "Project Management",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626759073153024",
+      "name": "Microsoft Project",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1733104401067163657",
+      "name": "Cloud Run",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626753024966656",
+      "name": "Kubernetes",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626711912398848",
+      "name": "Amazon EC2",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626712239554560",
+      "name": "Amazon S3",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626742031695872",
+      "name": "Google Cloud Platform",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": "We need someone to help us manage the cloud service hosted on GCP",
+  "experienceLevel": "IntermediateLevel",
+  "hourlyBudgetMax": null,
+  "hourlyBudgetMin": null,
+  "totalApplicants": null,
+  "clientTotalSpent": null,
+  "repostDetectedAt": null,
+  "clientCountryCode": null,
+  "clientReviewCount": null,
+  "sourcingTimestamp": null,
+  "engagementDuration": "Less than 1 month",
+  "clientSpentCurrency": null,
+  "descriptionMarkdown": "We need someone to help us manage the cloud service hosted on GCP",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": null,
+  "engagementDurationWeeks": 3,
+  "clientHasFinancialPrivacy": null
+}

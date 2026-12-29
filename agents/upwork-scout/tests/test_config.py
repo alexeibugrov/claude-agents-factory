@@ -78,7 +78,7 @@ def test_committed_prompts_are_versioned_files():
     cfg = AgentConfig.load()
     for role in (cfg.screener, cfg.writer):
         assert re.fullmatch(rf"prompts/{role.name}/v\d+\.md", role.system_prompt_file or ""), role.prompt_ref
-        assert re.fullmatch(r"prompts/about-me/v\d+\.md", role.about_me_file or ""), role.prompt_ref
+        assert re.fullmatch(r"prompts/about-me/(writer-)?v\d+\.md", role.about_me_file or ""), role.prompt_ref
 
 
 def test_about_me_is_appended_to_every_role_and_in_its_sha(tmp_path):
@@ -94,6 +94,15 @@ def test_about_me_is_appended_to_every_role_and_in_its_sha(tmp_path):
     assert cfg.writer.prompt_sha != AgentConfig.from_dict(_cfg()).writer.prompt_sha
     # Without about_me_file, nothing is appended.
     assert AgentConfig.from_dict(_cfg()).writer.full_prompt == "write"
+
+
+def test_a_role_about_me_replaces_the_shared_one_for_that_role(tmp_path):
+    (tmp_path / "shared.md").write_text("SHARED")
+    (tmp_path / "own.md").write_text("OWN")
+    data = {**_cfg(**{"writer.about_me_file": "own.md"}), "about_me_file": "shared.md"}
+    cfg = AgentConfig.from_dict(data, base_dir=tmp_path)
+    assert (cfg.writer.about_me, cfg.screener.about_me) == ("OWN", "SHARED")
+    assert cfg.writer.prompt_ref.startswith("inline+own.md@")
 
 
 def test_missing_about_me_file_fails_at_load(tmp_path):

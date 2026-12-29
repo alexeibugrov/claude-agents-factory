@@ -12,6 +12,10 @@ agent:
 # The shared document about the operator, appended to every role's prompt. A change is a new vN file.
 about_me_file: prompts/about-me/v1.md
 
+# The portfolio's routing table: the writer gets only the case studies listed for the job's
+# screened specialization (case-studies/<id>/case.md). Baked into the image, unlike prompts/.
+case_studies_index: case-studies/index.yaml
+
 # Agent 1: rates how well each new job matches the operator's experience, 0-5. Every job is still
 # offered, with its rating; runs only while settings.pipeline.screening_enabled is true.
 screener:
@@ -28,9 +32,10 @@ writer:
   fallback_model: claude-sonnet-5-5
   effort: medium        # low | medium | high | xhigh | max; max measured ~10 min per proposal
   timeout_s: 1200       # a run past this fails and is retried (max_attempts)
-  max_turns: 8          # each over-long submit is rejected with the word count and costs a turn
+  max_turns: 8          # each over-long submit (> 200 words) is rejected with the count and costs a turn
   max_budget_usd: null
-  system_prompt_file: prompts/writer/v6.md   # the live version: a change is a new vN file, rollback is this line
+  system_prompt_file: prompts/writer/v16.md   # the live version: a change is a new vN file, rollback is this line
+  about_me_file: prompts/about-me/writer-v2.md  # replaces the shared ABOUT ME: certifications, no project history
 
 # Agent-specific knobs, available as typed config (agent/config.py). Anything secret belongs in .env.
 settings:

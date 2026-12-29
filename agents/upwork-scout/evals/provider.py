@@ -19,7 +19,7 @@ from agent.config import AgentConfig  # noqa: E402
 from agent.context import RunContext  # noqa: E402
 from agent.loop import run_once  # noqa: E402
 from agent.pipeline import _is_rate_limit  # noqa: E402
-from agent.render import IGNORED_HEADER, screener_prompt, writer_prompt  # noqa: E402
+from agent.render import IGNORED_HEADER, NEEDS_INPUT_HEADER, screener_prompt, writer_prompt  # noqa: E402
 from agent.store import map_record  # noqa: E402
 
 # Per role: the submit tool, and the result key a successful submit records.
@@ -44,10 +44,14 @@ async def call_api(prompt: str, options: dict[str, Any], context: dict[str, Any]
     record = json.loads((context.get("test") or {}).get("metadata", {})["job_record"])
     job = map_record(record)
     job["job_id"] = str(record.get("jobId") or case_vars["case_id"])
+    # As production: the writer gets the case studies for the screened specialization, here the
+    # case's metadata (a dataset built from screened jobs records it).
+    specialization = (context.get("test") or {}).get("metadata", {}).get("specialization")
+    cases = cfg.case_studies.for_specialization(specialization) if role_name == "writer" else []
     if role_name == "screener":
         user_message = screener_prompt(job)
     else:
-        user_message = writer_prompt(job, case_vars.get("operator_instructions") or None)
+        user_message = writer_prompt(job, case_vars.get("operator_instructions") or None, case_studies=cases)
     tool, key = _SUBMIT[role_name]
 
     # As production: a failed run is retried as a fresh run, up to pipeline.max_attempts.
@@ -74,6 +78,8 @@ async def call_api(prompt: str, options: dict[str, Any], context: dict[str, Any]
         "failed_attempts": failed,
         "submit_attempts": sum(1 for e in run["tool_executions"] if e["tool"] == tool),
         "user_message": user_message,
+        "specialization": specialization,
+        "case_studies": [case_id for case_id, _ in cases],
     }
     if role_name == "screener":
         score, reason, spec = ctx.result.get("score"), ctx.result.get("reason"), ctx.result.get("specialization")
@@ -88,10 +94,17 @@ async def call_api(prompt: str, options: dict[str, Any], context: dict[str, Any]
             output = "\n".join(lines)
     else:
         proposal, ignored = ctx.result.get("proposal"), ctx.result.get("ignored_instructions") or []
+        needs = ctx.result.get("needs_input") or []
         notes = "\n".join(ignored) or None
-        metadata.update(proposal=proposal, words=len(proposal.split()) if proposal else None, notes_for_operator=notes)
-        # The draft as Telegram delivers it, then its warning, if any (Telegram sends that first).
+        metadata.update(
+            proposal=proposal,
+            words=len(proposal.split()) if proposal else None,
+            notes_for_operator=notes,
+            needs_input=needs,
+        )
+        # The draft as Telegram delivers it, then its warnings, if any (Telegram sends those first).
         warning = f"\n\n{IGNORED_HEADER}" + "".join(f"\n- {i}" for i in ignored) if ignored else ""
+        warning += f"\n\n{NEEDS_INPUT_HEADER}" + "".join(f"\n- {i}" for i in needs) if needs else ""
         output = proposal and proposal + warning
     if run["status"] != "COMPLETED" or not output:
         error = run.get("error") or f"the {role_name} finished without a successful {tool}"

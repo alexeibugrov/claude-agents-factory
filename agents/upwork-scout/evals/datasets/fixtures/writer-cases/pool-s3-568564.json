@@ -1,0 +1,121 @@
+{
+  "url": "https://www.upwork.com/jobs/~022115050644041568564",
+  "jobId": "2115050644041568564",
+  "title": "Claude Architect (freelance, remote, full-time hours)",
+  "skills": [
+    "Claude",
+    "Claude Code",
+    "Model Context Protocol (MCP)",
+    "Claude Skills",
+    "AI Agent Development",
+    "Multi-Agent Systems",
+    "Python",
+    "TypeScript",
+    "Solution Architecture",
+    "AI Governance"
+  ],
+  "source": "upwork.com",
+  "jobType": "HOURLY",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022115050644041568564",
+  "salaryMax": 80,
+  "salaryMin": 25,
+  "scrapedAt": "2026-10-27T12:01:59.716Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-27T11:59:04.497Z",
+  "lastSeenAt": "2026-10-27T12:01:59.716Z",
+  "repostOfId": null,
+  "salaryType": "HOURLY",
+  "contentHash": "e2af3c5ff0cb50a7e32bda58619006733ce9d399ed2360ed14d3cc039ec5e209",
+  "description": "We're Third Republic and AI Republic, specialist Salesforce and AI recruitment firms with teams in London, New York and Denver. We're making Claude the operating system our recruitment consultants work through every day, and we've already built a lot in-house.\n\nWe want a certified Claude architect who has done this before at another organisation, and who still builds. You'll set the architecture and standards for how we use Claude across the business, then build the core of it alongside our developers.\n\nWHAT YOU'LL DO\n- Design how Claude, skills, agents and MCP servers fit together across the business\n- Build the hardest parts yourself: MCP servers, multi-step agents, skills and system integrations\n- Set the standards for how skills are built, tested, versioned and released\n- Own access and governance, so the right people get the right capabilities\n- Choose models and keep cost and quality in check\n- Write specs our developers can build from, and review their work\n\nWHAT YOU'LL BRING\n- Claude Certified Architect (Professional preferred, Foundations at minimum)\n- A Claude rollout across a whole organisation: licences, skills, connectors, governance and adoption\n- Production agentic systems shipped with Claude Code, the Agent SDK, the API and MCP, including MCP servers you built\n- Strong engineering foundations: Python or TypeScript, REST APIs, Git, hosting and monitoring\n- Judgement on when a rule belongs in code rather than a prompt, and how to test agents properly\n- Clear written English\n\nNICE TO HAVE\n- Recruitment, staffing or CRM experience\n- Sales and outbound tooling, data enrichment or telephony APIs\n- Working hours that overlap with both London and New York\n\nTHE ENGAGEMENT\nFreelance contract, about 40 hours a week, remote, with a daily overlap with UK hours. We start with a paid trial project.\n\nPlease answer the screening questions in full. Proposals without answers won't be reviewed.",
+  "firstSeenAt": "2026-10-27T12:01:59.716Z",
+  "publishTime": "2026-10-27T11:59:10.896Z",
+  "budgetAmount": null,
+  "clientRating": 5,
+  "clientCountry": "United Kingdom",
+  "enterpriseJob": false,
+  "personsToHire": 0,
+  "budgetCurrency": null,
+  "customJobScore": 2.85,
+  "engagementType": "FULL_TIME",
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "1691099315571273728",
+      "name": "Claude",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "2096951345291300864",
+      "name": "Claude Code",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "2098024707689533440",
+      "name": "Model Context Protocol (MCP)",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "2098024761863163904",
+      "name": "Claude Skills",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1691099314245873665",
+      "name": "AI Agent Development",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "2098024779944808448",
+      "name": "Multi-Agent Systems",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "996364628025274386",
+      "name": "Python",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "996364628025274389",
+      "name": "TypeScript",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626781638508544",
+      "name": "Solution Architecture",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1716813215171096576",
+      "name": "AI Governance",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "experienceLevel": "ExpertLevel",
+  "hourlyBudgetMax": 80,
+  "hourlyBudgetMin": 25,
+  "totalApplicants": 0,
+  "clientTotalSpent": 8994.95,
+  "repostDetectedAt": null,
+  "clientCountryCode": "GBR",
+  "clientReviewCount": 2,
+  "sourcingTimestamp": null,
+  "engagementDuration": "More than 6 months",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "We're Third Republic and AI Republic, specialist Salesforce and AI recruitment firms with teams in London, New York and Denver. We're making Claude the operating system our recruitment consultants work through every day, and we've already built a lot in-house.\n\nWe want a certified Claude architect who has done this before at another organisation, and who still builds. You'll set the architecture and standards for how we use Claude across the business, then build the core of it alongside our developers.\n\nWHAT YOU'LL DO\n- Design how Claude, skills, agents and MCP servers fit together across the business\n- Build the hardest parts yourself: MCP servers, multi-step agents, skills and system integrations\n- Set the standards for how skills are built, tested, versioned and released\n- Own access and governance, so the right people get the right capabilities\n- Choose models and keep cost and quality in check\n- Write specs our developers can build from, and review their work\n\nWHAT YOU'LL BRING\n- Claude Certified Architect (Professional preferred, Foundations at minimum)\n- A Claude rollout across a whole organisation: licences, skills, connectors, governance and adoption\n- Production agentic systems shipped with Claude Code, the Agent SDK, the API and MCP, including MCP servers you built\n- Strong engineering foundations: Python or TypeScript, REST APIs, Git, hosting and monitoring\n- Judgement on when a rule belongs in code rather than a prompt, and how to test agents properly\n- Clear written English\n\nNICE TO HAVE\n- Recruitment, staffing or CRM experience\n- Sales and outbound tooling, data enrichment or telephony APIs\n- Working hours that overlap with both London and New York\n\nTHE ENGAGEMENT\nFreelance contract, about 40 hours a week, remote, with a daily overlap with UK hours. We start with a paid trial project.\n\nPlease answer the screening questions in full. Proposals without answers won't be reviewed.",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": true,
+  "engagementDurationWeeks": 52,
+  "clientHasFinancialPrivacy": false
+}

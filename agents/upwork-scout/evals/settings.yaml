@@ -2,7 +2,7 @@
 # ../agent_config.yaml (model, effort, limits); only its prompt is varied by an eval run.
 
 provider:
-  concurrency: 2          # writer runs in parallel; each is a full SDK session on the subscription
+  concurrency: 3          # cases in parallel (writer, then its 2 judges); each is an SDK session on the subscription
   timeout_ms: 1500000     # per case; above agent_config's writer.timeout_s (1200 s) on purpose
 
 # The prompt editor (`python -m evals propose`): a separate model that reads a reviewed batch and
@@ -12,3 +12,14 @@ editor:
   effort: high            # low | medium | high | xhigh | max
   max_turns: 6            # one submit; the slack absorbs a rejected submission and a retry
   timeout_s: 1800
+
+# The LLM judge (judge.py): two fresh sessions per writer draft, scored as a hiring client would.
+# Frozen while writer versions are compared: a new judge prompt is a new file, never an edit.
+judge:
+  enabled: true           # `run --no-judge` skips it for one batch
+  prompt_file: judges/upwork-judge-v2.txt
+  model: claude-opus-5-6   # not the writer's model (Opus 5.5)
+  effort: medium
+  timeout_s: 600          # per judge session
+  preview_chars: 100      # the opening a client sees in the list (judge v2 reads 100 characters)
+  word_limit: 200         # the writer's hard cap (agent/tools.py MAX_PROPOSAL_WORDS)

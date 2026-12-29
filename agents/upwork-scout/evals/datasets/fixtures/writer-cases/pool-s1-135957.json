@@ -1,0 +1,86 @@
+{
+  "url": "https://www.upwork.com/jobs/~022113876469357135957",
+  "jobId": "2113876469357135957",
+  "title": "AI-based SaaS Platform Cofounder & Fractional CTO",
+  "skills": [
+    "Software Architecture",
+    "Machine Learning",
+    "Cloud Architecture",
+    "Data Engineering",
+    "DevOps"
+  ],
+  "source": "upwork.com",
+  "jobType": "FIXED",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022113876469357135957",
+  "salaryMax": 25000,
+  "salaryMin": 25000,
+  "scrapedAt": "2026-10-24T06:42:46.632Z",
+  "changeType": "NEW",
+  "createTime": "2026-10-24T06:13:19.270Z",
+  "lastSeenAt": "2026-10-24T06:42:46.632Z",
+  "repostOfId": null,
+  "salaryType": "FIXED",
+  "contentHash": "a224fadf64a6933067a4a706a2a7e89df695b8255de2401d867604143d78475e",
+  "description": "We’re a bootstrapped startup seeking a Fractional CTO to guide the development of an AI-powered SaaS platform for SMEs management. \n\nYou’ll shape our technical direction and oversee product development, with a focus on scalability and innovation. Responsibilities include defining the solution architecture and reviewing code. Writing code is not required.\n\nWe already have a working AI workflow, a functional UI mockup and a test client.\n\nThe platform is being designed to be system agnostic and the architecture has to be designed to be able to onboard end and shut off integrations rapidly.\n\nRequired experience\n- Experience as a CTO or senior technical leader at a B2B SaaS company\n- Delivered AI/ML products\n- Experience with platform-agnostic architecture and integration layers\n- Ability to explain technical decisions to non-technical cofounders\n\nCurrent plan\n- Scoping and planning - 1-2 months\n- Weekly guidance - 6 months\n- Review, User acceptance testing & Launch - 3 months",
+  "firstSeenAt": "2026-10-24T06:42:46.632Z",
+  "publishTime": "2026-10-24T06:15:27.953Z",
+  "budgetAmount": 25000,
+  "clientRating": 5,
+  "clientCountry": "Germany",
+  "enterpriseJob": false,
+  "personsToHire": 0,
+  "budgetCurrency": "USD",
+  "customJobScore": 4.5,
+  "engagementType": null,
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "1640760586567528448",
+      "name": "Software Architecture",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626755474440192",
+      "name": "Machine Learning",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1270387306804789248",
+      "name": "Cloud Architecture",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1559203830655479808",
+      "name": "Data Engineering",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626731499798528",
+      "name": "DevOps",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "experienceLevel": "IntermediateLevel",
+  "hourlyBudgetMax": null,
+  "hourlyBudgetMin": null,
+  "totalApplicants": 50,
+  "clientTotalSpent": 18165.68,
+  "repostDetectedAt": null,
+  "clientCountryCode": "DEU",
+  "clientReviewCount": 10,
+  "sourcingTimestamp": null,
+  "engagementDuration": "3 to 6 months",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "We’re a bootstrapped startup seeking a Fractional CTO to guide the development of an AI-powered SaaS platform for SMEs management. \n\nYou’ll shape our technical direction and oversee product development, with a focus on scalability and innovation. Responsibilities include defining the solution architecture and reviewing code. Writing code is not required.\n\nWe already have a working AI workflow, a functional UI mockup and a test client.\n\nThe platform is being designed to be system agnostic and the architecture has to be designed to be able to onboard end and shut off integrations rapidly.\n\nRequired experience\n- Experience as a CTO or senior technical leader at a B2B SaaS company\n- Delivered AI/ML products\n- Experience with platform-agnostic architecture and integration layers\n- Ability to explain technical decisions to non-technical cofounders\n\nCurrent plan\n- Scoping and planning - 1-2 months\n- Weekly guidance - 6 months\n- Review, User acceptance testing & Launch - 3 months",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": true,
+  "engagementDurationWeeks": 18,
+  "clientHasFinancialPrivacy": false
+}

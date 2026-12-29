@@ -1,0 +1,94 @@
+{
+  "url": "https://www.upwork.com/jobs/~022135498755941870405",
+  "jobId": "2135498755941870405",
+  "title": "Lead AI Solution Architect for Enterprise Claude and OpenAI Projects",
+  "skills": [
+    "Artificial Intelligence",
+    "Generative AI",
+    "AI Model Integration",
+    "Machine Learning",
+    "Cloud Computing",
+    "API"
+  ],
+  "source": "upwork.com",
+  "jobType": "FIXED",
+  "premium": false,
+  "isRepost": false,
+  "portalUrl": "https://www.upwork.com/jobs/~022135498755941870405",
+  "salaryMax": 400,
+  "salaryMin": 400,
+  "scrapedAt": "2026-12-22T23:39:01.959Z",
+  "changeType": "UPDATED",
+  "createTime": "2026-12-22T22:12:34.115Z",
+  "lastSeenAt": "2026-12-22T23:39:01.959Z",
+  "repostOfId": null,
+  "salaryType": "FIXED",
+  "contentHash": "79a54c2315ce7e059d8ba7f66e41613ade69c605fccf5f729d849a17e3fd24f0",
+  "description": "Seven Summits AI is building a contractor bench for enterprise-scale AI transformation. We are looking for a lead solution architect experienced in designing and integrating solutions using Claude and OpenAI, who could be available on call as projects develop.\n\nWe'll start with a paid, fixed-price architecture exercise using a fictional enterprise workflow. For the $400 initial scope, provide an architecture diagram and a concise 2–3 page brief, plus a walkthrough. Cover system and data flows, integrations, model choices and trade-offs, security and access controls, governance, evaluation and monitoring, human oversight, and a phased implementation plan with risks and assumptions. No production access or confidential client data is required.\n\nWe are looking for demonstrated enterprise delivery experience, clear communication with technical and business stakeholders, and the ability to work with AI engineers and integration specialists.\n\nIn your proposal, share 1–2 relevant anonymized enterprise examples, your specific role, the tools and models used, your availability, and your rates for potential later on-call work. Tell us how you would approach the exercise and whether the proposed scope and budget work for you. Any future work would depend on project needs and a separate agreement; ongoing work is not guaranteed.\n\nCertification: A current, verifiable Claude or OpenAI certification is required. Include a public verification link in your proposal. Course completion badges do not count as certification.\n\nExercise workflow: A fictional financial services company receives service requests from its CRM. The system checks each request against sample policy text and drafts a case summary with a recommended next step. Staff approve, edit or reject every draft. Your design should cover this workflow at enterprise scale. We will share the written brief before awarding the exercise.\n\nTerms: The due date, acceptance criteria, ownership of the work and confidentiality will be set out in the offer for you to review before accepting. Tell us if anyone else would do any of the work.\n\nPricing: The exercise is $400 fixed price. Future projects will be scoped and priced under separate agreements. Along with your rates, tell us whether you accept fixed-price work and how you price it.\n\n\nLocation: U.S.-based (onshore) resources only. Eastern time zone preferred.",
+  "firstSeenAt": "2026-12-22T22:24:01.669Z",
+  "publishTime": "2026-12-22T22:12:38.286Z",
+  "budgetAmount": 400,
+  "clientRating": null,
+  "clientCountry": "United States",
+  "enterpriseJob": null,
+  "personsToHire": 1,
+  "budgetCurrency": "USD",
+  "customJobScore": 0,
+  "engagementType": null,
+  "salaryCurrency": "USD",
+  "skillsDetailed": [
+    {
+      "uid": "1031626716094119936",
+      "name": "Artificial Intelligence",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1631308909400477696",
+      "name": "Generative AI",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1623716863997775872",
+      "name": "AI Model Integration",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626755474440192",
+      "name": "Machine Learning",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1031626724986044416",
+      "name": "Cloud Computing",
+      "highlighted": false,
+      "parentSkillUid": null
+    },
+    {
+      "uid": "1110580482322976768",
+      "name": "API",
+      "highlighted": false,
+      "parentSkillUid": null
+    }
+  ],
+  "descriptionHtml": "Seven Summits AI is building a contractor bench for enterprise-scale AI transformation. We are looking for a lead solution architect experienced in designing and integrating solutions using Claude and OpenAI, who could be available on call as projects develop.\n\nWe'll start with a paid, fixed-price architecture exercise using a fictional enterprise workflow. For the $400 initial scope, provide an architecture diagram and a concise 2–3 page brief, plus a walkthrough. Cover system and data flows, integrations, model choices and trade-offs, security and access controls, governance, evaluation and monitoring, human oversight, and a phased implementation plan with risks and assumptions. No production access or confidential client data is required.\n\nWe are looking for demonstrated enterprise delivery experience, clear communication with technical and business stakeholders, and the ability to work with AI engineers and integration specialists.\n\nIn your proposal, share 1–2 relevant anonymized enterprise examples, your specific role, the tools and models used, your availability, and your rates for potential later on-call work. Tell us how you would approach the exercise and whether the proposed scope and budget work for you. Any future work would depend on project needs and a separate agreement; ongoing work is not guaranteed.\n\nCertification: A current, verifiable Claude or OpenAI certification is required. Include a public verification link in your proposal. Course completion badges do not count as certification.\n\nExercise workflow: A fictional financial services company receives service requests from its CRM. The system checks each request against sample policy text and drafts a case summary with a recommended next step. Staff approve, edit or reject every draft. Your design should cover this workflow at enterprise scale. We will share the written brief before awarding the exercise.\n\nTerms: The due date, acceptance criteria, ownership of the work and confidentiality will be set out in the offer for you to review before accepting. Tell us if anyone else would do any of the work.\n\nPricing: The exercise is $400 fixed price. Future projects will be scoped and priced under separate agreements. Along with your rates, tell us whether you accept fixed-price work and how you price it.\n\n\nLocation: U.S.-based (onshore) resources only. Eastern time zone preferred.",
+  "experienceLevel": "ExpertLevel",
+  "hourlyBudgetMax": null,
+  "hourlyBudgetMin": null,
+  "totalApplicants": 10,
+  "clientTotalSpent": 0,
+  "repostDetectedAt": null,
+  "clientCountryCode": "USA",
+  "clientReviewCount": 0,
+  "sourcingTimestamp": null,
+  "engagementDuration": "Less than 1 month",
+  "clientSpentCurrency": "USD",
+  "descriptionMarkdown": "Seven Summits AI is building a contractor bench for enterprise-scale AI transformation. We are looking for a lead solution architect experienced in designing and integrating solutions using Claude and OpenAI, who could be available on call as projects develop.\n\nWe'll start with a paid, fixed-price architecture exercise using a fictional enterprise workflow. For the $400 initial scope, provide an architecture diagram and a concise 2–3 page brief, plus a walkthrough. Cover system and data flows, integrations, model choices and trade-offs, security and access controls, governance, evaluation and monitoring, human oversight, and a phased implementation plan with risks and assumptions. No production access or confidential client data is required.\n\nWe are looking for demonstrated enterprise delivery experience, clear communication with technical and business stakeholders, and the ability to work with AI engineers and integration specialists.\n\nIn your proposal, share 1–2 relevant anonymized enterprise examples, your specific role, the tools and models used, your availability, and your rates for potential later on-call work. Tell us how you would approach the exercise and whether the proposed scope and budget work for you. Any future work would depend on project needs and a separate agreement; ongoing work is not guaranteed.\n\nCertification: A current, verifiable Claude or OpenAI certification is required. Include a public verification link in your proposal. Course completion badges do not count as certification.\n\nExercise workflow: A fictional financial services company receives service requests from its CRM. The system checks each request against sample policy text and drafts a case summary with a recommended next step. Staff approve, edit or reject every draft. Your design should cover this workflow at enterprise scale. We will share the written brief before awarding the exercise.\n\nTerms: The due date, acceptance criteria, ownership of the work and confidentiality will be set out in the offer for you to review before accepting. Tell us if anyone else would do any of the work.\n\nPricing: The exercise is $400 fixed price. Future projects will be scoped and priced under separate agreements. Along with your rates, tell us whether you accept fixed-price work and how you price it.\n\n\nLocation: U.S.-based (onshore) resources only. Eastern time zone preferred.",
+  "weeklyRetainerBudget": null,
+  "clientPaymentVerified": false,
+  "engagementDurationWeeks": 3,
+  "clientHasFinancialPrivacy": null
+}
